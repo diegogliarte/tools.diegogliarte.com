@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 
 	import { loadMoveFlags, loadMoves, type Move, type MoveFlags } from '#lib/data/pmd-blue/data.ts';
 
@@ -137,7 +138,7 @@
 
 {#if moves.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Type" options={types} bind:checked={typeFilter} />
 
 			<CheckboxChipGroup label="Class" options={classes} bind:checked={classFilter} />
@@ -145,10 +146,10 @@
 			<CheckboxChipGroup label="Targets" options={targets} bind:checked={targetFilter} />
 
 			<CheckboxChipGroup label="Hit Mode" options={hitModes} bind:checked={hitModeFilter} />
-		</div>
+		</FilterBar>
 	</div>
 
-	<DataTable {columns} rows={filteredRows} pageSize={50} />
+	<DataTable {columns} rows={filteredRows} />
 {:else}
 	<p class="text-center opacity-60">Loading moves...</p>
 {/if}

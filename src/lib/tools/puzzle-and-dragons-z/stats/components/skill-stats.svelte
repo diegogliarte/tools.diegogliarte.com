@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import PadzSkillCell from '#lib/components/puzzle-and-dragons-z/PadzSkillCell.svelte';
 	import { loadPadzSkills } from '#lib/data/puzzle-and-dragons-z/data.ts';
 	import {
@@ -75,7 +76,7 @@
 	];
 </script>
 
-<div class="mb-4 grid gap-4 lg:grid-cols-3">
+<FilterBar class="mb-4">
 	<CheckboxChipGroup
 		label="Category"
 		options={categoryOptions.map((category) => ({
@@ -84,6 +85,6 @@
 		}))}
 		bind:checked={categoryFilter}
 	/>
-</div>
+</FilterBar>
 
-<DataTable {columns} {rows} pageSize={50} />
+<DataTable {columns} {rows} />

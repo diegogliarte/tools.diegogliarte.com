@@ -3,6 +3,7 @@
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import PadzMonsterCell from '#lib/components/puzzle-and-dragons-z/PadzMonsterCell.svelte';
 	import { loadPadzMonsters, loadPadzSkills } from '#lib/data/puzzle-and-dragons-z/data.ts';
 	import {
@@ -136,15 +137,17 @@
 	];
 </script>
 
-<div class="mb-4 grid gap-4 lg:grid-cols-[220px_1fr_1fr]">
-	<SelectInput
-		label="Stats"
-		bind:value={statLevel}
-		options={[
-			{ value: 'lv1', label: 'Level 1' },
-			{ value: 'lvmax', label: 'Max Level' }
-		]}
-	/>
+<FilterBar class="mb-4">
+	<div class="w-56">
+		<SelectInput
+			label="Stats"
+			bind:value={statLevel}
+			options={[
+				{ value: 'lv1', label: 'Level 1' },
+				{ value: 'lvmax', label: 'Max Level' }
+			]}
+		/>
+	</div>
 
 	<CheckboxChipGroup
 		label="Element"
@@ -163,6 +166,6 @@
 		}))}
 		bind:checked={typeFilter}
 	/>
-</div>
+</FilterBar>
 
-<DataTable {columns} {rows} pageSize={50} />
+<DataTable {columns} {rows} />

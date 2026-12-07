@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import FavouriteFoodCell from '#lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
 	import YokaiCell from '#lib/components/yokai-watch-2/YokaiCell.svelte';
 	import { loadYokaiWatch2Data, type Yokai } from '#lib/data/yokai-watch-2/data.ts';
@@ -113,16 +114,16 @@
 	});
 </script>
 
-<div class="grid gap-4 lg:grid-cols-3">
+<FilterBar>
 	<CheckboxChipGroup label="Tribe" options={tribes} bind:checked={tribeFilter} />
 	<CheckboxChipGroup label="Rank" options={ranks} bind:checked={rankFilter} />
 	<CheckboxChipGroup label="Element" options={elements} bind:checked={elementFilter} />
-</div>
+</FilterBar>
 
 {#if failed}
 	<p class="text-center text-red-500">Failed to load Yo-kai data.</p>
 {:else if yokais.length === 0}
 	<p class="text-center opacity-60">Loading Yo-kai…</p>
 {:else}
-	<DataTable {columns} {rows} pageSize={50} rowKey={(row) => row.id} />
+	<DataTable {columns} {rows} rowKey={(row) => row.id} />
 {/if}

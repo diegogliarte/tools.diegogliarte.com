@@ -69,7 +69,7 @@
 </script>
 
 {#if pokemons.length}
-	<DataTable {columns} {rows} pageSize={50} />
+	<DataTable {columns} {rows} />
 {:else}
 	<p class="text-center opacity-60">Loading Pokemon...</p>
 {/if}

@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import SelectInput from '#lib/components/ui/select-input.svelte';
 
 	import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
@@ -129,7 +130,7 @@
 
 {#if digimon.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Generations" options={generations} bind:checked={generationFilter} />
 
 			<CheckboxChipGroup label="Attributes" options={attributes} bind:checked={attributeFilter} />
@@ -137,7 +138,7 @@
 			<CheckboxChipGroup label="Personalities" options={personalities} bind:checked={personalityFilter} />
 
 			<CheckboxChipGroup label="Ridable" options={ridableOptions} bind:checked={ridableFilter} showActions={false} />
-		</div>
+		</FilterBar>
 
 		<div class="w-40">
 			<SelectInput
@@ -151,7 +152,7 @@
 		</div>
 	</div>
 
-	<DataTable {columns} {rows} pageSize={50} />
+	<DataTable {columns} {rows} />
 {:else}
 	<p class="text-center opacity-60">Loading Digimon...</p>
 {/if}

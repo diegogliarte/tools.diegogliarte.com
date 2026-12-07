@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import HissatsuCell from '#lib/components/inazuma-eleven/victory-road/HissatsuCell.svelte';
 
 	import { loadHissatsu } from '#lib/data/inazuma-eleven-vr/data.ts';
@@ -90,7 +91,7 @@
 
 {#if hissatsu.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Type" options={types} bind:checked={typeFilter} />
 
 			<CheckboxChipGroup label="Subtype" options={subtypes} bind:checked={subtypeFilter} />
@@ -98,10 +99,10 @@
 			<CheckboxChipGroup label="Element" options={elements} bind:checked={elementFilter} />
 
 			<CheckboxChipGroup label="Power" options={powerOptions} bind:checked={powerFilter} />
-		</div>
+		</FilterBar>
 	</div>
 
-	<DataTable {columns} rows={filteredRows} pageSize={50} />
+	<DataTable {columns} rows={filteredRows} />
 {:else}
 	<p class="text-center opacity-60">Loading hissatsu...</p>
 {/if}

@@ -32,7 +32,7 @@
 			searchValue: (row) => row.members,
 			renderComponent: (row) => ({
 				component: MembersCell,
-				props: { members: row.memberCharacters, label: row.members }
+				props: { members: row.memberCharacters }
 			})
 		},
 		{ key: 'target', label: 'Target' },

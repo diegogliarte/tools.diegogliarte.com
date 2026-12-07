@@ -3,6 +3,7 @@
 	import SelectInput from '#lib/components/ui/select-input.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import PokemonCell from '#lib/components/pokemon-main-series/PokemonCell.svelte';
 	import MoveCell from '#lib/components/pokemon-main-series/MoveCell.svelte';
 	import PokemonTypesCell from '#lib/components/pokemon-main-series/PokemonTypesCell.svelte';
@@ -136,12 +137,12 @@
 	<div class="mb-4"><CheckboxChipGroup label="Type" options={types} bind:checked={typeFilter} /></div>
 	<DataTable columns={pokemonColumns} rows={pokemonRows} rowKey={(row) => row.id} />
 {:else}
-	<div class="mb-4 grid gap-4 lg:grid-cols-2">
+	<FilterBar class="mb-4">
 		<CheckboxChipGroup label="Type" options={moveTypes} bind:checked={moveTypeFilter} /><CheckboxChipGroup
 			label="Category"
 			options={categories}
 			bind:checked={categoryFilter}
 		/>
-	</div>
+	</FilterBar>
 	<DataTable columns={moveColumns} rows={moveRows} rowKey={(move) => move.id} />
 {/if}

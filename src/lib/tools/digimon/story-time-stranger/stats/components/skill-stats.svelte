@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 
 	import { loadSkills } from '#lib/data/digimon-story-ts/data.ts';
 	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
@@ -144,7 +145,7 @@
 
 {#if skills.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Categories" options={categories} bind:checked={categoryFilter} />
 
 			<CheckboxChipGroup label="Types" options={types} bind:checked={typeFilter} />
@@ -152,10 +153,10 @@
 			<CheckboxChipGroup label="Damage Types" options={damageTypes} bind:checked={damageFilter} />
 
 			<CheckboxChipGroup label="Targets" options={targetOptions} bind:checked={targetFilter} />
-		</div>
+		</FilterBar>
 	</div>
 
-	<DataTable {columns} rows={filteredRows} pageSize={50} />
+	<DataTable {columns} rows={filteredRows} />
 {:else}
 	<p class="text-center opacity-60">Loading skills...</p>
 {/if}

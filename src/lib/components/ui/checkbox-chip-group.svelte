@@ -160,7 +160,7 @@
 	</div>
 {/snippet}
 
-<div class="flex flex-col gap-1.5 {className || 'w-full'}">
+<div class="flex flex-col gap-1.5 {className || 'w-fit max-w-full'}">
 	<div class="flex items-center justify-start gap-3">
 		{#if label}
 			<div>{label}</div>

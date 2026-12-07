@@ -352,7 +352,6 @@
 	<DataTable
 		{columns}
 		rows={filteredRows}
-		pageSize={50}
 		onRowClick={toggleRow}
 		rowKey={(row) => row.id}
 		resetPageOnRowsChange={false}

@@ -3,6 +3,7 @@
 	import TextInput from '#lib/components/ui/text-input.svelte';
 	import PlayerIcon from '#lib/components/inazuma-eleven-vr/PlayerIcon.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
 	import { sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
 	import type { Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
@@ -118,7 +119,7 @@
 
 {#if players.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Position" options={positions} bind:checked={positionFilter} />
 
 			<CheckboxChipGroup label="Element" options={elements} bind:checked={elementFilter} />
@@ -126,7 +127,7 @@
 			<CheckboxChipGroup label="Role" options={roles} bind:checked={roleFilter} />
 
 			<CheckboxChipGroup label="Gender" options={genders} bind:checked={genderFilter} />
-		</div>
+		</FilterBar>
 
 		<!-- SEARCH -->
 		<div class="w-48">

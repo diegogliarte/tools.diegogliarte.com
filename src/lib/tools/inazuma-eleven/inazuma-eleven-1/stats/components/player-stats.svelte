@@ -1,6 +1,7 @@
 <script lang="ts">
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import PlayerCell from '#lib/components/inazuma-eleven/inazuma-eleven-1/PlayerCell.svelte';
 	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
 	import type { Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
@@ -64,14 +65,14 @@
 </script>
 
 {#if players.length}
-	<div class="grid gap-4 lg:grid-cols-2">
+	<FilterBar>
 		<CheckboxChipGroup label="Positions" options={positions} bind:checked={positionFilter} />
 		<CheckboxChipGroup label="Elements" options={elements} bind:checked={elementFilter} />
 		<CheckboxChipGroup label="Genders" options={genders} bind:checked={genderFilter} />
 		<CheckboxChipGroup label="Teams" options={teams} bind:checked={teamFilter} />
 		<CheckboxChipGroup label="Recruitment" options={recruitmentMethods} bind:checked={recruitmentFilter} />
-	</div>
-	<DataTable {columns} rows={filteredRows} pageSize={50} />
+	</FilterBar>
+	<DataTable {columns} rows={filteredRows} />
 {:else}
 	<p class="text-center opacity-60">Loading players...</p>
 {/if}

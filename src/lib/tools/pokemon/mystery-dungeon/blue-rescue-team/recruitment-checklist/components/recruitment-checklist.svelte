@@ -380,7 +380,6 @@
 	<DataTable
 		{columns}
 		{rows}
-		pageSize={50}
 		onRowClick={cyclePokemon}
 		rowKey={(pokemon) => pokemon.name}
 		resetPageOnRowsChange={false}

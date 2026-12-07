@@ -104,5 +104,5 @@
 {:else if failed}
 	<p class="text-center text-red-500">Failed to load Baffle Board data.</p>
 {:else}
-	<DataTable {columns} {rows} pageSize={50} rowKey={(row) => row.id} />
+	<DataTable {columns} {rows} rowKey={(row) => row.id} />
 {/if}

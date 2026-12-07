@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 
 	import { loadEquipment, type EquipmentItem } from '#lib/data/inazuma-eleven-vr/data.ts';
 	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
@@ -85,14 +86,14 @@
 
 {#if raw.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Category" options={types} bind:checked={typeFilter} />
 
 			<CheckboxChipGroup label="Shop" options={shops} bind:checked={shopFilter} />
-		</div>
+		</FilterBar>
 	</div>
 
-	<DataTable {columns} rows={filteredRows} pageSize={50} />
+	<DataTable {columns} rows={filteredRows} />
 {:else}
 	<p class="text-center opacity-60">Loading equipment...</p>
 {/if}

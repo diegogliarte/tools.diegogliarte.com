@@ -4,6 +4,7 @@
 	import TextInput from '#lib/components/ui/text-input.svelte';
 	import Button from '#lib/components/ui/button.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import NumberInput from '#lib/components/ui/number-input.svelte';
 	import DigimonIcon from '#lib/components/digimon-story-ts/DigimonIcon.svelte';
 	import { tooltipAction } from '#lib/actions/tooltip.ts';
@@ -182,7 +183,7 @@
 
 		<!-- Filters -->
 		<div class="flex flex-col gap-4">
-			<div class="grid gap-4 lg:grid-cols-2">
+			<FilterBar>
 				<CheckboxChipGroup
 					label="Generations"
 					options={generations}
@@ -196,7 +197,7 @@
 					bind:checked={attributeFilter}
 					fallbackKeys={['tool-state:/digimon-story-ts/shortest-route:checkbox-chip-group:Attributes']}
 				/>
-			</div>
+			</FilterBar>
 
 			<div class="flex justify-center">
 				<div class="w-64">

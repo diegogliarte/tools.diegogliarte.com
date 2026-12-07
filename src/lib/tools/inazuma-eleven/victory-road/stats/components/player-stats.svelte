@@ -3,6 +3,7 @@
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import SelectInput from '#lib/components/ui/select-input.svelte';
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 
 	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
 	import PlayerCell from '#lib/components/inazuma-eleven-vr/PlayerCell.svelte';
@@ -114,7 +115,7 @@
 
 {#if players.length}
 	<div class="flex flex-col gap-4">
-		<div class="grid gap-4 lg:grid-cols-2">
+		<FilterBar>
 			<CheckboxChipGroup label="Positions" options={positions} bind:checked={positionFilter} />
 
 			<CheckboxChipGroup label="Elements" options={elements} bind:checked={elementFilter} />
@@ -122,7 +123,7 @@
 			<CheckboxChipGroup label="Roles" options={roles} bind:checked={roleFilter} />
 
 			<CheckboxChipGroup label="Genders" options={genders} bind:checked={genderFilter} />
-		</div>
+		</FilterBar>
 
 		<div class="w-48">
 			<SelectInput
@@ -136,7 +137,7 @@
 		</div>
 	</div>
 
-	<DataTable {columns} rows={computedRows} pageSize={50} />
+	<DataTable {columns} rows={computedRows} />
 {:else}
 	<p class="text-center opacity-60">Loading players...</p>
 {/if}

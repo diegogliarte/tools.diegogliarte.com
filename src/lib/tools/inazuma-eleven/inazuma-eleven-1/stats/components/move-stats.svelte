@@ -1,6 +1,7 @@
 <script lang="ts">
 	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import HissatsuCell from '#lib/components/inazuma-eleven/inazuma-eleven-1/HissatsuCell.svelte';
 	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
 	import type { Move, Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
@@ -44,11 +45,11 @@
 </script>
 
 {#if moves.length}
-	<div class="grid gap-4 lg:grid-cols-2">
+	<FilterBar>
 		<CheckboxChipGroup label="Types" options={types} bind:checked={typeFilter} />
 		<CheckboxChipGroup label="Elements" options={elements} bind:checked={elementFilter} />
-	</div>
-	<DataTable {columns} {rows} pageSize={50} />
+	</FilterBar>
+	<DataTable {columns} {rows} />
 {:else}
 	<p class="text-center opacity-60">Loading moves...</p>
 {/if}

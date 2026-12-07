@@ -35,7 +35,7 @@
 
 {#if equipment.length}
 	<CheckboxChipGroup label="Categories" options={categories} bind:checked={categoryFilter} />
-	<DataTable {columns} {rows} pageSize={50} />
+	<DataTable {columns} {rows} />
 {:else}
 	<p class="text-center opacity-60">Loading equipment...</p>
 {/if}
