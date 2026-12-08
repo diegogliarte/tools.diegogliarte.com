@@ -237,7 +237,7 @@
 					transition hover:border-accent hover:bg-accent-dark
 					{copiedEmoji === emoji ? 'border-accent bg-accent-dark' : ''}
 				"
-				aria-label={`Copy ${item.name}`}
+				aria-label={`${emoji}${hasVariants ? ` ${variantIndex + 1}/${item.variants.length}` : ''}, copy ${item.name}`}
 				title={item.name}
 				onclick={() => copyEmoji(emoji)}
 				onwheel={(event) => cycleVariant(event, item)}

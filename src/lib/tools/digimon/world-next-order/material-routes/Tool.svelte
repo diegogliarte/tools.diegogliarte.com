@@ -116,6 +116,7 @@
 			return map ? [{ ...item, map }] : [];
 		});
 	});
+	const priorityMapId = $derived([...selectedAreaMaps].sort((a, b) => a.y - b.y || a.x - b.x)[0]?.mapId);
 	const boardPaddingTopRem = $derived.by(() => {
 		if (!selectedArea) return 1.5;
 
@@ -446,6 +447,7 @@
 										style={mapImageStyle(item.map)}
 										src={item.map.image}
 										alt={item.map.label}
+										fetchpriority={item.mapId === priorityMapId ? 'high' : 'auto'}
 									/>
 
 									{#each item.map.spots as spot (spot.id)}

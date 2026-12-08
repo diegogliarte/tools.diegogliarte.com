@@ -4,6 +4,7 @@ import path from 'node:path';
 
 const BASE_URL = process.env.OG_BASE_URL ?? 'http://localhost:5173';
 const OUTPUT_DIR = path.resolve('static/og');
+const CHROMIUM_PATH = process.env.OG_CHROMIUM_PATH;
 
 function extractSitemapUrls(xml: string) {
 	const matches = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)];
@@ -54,7 +55,7 @@ async function getToolPathnamesFromSitemap() {
 async function generateOgImages() {
 	const pathnames = await getToolPathnamesFromSitemap();
 
-	const browser = await chromium.launch();
+	const browser = await chromium.launch({ executablePath: CHROMIUM_PATH });
 
 	const page = await browser.newPage({
 		viewport: {

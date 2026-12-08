@@ -10,7 +10,7 @@
 			alt={member.name}
 			title={member.name}
 			loading="lazy"
-			class="h-16 w-auto shrink-0 border object-contain"
+			class="bg-background h-12 w-auto border object-contain"
 		/>
 	{/each}
 </div>

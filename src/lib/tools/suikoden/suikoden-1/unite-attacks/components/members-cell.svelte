@@ -4,7 +4,7 @@
 	let { members }: { members: SuikodenCharacter[] } = $props();
 </script>
 
-<div class="flex gap-1 py-1">
+<div class="flex flex-wrap items-center gap-1">
 	{#each members as member (member.gameId)}
 		<img
 			src={member.portrait}

@@ -2,6 +2,6 @@ import type { ToolDefinition } from '#lib/tools/types.ts';
 
 export const tool: ToolDefinition = {
 	title: 'Shortest Route',
-	description: 'Generate the shortest route between two entries.',
+	description: 'Find the shortest Digivolution route between two Digimon.',
 	fullscreen: true
 };
