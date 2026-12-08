@@ -452,27 +452,35 @@
 										{#if matchesMaterialFilter(spot)}
 											<button
 												type="button"
-												class="absolute z-30 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full {spotClass(
-													spot.type
-												)} shadow-[0_1px_4px_rgba(0,0,0,0.55)] transition hover:scale-125"
+												class="group absolute z-30 flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
 												style={spotStyle(item.map, spot)}
 												use:tooltipAction={{ text: spotLabel(spot), position: 'top' }}
 												aria-label={spotLabel(spot)}
-											></button>
+											>
+												<span
+													class="h-3.5 w-3.5 rounded-full {spotClass(
+														spot.type
+													)} shadow-[0_1px_4px_rgba(0,0,0,0.55)] transition group-hover:scale-125"
+												></span>
+											</button>
 										{/if}
 									{/each}
 
 									{#if item.map.sender}
 										<button
 											type="button"
-											class="absolute z-[26] h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-zinc-300 shadow-[0_1px_4px_rgba(0,0,0,0.7)] transition hover:scale-125 dark:bg-zinc-200"
+											class="group absolute z-[26] flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
 											style={spotStyle(item.map, item.map.sender)}
 											use:tooltipAction={{
 												text: item.map.sender.variant === 'hinterland' ? 'Sender: Hinterland' : 'Sender',
 												position: 'top'
 											}}
 											aria-label="Sender landing point"
-										></button>
+										>
+											<span
+												class="h-3 w-3 rounded-full bg-zinc-300 shadow-[0_1px_4px_rgba(0,0,0,0.7)] transition group-hover:scale-125 dark:bg-zinc-200"
+											></span>
+										</button>
 									{/if}
 								</div>
 							</div>

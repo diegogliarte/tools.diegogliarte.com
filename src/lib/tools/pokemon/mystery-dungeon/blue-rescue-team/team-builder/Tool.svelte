@@ -277,7 +277,13 @@
 				</div>
 
 				<div class="w-full">
-					<SelectInput options={pokemonOptions} placeholder="Pokémon" allowEmpty={true} bind:value={selectedPokemon} />
+					<SelectInput
+						options={pokemonOptions}
+						placeholder="Pokémon"
+						ariaLabel="Pokémon"
+						allowEmpty={true}
+						bind:value={selectedPokemon}
+					/>
 				</div>
 			</div>
 
@@ -285,6 +291,7 @@
 				<SelectInput
 					options={ability1Options}
 					placeholder="Ability 1"
+					ariaLabel="Ability 1"
 					allowEmpty={true}
 					bind:value={selectedAbility1}
 				/>
@@ -298,6 +305,7 @@
 				<SelectInput
 					options={ability2Options}
 					placeholder="Ability 2"
+					ariaLabel="Ability 2"
 					allowEmpty={true}
 					bind:value={selectedAbility2}
 				/>
@@ -310,28 +318,52 @@
 
 		<div class="flex flex-col gap-4">
 			<div class="flex flex-col gap-2">
-				<SelectInput options={move1Options} placeholder="Move 1" allowEmpty={true} bind:value={selectedMove1} />
+				<SelectInput
+					options={move1Options}
+					placeholder="Move 1"
+					ariaLabel="Move 1"
+					allowEmpty={true}
+					bind:value={selectedMove1}
+				/>
 				{#if selectedMove1Data}
 					{@render moveCard(selectedMove1Data)}
 				{/if}
 			</div>
 
 			<div class="flex flex-col gap-2">
-				<SelectInput options={move2Options} placeholder="Move 2" allowEmpty={true} bind:value={selectedMove2} />
+				<SelectInput
+					options={move2Options}
+					placeholder="Move 2"
+					ariaLabel="Move 2"
+					allowEmpty={true}
+					bind:value={selectedMove2}
+				/>
 				{#if selectedMove2Data}
 					{@render moveCard(selectedMove2Data)}
 				{/if}
 			</div>
 
 			<div class="flex flex-col gap-2">
-				<SelectInput options={move3Options} placeholder="Move 3" allowEmpty={true} bind:value={selectedMove3} />
+				<SelectInput
+					options={move3Options}
+					placeholder="Move 3"
+					ariaLabel="Move 3"
+					allowEmpty={true}
+					bind:value={selectedMove3}
+				/>
 				{#if selectedMove3Data}
 					{@render moveCard(selectedMove3Data)}
 				{/if}
 			</div>
 
 			<div class="flex flex-col gap-2">
-				<SelectInput options={move4Options} placeholder="Move 4" allowEmpty={true} bind:value={selectedMove4} />
+				<SelectInput
+					options={move4Options}
+					placeholder="Move 4"
+					ariaLabel="Move 4"
+					allowEmpty={true}
+					bind:value={selectedMove4}
+				/>
 				{#if selectedMove4Data}
 					{@render moveCard(selectedMove4Data)}
 				{/if}

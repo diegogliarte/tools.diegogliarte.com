@@ -15,10 +15,10 @@
 		players = await loadPlayers();
 	});
 
-	const positions = $derived(sortNoneLast(unique(players.map((p) => p.Position ?? '?'))));
-	const elements = $derived(sortNoneLast(unique(players.map((p) => p.Element ?? 'None'))));
-	const roles = $derived(sortNoneLast(unique(players.map((p) => p.Role ?? 'None'))));
-	const genders = $derived(sortNoneLast(unique(players.map((p) => p.Gender ?? 'None'))));
+	const positions = $derived(sortNoneLast(unique(players.map((p) => p.Position?.trim() || '?'))));
+	const elements = $derived(sortNoneLast(unique(players.map((p) => p.Element?.trim() || 'None'))));
+	const roles = $derived(sortNoneLast(unique(players.map((p) => p.Role?.trim() || 'None'))));
+	const genders = $derived(sortNoneLast(unique(players.map((p) => p.Gender?.trim() || 'None'))));
 
 	let positionFilter = $state<Record<string, boolean>>({});
 	let elementFilter = $state<Record<string, boolean>>({});
@@ -76,10 +76,10 @@
 
 		for (const team of teamOrder) {
 			const list = teamMap[team].filter((p) => {
-				const position = p.Position ?? '?';
-				const element = p.Element ?? 'None';
-				const role = p.Role ?? 'None';
-				const gender = p.Gender ?? 'None';
+				const position = p.Position?.trim() || '?';
+				const element = p.Element?.trim() || 'None';
+				const role = p.Role?.trim() || 'None';
+				const gender = p.Gender?.trim() || 'None';
 
 				return (
 					(allowedPositions.length ? allowedPositions.includes(position) : true) &&

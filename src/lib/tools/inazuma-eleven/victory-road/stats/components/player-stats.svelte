@@ -18,10 +18,10 @@
 
 	const players = $derived(rawPlayers.filter((p) => p.Name !== '???'));
 
-	const positions = $derived(sortNoneLast(unique(players.map((p) => p.Position ?? '?'))));
-	const elements = $derived(sortNoneLast(unique(players.map((p) => p.Element ?? 'None'))));
-	const roles = $derived(sortNoneLast(unique(players.map((p) => p.Role ?? 'None'))));
-	const genders = $derived(sortNoneLast(unique(players.map((p) => p.Gender ?? 'None'))));
+	const positions = $derived(sortNoneLast(unique(players.map((p) => p.Position?.trim() || '?'))));
+	const elements = $derived(sortNoneLast(unique(players.map((p) => p.Element?.trim() || 'None'))));
+	const roles = $derived(sortNoneLast(unique(players.map((p) => p.Role?.trim() || 'None'))));
+	const genders = $derived(sortNoneLast(unique(players.map((p) => p.Gender?.trim() || 'None'))));
 
 	let positionFilter = $state<Record<string, boolean>>({});
 	let elementFilter = $state<Record<string, boolean>>({});
@@ -48,10 +48,10 @@
 
 		return players.filter(
 			(p) =>
-				(posSelected.length ? posSelected.includes(p.Position ?? '?') : true) &&
-				(elemSelected.length ? elemSelected.includes(p.Element ?? 'None') : true) &&
-				(roleSelected.length ? roleSelected.includes(p.Role ?? 'None') : true) &&
-				(genderSelected.length ? genderSelected.includes(p.Gender ?? 'None') : true)
+				(posSelected.length ? posSelected.includes(p.Position?.trim() || '?') : true) &&
+				(elemSelected.length ? elemSelected.includes(p.Element?.trim() || 'None') : true) &&
+				(roleSelected.length ? roleSelected.includes(p.Role?.trim() || 'None') : true) &&
+				(genderSelected.length ? genderSelected.includes(p.Gender?.trim() || 'None') : true)
 		);
 	});
 

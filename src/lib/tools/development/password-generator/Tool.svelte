@@ -47,6 +47,7 @@
 <div class="flex items-center gap-2">
 	<LabeledRow value={password ? password : '-'} />
 	<button
+		aria-label="Generate another password"
 		class={`cursor-pointer transition hover:text-accent ${spinning ? 'spin' : ''}`}
 		onclick={() => {
 			regenerate();

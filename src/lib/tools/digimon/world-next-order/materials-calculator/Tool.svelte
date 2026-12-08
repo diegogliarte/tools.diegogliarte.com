@@ -184,7 +184,12 @@
 							>
 								<span class="truncate" title={material.name}>{material.name}</span>
 								<span class="text-right tabular-nums">{required.toLocaleString()}</span>
-								<NumberInput bind:value={calculator.inventory[material.id]} min={0} step={1} />
+								<NumberInput
+									bind:value={calculator.inventory[material.id]}
+									ariaLabel={material.name}
+									min={0}
+									step={1}
+								/>
 								<span class="text-right font-semibold tabular-nums" class:text-accent={required > owned}>
 									{Math.max(0, required - owned).toLocaleString()}
 								</span>

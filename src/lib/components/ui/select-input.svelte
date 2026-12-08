@@ -15,6 +15,7 @@
 		allowEmpty?: boolean;
 		storageKey?: string;
 		persist?: boolean;
+		ariaLabel?: string;
 	}
 
 	let {
@@ -24,7 +25,8 @@
 		placeholder = '—',
 		allowEmpty = true,
 		storageKey = '',
-		persist = true
+		persist = true,
+		ariaLabel = ''
 	}: Props = $props();
 
 	const uid = $props.id();
@@ -62,6 +64,7 @@
 	<div class="relative w-fit cursor-pointer">
 		<select
 			id={uid}
+			aria-label={label ? undefined : ariaLabel || undefined}
 			value={String(value ?? '')}
 			onchange={handleChange}
 			class="

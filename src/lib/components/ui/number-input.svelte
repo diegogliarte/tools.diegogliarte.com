@@ -11,6 +11,7 @@
 		max?: number;
 		step?: number;
 		placeholder?: string;
+		ariaLabel?: string;
 	}
 
 	let {
@@ -19,7 +20,8 @@
 		min = undefined,
 		max = undefined,
 		step = undefined,
-		placeholder = ''
+		placeholder = '',
+		ariaLabel = ''
 	}: Props = $props();
 
 	const uid = $props.id();
@@ -65,7 +67,8 @@
 {#snippet arrow(dir: 1 | -1, symbol: 'up' | 'down')}
 	<button
 		type="button"
-		class="cursor-pointer leading-none hover:text-accent active:text-accent"
+		aria-label={`${dir === 1 ? 'Increase' : 'Decrease'} ${label || ariaLabel || 'value'}`}
+		class="flex size-6 cursor-pointer items-center justify-center leading-none hover:text-accent active:text-accent"
 		onmousedown={() => startHold(dir)}
 		onmouseup={stopHold}
 		onmouseleave={stopHold}
@@ -89,6 +92,7 @@
 		<input
 			id={uid}
 			type="number"
+			aria-label={label ? undefined : ariaLabel || undefined}
 			class="
 				w-full border px-3
 				py-2

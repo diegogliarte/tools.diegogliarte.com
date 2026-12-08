@@ -145,6 +145,7 @@
 			type="button"
 			disabled={item.disabled}
 			aria-pressed={selected}
+			aria-label={item.label ? undefined : item.tooltip || item.value}
 			class="
 				cursor-pointer border px-2 py-1 text-xs transition-all
 				disabled:pointer-events-none disabled:opacity-40

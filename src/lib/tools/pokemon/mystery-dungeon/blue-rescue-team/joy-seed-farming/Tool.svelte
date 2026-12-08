@@ -426,36 +426,34 @@
 	});
 </script>
 
-{#if plusle && alakazam && raikou}
-	<div class="flex flex-col gap-6 px-3 py-2">
-		<div class="text-center">
-			Credit to
-			<a href="https://youtu.be/jImNyd4X-WE" target="_blank" rel="noreferrer" class="text-accent hover:underline">
-				Mystaldi
-			</a>
-		</div>
-
-		<div class="flex items-center gap-2">
-			If <div class="aspect-square min-w-8"><PokemonIcon pokemon={plusle} /></div>
-			not recruited:
-			<div>1?1N F3F? ?8?+ 5R?H 64?6 PK?W</div>
-		</div>
-
-		<div class="flex items-center gap-2">
-			Items: Surf HM, Mobile Scarf, Cleanse Orb, Escape Orb (If <div class="aspect-square min-w-8">
-				<PokemonIcon pokemon={raikou} />
-			</div>
-			not recruited)
-		</div>
-
-		<div class="flex items-center gap-2">
-			Use <div class="aspect-square min-w-8"><PokemonIcon pokemon={alakazam} /></div>
-			Teleport, Frustration ×3 (linked)
-		</div>
+<div class="flex flex-col gap-6 px-3 py-2">
+	<div class="text-center">
+		Credit to
+		<a href="https://youtu.be/jImNyd4X-WE" target="_blank" rel="noreferrer" class="text-accent underline"> Mystaldi </a>
 	</div>
-{:else}
-	<p class="text-center opacity-60">Loading PokÃ©mon...</p>
-{/if}
+
+	<div class="flex items-center gap-2">
+		If <div class="h-8 w-8 shrink-0">
+			{#if plusle}<PokemonIcon pokemon={plusle} />{/if}
+		</div>
+		not recruited:
+		<div>1?1N F3F? ?8?+ 5R?H 64?6 PK?W</div>
+	</div>
+
+	<div class="flex items-center gap-2">
+		Items: Surf HM, Mobile Scarf, Cleanse Orb, Escape Orb (If <div class="h-8 w-8 shrink-0">
+			{#if raikou}<PokemonIcon pokemon={raikou} />{/if}
+		</div>
+		not recruited)
+	</div>
+
+	<div class="flex items-center gap-2">
+		Use <div class="h-8 w-8 shrink-0">
+			{#if alakazam}<PokemonIcon pokemon={alakazam} />{/if}
+		</div>
+		Teleport, Frustration ×3 (linked)
+	</div>
+</div>
 
 <div class="flex flex-col gap-1">
 	{#each floors as floor, i (i)}

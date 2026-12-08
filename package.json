@@ -12,6 +12,8 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"format": "prettier --write .",
 		"lint": "prettier --check . && eslint .",
+		"audit:local": "pnpm dlx unlighthouse --site http://localhost:4173",
+		"audit:production": "pnpm dlx unlighthouse --site https://tools.diegogliarte.com",
 		"scrape:inazuma-vr:players": "tsx src/scripts/inazuma-eleven-vr/players.ts",
 		"scrape:inazuma-vr:hissatsu-movies": "tsx src/scripts/inazuma-eleven-vr/hissatsu-movies.ts",
 		"scrape:digimon-story-ts:digimons": "tsx src/scripts/digimon-story-ts/digimons.ts",

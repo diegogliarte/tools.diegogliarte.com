@@ -27,6 +27,9 @@ __pycache__/
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
+# Local audits
+.unlighthouse/
+
 # IDE
 .vscode
 .idea

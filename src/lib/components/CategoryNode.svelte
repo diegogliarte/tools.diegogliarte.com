@@ -19,7 +19,7 @@
 			<img src={faviconUrl(category.favicon)} alt="" class="h-3 w-3 shrink-0" loading="lazy" />
 		{/if}
 
-		<span class="truncat text-accent">{category.name}</span>
+		<span class="truncate">{category.name}</span>
 	</div>
 
 	<div class="ml-1 flex flex-col">
@@ -27,10 +27,12 @@
 		{#each category.tools as tool (tool.href)}
 			<a
 				href={resolve(tool.href.slice(1) as `${string}/${string}`)}
-				class="truncate py-0.5 hover:text-accent {page.url.pathname === tool.href ? 'text-accent' : ''}"
+				class="group truncate py-0.5 {page.url.pathname === tool.href ? 'text-accent' : ''}"
 				title={tool.title}
+				aria-current={page.url.pathname === tool.href ? 'page' : undefined}
 			>
-				| {tool.title}
+				<span class="group-hover:text-accent">|</span>
+				{tool.title}
 			</a>
 		{/each}
 	</div>
