@@ -2366,7 +2366,7 @@
 			"faceId": 43,
 			"name": "Alen",
 			"nameStringId": 4,
-			"portrait": "/data/suikoden/suikoden-1/portraits/048.png",
+			"portrait": "/suikoden/suikoden-1/portraits/048.png",
 			"rune": {
 				"id": 27,
 				"name": "Rage Rune",
@@ -2407,7 +2407,7 @@
 			"faceId": 41,
 			"name": "Anji",
 			"nameStringId": 2,
-			"portrait": "/data/suikoden/suikoden-1/portraits/011.png",
+			"portrait": "/suikoden/suikoden-1/portraits/011.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2443,7 +2443,7 @@
 			"faceId": 42,
 			"name": "Antonio",
 			"nameStringId": 3,
-			"portrait": "/data/suikoden/suikoden-1/portraits/101.png",
+			"portrait": "/suikoden/suikoden-1/portraits/101.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2479,7 +2479,7 @@
 			"faceId": 46,
 			"name": "Blackman",
 			"nameStringId": 7,
-			"portrait": "/data/suikoden/suikoden-1/portraits/073.png",
+			"portrait": "/suikoden/suikoden-1/portraits/073.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2515,7 +2515,7 @@
 			"faceId": 71,
 			"name": "Camille",
 			"nameStringId": 32,
-			"portrait": "/data/suikoden/suikoden-1/portraits/003.png",
+			"portrait": "/suikoden/suikoden-1/portraits/003.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2551,7 +2551,7 @@
 			"faceId": 49,
 			"name": "Cleo",
 			"nameStringId": 10,
-			"portrait": "/data/suikoden/suikoden-1/portraits/001.png",
+			"portrait": "/suikoden/suikoden-1/portraits/001.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2587,7 +2587,7 @@
 			"faceId": 77,
 			"name": "Clive",
 			"nameStringId": 38,
-			"portrait": "/data/suikoden/suikoden-1/portraits/053.png",
+			"portrait": "/suikoden/suikoden-1/portraits/053.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2623,7 +2623,7 @@
 			"faceId": 52,
 			"name": "Crowley",
 			"nameStringId": 13,
-			"portrait": "/data/suikoden/suikoden-1/portraits/064.png",
+			"portrait": "/suikoden/suikoden-1/portraits/064.png",
 			"rune": {
 				"id": 29,
 				"name": "Cyclone Rune",
@@ -2664,7 +2664,7 @@
 			"faceId": 54,
 			"name": "Eikei",
 			"nameStringId": 15,
-			"portrait": "/data/suikoden/suikoden-1/portraits/066.png",
+			"portrait": "/suikoden/suikoden-1/portraits/066.png",
 			"rune": {
 				"id": 14,
 				"name": "Double-Jab Rune",
@@ -2705,7 +2705,7 @@
 			"faceId": 40,
 			"name": "Eileen",
 			"nameStringId": 1,
-			"portrait": "/data/suikoden/suikoden-1/portraits/000.png",
+			"portrait": "/suikoden/suikoden-1/portraits/000.png",
 			"rune": {
 				"id": 6,
 				"name": "Earth Rune",
@@ -2746,7 +2746,7 @@
 			"faceId": 56,
 			"name": "Flik",
 			"nameStringId": 17,
-			"portrait": "/data/suikoden/suikoden-1/portraits/017.png",
+			"portrait": "/suikoden/suikoden-1/portraits/017.png",
 			"rune": {
 				"id": 5,
 				"name": "Lightning Rune",
@@ -2787,7 +2787,7 @@
 			"faceId": 59,
 			"name": "Fu Su Lu",
 			"nameStringId": 20,
-			"portrait": "/data/suikoden/suikoden-1/portraits/065.png",
+			"portrait": "/suikoden/suikoden-1/portraits/065.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2823,7 +2823,7 @@
 			"faceId": 57,
 			"name": "Fukien",
 			"nameStringId": 18,
-			"portrait": "/data/suikoden/suikoden-1/portraits/018.png",
+			"portrait": "/suikoden/suikoden-1/portraits/018.png",
 			"rune": {
 				"id": 7,
 				"name": "Resurrection Rune",
@@ -2864,7 +2864,7 @@
 			"faceId": 55,
 			"name": "Fuma",
 			"nameStringId": 16,
-			"portrait": "/data/suikoden/suikoden-1/portraits/055.png",
+			"portrait": "/suikoden/suikoden-1/portraits/055.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2900,7 +2900,7 @@
 			"faceId": 58,
 			"name": "Futch",
 			"nameStringId": 19,
-			"portrait": "/data/suikoden/suikoden-1/portraits/019.png",
+			"portrait": "/suikoden/suikoden-1/portraits/019.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2936,7 +2936,7 @@
 			"faceId": 60,
 			"name": "Gen",
 			"nameStringId": 21,
-			"portrait": "/data/suikoden/suikoden-1/portraits/020.png",
+			"portrait": "/suikoden/suikoden-1/portraits/020.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2972,7 +2972,7 @@
 			"faceId": 64,
 			"name": "Glenshiel",
 			"nameStringId": 25,
-			"portrait": "/data/suikoden/suikoden-1/portraits/049.png",
+			"portrait": "/suikoden/suikoden-1/portraits/049.png",
 			"rune": {
 				"id": 31,
 				"name": "Thunder Rune",
@@ -3013,7 +3013,7 @@
 			"faceId": 61,
 			"name": "Gon",
 			"nameStringId": 22,
-			"portrait": "/data/suikoden/suikoden-1/portraits/080.png",
+			"portrait": "/suikoden/suikoden-1/portraits/080.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3049,7 +3049,7 @@
 			"faceId": 62,
 			"name": "Gremio",
 			"nameStringId": 23,
-			"portrait": "/data/suikoden/suikoden-1/portraits/002.png",
+			"portrait": "/suikoden/suikoden-1/portraits/002.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3085,7 +3085,7 @@
 			"faceId": 63,
 			"name": "Griffith",
 			"nameStringId": 24,
-			"portrait": "/data/suikoden/suikoden-1/portraits/042.png",
+			"portrait": "/suikoden/suikoden-1/portraits/042.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3121,7 +3121,7 @@
 			"faceId": 66,
 			"name": "Hellion",
 			"nameStringId": 27,
-			"portrait": "/data/suikoden/suikoden-1/portraits/059.png",
+			"portrait": "/suikoden/suikoden-1/portraits/059.png",
 			"rune": {
 				"id": 30,
 				"name": "Mother Earth Rune",
@@ -3162,7 +3162,7 @@
 			"faceId": 105,
 			"name": "Hero",
 			"nameStringId": 66,
-			"portrait": "/data/suikoden/suikoden-1/portraits/008.png",
+			"portrait": "/suikoden/suikoden-1/portraits/008.png",
 			"rune": {
 				"id": 1,
 				"name": "Soul Eater",
@@ -3203,7 +3203,7 @@
 			"faceId": 67,
 			"name": "Hix",
 			"nameStringId": 28,
-			"portrait": "/data/suikoden/suikoden-1/portraits/063.png",
+			"portrait": "/suikoden/suikoden-1/portraits/063.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3239,7 +3239,7 @@
 			"faceId": 65,
 			"name": "Humphrey",
 			"nameStringId": 26,
-			"portrait": "/data/suikoden/suikoden-1/portraits/021.png",
+			"portrait": "/suikoden/suikoden-1/portraits/021.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3275,7 +3275,7 @@
 			"faceId": 68,
 			"name": "Juppo",
 			"nameStringId": 29,
-			"portrait": "/data/suikoden/suikoden-1/portraits/039.png",
+			"portrait": "/suikoden/suikoden-1/portraits/039.png",
 			"rune": {
 				"id": 12,
 				"name": "Gadget Rune",
@@ -3316,7 +3316,7 @@
 			"faceId": 69,
 			"name": "Kage",
 			"nameStringId": 30,
-			"portrait": "/data/suikoden/suikoden-1/portraits/022.png",
+			"portrait": "/suikoden/suikoden-1/portraits/022.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3352,7 +3352,7 @@
 			"faceId": 70,
 			"name": "Kai",
 			"nameStringId": 31,
-			"portrait": "/data/suikoden/suikoden-1/portraits/091.png",
+			"portrait": "/suikoden/suikoden-1/portraits/091.png",
 			"rune": {
 				"id": 18,
 				"name": "Haziness Rune",
@@ -3393,7 +3393,7 @@
 			"faceId": 47,
 			"name": "Kamandol",
 			"nameStringId": 8,
-			"portrait": "/data/suikoden/suikoden-1/portraits/067.png",
+			"portrait": "/suikoden/suikoden-1/portraits/067.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3429,7 +3429,7 @@
 			"faceId": 76,
 			"name": "Kanak",
 			"nameStringId": 37,
-			"portrait": "/data/suikoden/suikoden-1/portraits/043.png",
+			"portrait": "/suikoden/suikoden-1/portraits/043.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3465,7 +3465,7 @@
 			"faceId": 53,
 			"name": "Kasim",
 			"nameStringId": 14,
-			"portrait": "/data/suikoden/suikoden-1/portraits/016.png",
+			"portrait": "/suikoden/suikoden-1/portraits/016.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3501,7 +3501,7 @@
 			"faceId": 72,
 			"name": "Kasumi",
 			"nameStringId": 33,
-			"portrait": "/data/suikoden/suikoden-1/portraits/023.png",
+			"portrait": "/suikoden/suikoden-1/portraits/023.png",
 			"rune": {
 				"id": 9,
 				"name": "Shrike Rune",
@@ -3542,7 +3542,7 @@
 			"faceId": 73,
 			"name": "Kessler",
 			"nameStringId": 34,
-			"portrait": "/data/suikoden/suikoden-1/portraits/040.png",
+			"portrait": "/suikoden/suikoden-1/portraits/040.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3578,7 +3578,7 @@
 			"faceId": 74,
 			"name": "Kimberly",
 			"nameStringId": 35,
-			"portrait": "/data/suikoden/suikoden-1/portraits/045.png",
+			"portrait": "/suikoden/suikoden-1/portraits/045.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3614,7 +3614,7 @@
 			"faceId": 78,
 			"name": "Kirke",
 			"nameStringId": 39,
-			"portrait": "/data/suikoden/suikoden-1/portraits/081.png",
+			"portrait": "/suikoden/suikoden-1/portraits/081.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3650,7 +3650,7 @@
 			"faceId": 75,
 			"name": "Kirkis",
 			"nameStringId": 36,
-			"portrait": "/data/suikoden/suikoden-1/portraits/004.png",
+			"portrait": "/suikoden/suikoden-1/portraits/004.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3686,7 +3686,7 @@
 			"faceId": 51,
 			"name": "Kreutz",
 			"nameStringId": 12,
-			"portrait": "/data/suikoden/suikoden-1/portraits/074.png",
+			"portrait": "/suikoden/suikoden-1/portraits/074.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3722,7 +3722,7 @@
 			"faceId": 50,
 			"name": "Krin",
 			"nameStringId": 11,
-			"portrait": "/data/suikoden/suikoden-1/portraits/015.png",
+			"portrait": "/suikoden/suikoden-1/portraits/015.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3758,7 +3758,7 @@
 			"faceId": 48,
 			"name": "Kuromimi",
 			"nameStringId": 9,
-			"portrait": "/data/suikoden/suikoden-1/portraits/014.png",
+			"portrait": "/suikoden/suikoden-1/portraits/014.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3794,7 +3794,7 @@
 			"faceId": 79,
 			"name": "Kwanda",
 			"nameStringId": 40,
-			"portrait": "/data/suikoden/suikoden-1/portraits/025.png",
+			"portrait": "/suikoden/suikoden-1/portraits/025.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3830,7 +3830,7 @@
 			"faceId": 80,
 			"name": "Leonardo",
 			"nameStringId": 41,
-			"portrait": "/data/suikoden/suikoden-1/portraits/041.png",
+			"portrait": "/suikoden/suikoden-1/portraits/041.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3866,7 +3866,7 @@
 			"faceId": 98,
 			"name": "Lepant",
 			"nameStringId": 59,
-			"portrait": "/data/suikoden/suikoden-1/portraits/030.png",
+			"portrait": "/suikoden/suikoden-1/portraits/030.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3902,7 +3902,7 @@
 			"faceId": 99,
 			"name": "Lester",
 			"nameStringId": 60,
-			"portrait": "/data/suikoden/suikoden-1/portraits/102.png",
+			"portrait": "/suikoden/suikoden-1/portraits/102.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3938,7 +3938,7 @@
 			"faceId": 101,
 			"name": "Liukan",
 			"nameStringId": 62,
-			"portrait": "/data/suikoden/suikoden-1/portraits/007.png",
+			"portrait": "/suikoden/suikoden-1/portraits/007.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3974,7 +3974,7 @@
 			"faceId": 100,
 			"name": "Lorelai",
 			"nameStringId": 61,
-			"portrait": "/data/suikoden/suikoden-1/portraits/047.png",
+			"portrait": "/suikoden/suikoden-1/portraits/047.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4010,7 +4010,7 @@
 			"faceId": 81,
 			"name": "Lotte",
 			"nameStringId": 42,
-			"portrait": "/data/suikoden/suikoden-1/portraits/056.png",
+			"portrait": "/suikoden/suikoden-1/portraits/056.png",
 			"rune": {
 				"id": 6,
 				"name": "Earth Rune",
@@ -4051,7 +4051,7 @@
 			"faceId": 83,
 			"name": "Luc",
 			"nameStringId": 44,
-			"portrait": "/data/suikoden/suikoden-1/portraits/026.png",
+			"portrait": "/suikoden/suikoden-1/portraits/026.png",
 			"rune": {
 				"id": 4,
 				"name": "Wind Rune",
@@ -4092,7 +4092,7 @@
 			"faceId": 84,
 			"name": "Maas",
 			"nameStringId": 45,
-			"portrait": "/data/suikoden/suikoden-1/portraits/070.png",
+			"portrait": "/suikoden/suikoden-1/portraits/070.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4128,7 +4128,7 @@
 			"faceId": 86,
 			"name": "Mace",
 			"nameStringId": 47,
-			"portrait": "/data/suikoden/suikoden-1/portraits/071.png",
+			"portrait": "/suikoden/suikoden-1/portraits/071.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4164,7 +4164,7 @@
 			"faceId": 88,
 			"name": "Meese",
 			"nameStringId": 49,
-			"portrait": "/data/suikoden/suikoden-1/portraits/069.png",
+			"portrait": "/suikoden/suikoden-1/portraits/069.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4200,7 +4200,7 @@
 			"faceId": 85,
 			"name": "Meg",
 			"nameStringId": 46,
-			"portrait": "/data/suikoden/suikoden-1/portraits/076.png",
+			"portrait": "/suikoden/suikoden-1/portraits/076.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4236,7 +4236,7 @@
 			"faceId": 91,
 			"name": "Milia",
 			"nameStringId": 52,
-			"portrait": "/data/suikoden/suikoden-1/portraits/029.png",
+			"portrait": "/suikoden/suikoden-1/portraits/029.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4272,7 +4272,7 @@
 			"faceId": 87,
 			"name": "Milich",
 			"nameStringId": 48,
-			"portrait": "/data/suikoden/suikoden-1/portraits/028.png",
+			"portrait": "/suikoden/suikoden-1/portraits/028.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4308,7 +4308,7 @@
 			"faceId": 93,
 			"name": "Mina",
 			"nameStringId": 54,
-			"portrait": "/data/suikoden/suikoden-1/portraits/061.png",
+			"portrait": "/suikoden/suikoden-1/portraits/061.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4344,7 +4344,7 @@
 			"faceId": 92,
 			"name": "Moose",
 			"nameStringId": 53,
-			"portrait": "/data/suikoden/suikoden-1/portraits/072.png",
+			"portrait": "/suikoden/suikoden-1/portraits/072.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4380,7 +4380,7 @@
 			"faceId": 89,
 			"name": "Morgan",
 			"nameStringId": 50,
-			"portrait": "/data/suikoden/suikoden-1/portraits/052.png",
+			"portrait": "/suikoden/suikoden-1/portraits/052.png",
 			"rune": {
 				"id": 16,
 				"name": "Counter Rune",
@@ -4421,7 +4421,7 @@
 			"faceId": 90,
 			"name": "Mose",
 			"nameStringId": 51,
-			"portrait": "/data/suikoden/suikoden-1/portraits/005.png",
+			"portrait": "/suikoden/suikoden-1/portraits/005.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4457,7 +4457,7 @@
 			"faceId": 94,
 			"name": "Odessa",
 			"nameStringId": 55,
-			"portrait": "/data/suikoden/suikoden-1/portraits/109.png",
+			"portrait": "/suikoden/suikoden-1/portraits/109.png",
 			"rune": {
 				"id": 4,
 				"name": "Wind Rune",
@@ -4498,7 +4498,7 @@
 			"faceId": 95,
 			"name": "Pahn",
 			"nameStringId": 56,
-			"portrait": "/data/suikoden/suikoden-1/portraits/006.png",
+			"portrait": "/suikoden/suikoden-1/portraits/006.png",
 			"rune": {
 				"id": 8,
 				"name": "Boar Rune",
@@ -4539,7 +4539,7 @@
 			"faceId": 96,
 			"name": "Pesmerga",
 			"nameStringId": 57,
-			"portrait": "/data/suikoden/suikoden-1/portraits/107.png",
+			"portrait": "/suikoden/suikoden-1/portraits/107.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4575,7 +4575,7 @@
 			"faceId": 97,
 			"name": "Quincy",
 			"nameStringId": 58,
-			"portrait": "/data/suikoden/suikoden-1/portraits/068.png",
+			"portrait": "/suikoden/suikoden-1/portraits/068.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4611,7 +4611,7 @@
 			"faceId": 45,
 			"name": "Ronnie Bell",
 			"nameStringId": 6,
-			"portrait": "/data/suikoden/suikoden-1/portraits/013.png",
+			"portrait": "/suikoden/suikoden-1/portraits/013.png",
 			"rune": {
 				"id": 11,
 				"name": "Blaze Rune",
@@ -4652,7 +4652,7 @@
 			"faceId": 82,
 			"name": "Rubi",
 			"nameStringId": 43,
-			"portrait": "/data/suikoden/suikoden-1/portraits/051.png",
+			"portrait": "/suikoden/suikoden-1/portraits/051.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4688,7 +4688,7 @@
 			"faceId": 102,
 			"name": "Sansuke",
 			"nameStringId": 63,
-			"portrait": "/data/suikoden/suikoden-1/portraits/095.png",
+			"portrait": "/suikoden/suikoden-1/portraits/095.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4724,7 +4724,7 @@
 			"faceId": 103,
 			"name": "Sarah",
 			"nameStringId": 64,
-			"portrait": "/data/suikoden/suikoden-1/portraits/054.png",
+			"portrait": "/suikoden/suikoden-1/portraits/054.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4760,7 +4760,7 @@
 			"faceId": 104,
 			"name": "Sergei",
 			"nameStringId": 65,
-			"portrait": "/data/suikoden/suikoden-1/portraits/092.png",
+			"portrait": "/suikoden/suikoden-1/portraits/092.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4796,7 +4796,7 @@
 			"faceId": 110,
 			"name": "Sheena",
 			"nameStringId": 71,
-			"portrait": "/data/suikoden/suikoden-1/portraits/062.png",
+			"portrait": "/suikoden/suikoden-1/portraits/062.png",
 			"rune": {
 				"id": 5,
 				"name": "Lightning Rune",
@@ -4837,7 +4837,7 @@
 			"faceId": 108,
 			"name": "Sonya",
 			"nameStringId": 69,
-			"portrait": "/data/suikoden/suikoden-1/portraits/010.png",
+			"portrait": "/suikoden/suikoden-1/portraits/010.png",
 			"rune": {
 				"id": 3,
 				"name": "Water Rune",
@@ -4878,7 +4878,7 @@
 			"faceId": 109,
 			"name": "Stallion",
 			"nameStringId": 70,
-			"portrait": "/data/suikoden/suikoden-1/portraits/075.png",
+			"portrait": "/suikoden/suikoden-1/portraits/075.png",
 			"rune": {
 				"id": 33,
 				"name": "True Holy Rune",
@@ -4919,7 +4919,7 @@
 			"faceId": 106,
 			"name": "Sydonia",
 			"nameStringId": 67,
-			"portrait": "/data/suikoden/suikoden-1/portraits/031.png",
+			"portrait": "/suikoden/suikoden-1/portraits/031.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4955,7 +4955,7 @@
 			"faceId": 107,
 			"name": "Sylvina",
 			"nameStringId": 68,
-			"portrait": "/data/suikoden/suikoden-1/portraits/009.png",
+			"portrait": "/suikoden/suikoden-1/portraits/009.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4991,7 +4991,7 @@
 			"faceId": 111,
 			"name": "Tai Ho",
 			"nameStringId": 72,
-			"portrait": "/data/suikoden/suikoden-1/portraits/032.png",
+			"portrait": "/suikoden/suikoden-1/portraits/032.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5027,7 +5027,7 @@
 			"faceId": 112,
 			"name": "Ted",
 			"nameStringId": 73,
-			"portrait": "/data/suikoden/suikoden-1/portraits/108.png",
+			"portrait": "/suikoden/suikoden-1/portraits/108.png",
 			"rune": {
 				"id": 32,
 				"name": "Soul Eater",
@@ -5068,7 +5068,7 @@
 			"faceId": 113,
 			"name": "Tengaar",
 			"nameStringId": 74,
-			"portrait": "/data/suikoden/suikoden-1/portraits/033.png",
+			"portrait": "/suikoden/suikoden-1/portraits/033.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5104,7 +5104,7 @@
 			"faceId": 115,
 			"name": "Valeria",
 			"nameStringId": 76,
-			"portrait": "/data/suikoden/suikoden-1/portraits/036.png",
+			"portrait": "/suikoden/suikoden-1/portraits/036.png",
 			"rune": {
 				"id": 10,
 				"name": "Falcon Rune",
@@ -5145,7 +5145,7 @@
 			"faceId": 44,
 			"name": "Varkas",
 			"nameStringId": 5,
-			"portrait": "/data/suikoden/suikoden-1/portraits/012.png",
+			"portrait": "/suikoden/suikoden-1/portraits/012.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5181,7 +5181,7 @@
 			"faceId": 114,
 			"name": "Viktor",
 			"nameStringId": 75,
-			"portrait": "/data/suikoden/suikoden-1/portraits/035.png",
+			"portrait": "/suikoden/suikoden-1/portraits/035.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5217,7 +5217,7 @@
 			"faceId": 116,
 			"name": "Warren",
 			"nameStringId": 77,
-			"portrait": "/data/suikoden/suikoden-1/portraits/037.png",
+			"portrait": "/suikoden/suikoden-1/portraits/037.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5253,7 +5253,7 @@
 			"faceId": 117,
 			"name": "Yam Koo",
 			"nameStringId": 78,
-			"portrait": "/data/suikoden/suikoden-1/portraits/038.png",
+			"portrait": "/suikoden/suikoden-1/portraits/038.png",
 			"rune": null,
 			"baseLevel": 1,
 			"base": {

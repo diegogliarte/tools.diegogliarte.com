@@ -1,0 +1,12480 @@
+{
+	"game": "Suikoden II HD Remaster",
+	"levels": [1, 50, 60, 99],
+	"characters": [
+		{
+			"id": "riou",
+			"gameId": 1,
+			"name": "Riou",
+			"portrait": "/suikoden/suikoden-2/portraits/001.png",
+			"ranks": {
+				"power": 6,
+				"skill": 7,
+				"defense": 4,
+				"magic": 5,
+				"magicDefense": 5,
+				"speed": 6,
+				"luck": 7,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 80,
+						"max": 129
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 89,
+						"max": 148
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 89,
+						"max": 187
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "abizboah",
+			"gameId": 49,
+			"name": "Abizboah",
+			"portrait": "/suikoden/suikoden-2/portraits/049.png",
+			"ranks": {
+				"power": 7,
+				"skill": 2,
+				"defense": 6,
+				"magic": 1,
+				"magicDefense": 1,
+				"speed": 0,
+				"luck": 5,
+				"hp": 11
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 11,
+						"max": 11
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 10,
+						"max": 10
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 70,
+						"max": 70
+					}
+				},
+				"50": {
+					"power": {
+						"min": 130,
+						"max": 179
+					},
+					"skill": {
+						"min": 60,
+						"max": 109
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 29,
+						"max": 78
+					},
+					"speed": {
+						"min": 10,
+						"max": 59
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 714,
+						"max": 812
+					}
+				},
+				"60": {
+					"power": {
+						"min": 148,
+						"max": 207
+					},
+					"skill": {
+						"min": 69,
+						"max": 128
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 29,
+						"max": 88
+					},
+					"speed": {
+						"min": 10,
+						"max": 69
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 788,
+						"max": 906
+					}
+				},
+				"99": {
+					"power": {
+						"min": 148,
+						"max": 246
+					},
+					"skill": {
+						"min": 69,
+						"max": 167
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 29,
+						"max": 127
+					},
+					"speed": {
+						"min": 10,
+						"max": 108
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 866,
+						"max": 1062
+					}
+				}
+			}
+		},
+		{
+			"id": "amada",
+			"gameId": 37,
+			"name": "Amada",
+			"portrait": "/suikoden/suikoden-2/portraits/037.png",
+			"ranks": {
+				"power": 5,
+				"skill": 3,
+				"defense": 5,
+				"magic": 2,
+				"magicDefense": 3,
+				"speed": 3,
+				"luck": 4,
+				"hp": 7
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 28,
+						"max": 28
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 567,
+						"max": 665
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 670,
+						"max": 788
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 826,
+						"max": 1022
+					}
+				}
+			}
+		},
+		{
+			"id": "anita",
+			"gameId": 39,
+			"name": "Anita",
+			"portrait": "/suikoden/suikoden-2/portraits/039.png",
+			"ranks": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"magic": 4,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 4,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "ayda",
+			"gameId": 43,
+			"name": "Ayda",
+			"portrait": "/suikoden/suikoden-2/portraits/043.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 6,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "badeaux",
+			"gameId": 51,
+			"name": "Badeaux",
+			"portrait": "/suikoden/suikoden-2/portraits/051.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 3,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "bob",
+			"gameId": 40,
+			"name": "Bob",
+			"portrait": "/suikoden/suikoden-2/portraits/040.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 6,
+				"speed": 5,
+				"luck": 2,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "bolgan",
+			"gameId": 21,
+			"name": "Bolgan",
+			"portrait": "/suikoden/suikoden-2/portraits/021.png",
+			"ranks": {
+				"power": 7,
+				"skill": 2,
+				"defense": 5,
+				"magic": 1,
+				"magicDefense": 3,
+				"speed": 1,
+				"luck": 6,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 11,
+						"max": 11
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 11,
+						"max": 11
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 130,
+						"max": 179
+					},
+					"skill": {
+						"min": 60,
+						"max": 109
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 29,
+						"max": 78
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 148,
+						"max": 207
+					},
+					"skill": {
+						"min": 69,
+						"max": 128
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 29,
+						"max": 88
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 148,
+						"max": 246
+					},
+					"skill": {
+						"min": 69,
+						"max": 167
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 29,
+						"max": 127
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "camus",
+			"gameId": 33,
+			"name": "Camus",
+			"portrait": "/suikoden/suikoden-2/portraits/033.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 5,
+				"magic": 4,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "chaco",
+			"gameId": 54,
+			"name": "Chaco",
+			"portrait": "/suikoden/suikoden-2/portraits/054.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 6,
+				"speed": 5,
+				"luck": 6,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "chuchara",
+			"gameId": 79,
+			"name": "Chuchara",
+			"portrait": "/suikoden/suikoden-2/portraits/079.png",
+			"ranks": {
+				"power": 12,
+				"skill": 5,
+				"defense": 5,
+				"magic": 2,
+				"magicDefense": 2,
+				"speed": 3,
+				"luck": 6,
+				"hp": 10
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 6,
+						"max": 6
+					}
+				},
+				"50": {
+					"power": {
+						"min": 111,
+						"max": 160
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 225,
+						"max": 323
+					}
+				},
+				"60": {
+					"power": {
+						"min": 130,
+						"max": 189
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 268,
+						"max": 386
+					}
+				},
+				"99": {
+					"power": {
+						"min": 169,
+						"max": 267
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 892,
+						"max": 1088
+					}
+				}
+			}
+		},
+		{
+			"id": "clive",
+			"gameId": 6,
+			"name": "Clive",
+			"portrait": "/suikoden/suikoden-2/portraits/006.png",
+			"ranks": {
+				"power": 4,
+				"skill": 8,
+				"defense": 3,
+				"magic": 2,
+				"magicDefense": 4,
+				"speed": 6,
+				"luck": 2,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 148,
+						"max": 197
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 166,
+						"max": 225
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 166,
+						"max": 264
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "eilie",
+			"gameId": 19,
+			"name": "Eilie",
+			"portrait": "/suikoden/suikoden-2/portraits/019.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"magic": 4,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "feather",
+			"gameId": 50,
+			"name": "Feather",
+			"portrait": "/suikoden/suikoden-2/portraits/050.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 5,
+				"luck": 4,
+				"hp": 9
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 50,
+						"max": 50
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 591,
+						"max": 689
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 657,
+						"max": 775
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 774,
+						"max": 970
+					}
+				}
+			}
+		},
+		{
+			"id": "flik",
+			"gameId": 2,
+			"name": "Flik",
+			"portrait": "/suikoden/suikoden-2/portraits/002.png",
+			"ranks": {
+				"power": 6,
+				"skill": 6,
+				"defense": 5,
+				"magic": 6,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 2,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 129,
+						"max": 178
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 147,
+						"max": 206
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 147,
+						"max": 245
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "freed-y",
+			"gameId": 35,
+			"name": "Freed Y",
+			"portrait": "/suikoden/suikoden-2/portraits/035.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 7,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "futch",
+			"gameId": 9,
+			"name": "Futch",
+			"portrait": "/suikoden/suikoden-2/portraits/009.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 6,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "gabotcha",
+			"gameId": 29,
+			"name": "Gabotcha",
+			"portrait": "/suikoden/suikoden-2/portraits/029.png",
+			"ranks": {
+				"power": 3,
+				"skill": 6,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 5,
+				"luck": 6,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "gadget",
+			"gameId": 42,
+			"name": "Gadget",
+			"portrait": "/suikoden/suikoden-2/portraits/042.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 7,
+				"magic": 0,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 3,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 14,
+						"max": 14
+					},
+					"magic": {
+						"min": 10,
+						"max": 10
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 130,
+						"max": 179
+					},
+					"magic": {
+						"min": 10,
+						"max": 59
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 148,
+						"max": 207
+					},
+					"magic": {
+						"min": 10,
+						"max": 69
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 148,
+						"max": 246
+					},
+					"magic": {
+						"min": 10,
+						"max": 108
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "gantetsu",
+			"gameId": 70,
+			"name": "Gantetsu",
+			"portrait": "/suikoden/suikoden-2/portraits/070.png",
+			"ranks": {
+				"power": 4,
+				"skill": 3,
+				"defense": 5,
+				"magic": 4,
+				"magicDefense": 5,
+				"speed": 3,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "gengen",
+			"gameId": 28,
+			"name": "Gengen",
+			"portrait": "/suikoden/suikoden-2/portraits/028.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 2,
+				"speed": 4,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "genshu",
+			"gameId": 47,
+			"name": "Genshu",
+			"portrait": "/suikoden/suikoden-2/portraits/047.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 5,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "georg",
+			"gameId": 11,
+			"name": "Georg",
+			"portrait": "/suikoden/suikoden-2/portraits/011.png",
+			"ranks": {
+				"power": 8,
+				"skill": 7,
+				"defense": 6,
+				"magic": 0,
+				"magicDefense": 0,
+				"speed": 6,
+				"luck": 5,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 10,
+						"max": 10
+					},
+					"magicDefense": {
+						"min": 10,
+						"max": 10
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 148,
+						"max": 197
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 10,
+						"max": 59
+					},
+					"magicDefense": {
+						"min": 10,
+						"max": 59
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 166,
+						"max": 225
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 10,
+						"max": 69
+					},
+					"magicDefense": {
+						"min": 10,
+						"max": 69
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 166,
+						"max": 264
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 10,
+						"max": 108
+					},
+					"magicDefense": {
+						"min": 10,
+						"max": 108
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "gijimu",
+			"gameId": 58,
+			"name": "Gijimu",
+			"portrait": "/suikoden/suikoden-2/portraits/058.png",
+			"ranks": {
+				"power": 6,
+				"skill": 3,
+				"defense": 5,
+				"magic": 2,
+				"magicDefense": 3,
+				"speed": 4,
+				"luck": 4,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "hai-yo",
+			"gameId": 66,
+			"name": "Hai Yo",
+			"portrait": "/suikoden/suikoden-2/portraits/066.png",
+			"ranks": {
+				"power": 3,
+				"skill": 3,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 4,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "hanna",
+			"gameId": 23,
+			"name": "Hanna",
+			"portrait": "/suikoden/suikoden-2/portraits/023.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 6,
+				"magic": 2,
+				"magicDefense": 3,
+				"speed": 3,
+				"luck": 4,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "hauser",
+			"gameId": 34,
+			"name": "Hauser",
+			"portrait": "/suikoden/suikoden-2/portraits/034.png",
+			"ranks": {
+				"power": 7,
+				"skill": 4,
+				"defense": 6,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 3,
+				"luck": 3,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 130,
+						"max": 179
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 148,
+						"max": 207
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 148,
+						"max": 246
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "hix",
+			"gameId": 7,
+			"name": "Hix",
+			"portrait": "/suikoden/suikoden-2/portraits/007.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "hoi",
+			"gameId": 71,
+			"name": "Hoi",
+			"portrait": "/suikoden/suikoden-2/portraits/071.png",
+			"ranks": {
+				"power": 3,
+				"skill": 5,
+				"defense": 3,
+				"magic": 2,
+				"magicDefense": 2,
+				"speed": 6,
+				"luck": 7,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "humphrey",
+			"gameId": 10,
+			"name": "Humphrey",
+			"portrait": "/suikoden/suikoden-2/portraits/010.png",
+			"ranks": {
+				"power": 7,
+				"skill": 4,
+				"defense": 8,
+				"magic": 1,
+				"magicDefense": 3,
+				"speed": 2,
+				"luck": 2,
+				"hp": 7
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 14,
+						"max": 14
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 11,
+						"max": 11
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 28,
+						"max": 28
+					}
+				},
+				"50": {
+					"power": {
+						"min": 130,
+						"max": 179
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 148,
+						"max": 197
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 60,
+						"max": 109
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 567,
+						"max": 665
+					}
+				},
+				"60": {
+					"power": {
+						"min": 148,
+						"max": 207
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 166,
+						"max": 225
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 69,
+						"max": 128
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 670,
+						"max": 788
+					}
+				},
+				"99": {
+					"power": {
+						"min": 148,
+						"max": 246
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 166,
+						"max": 264
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 69,
+						"max": 167
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 826,
+						"max": 1022
+					}
+				}
+			}
+		},
+		{
+			"id": "jowy",
+			"gameId": 80,
+			"name": "Jowy",
+			"portrait": "/suikoden/suikoden-2/portraits/080.png",
+			"ranks": {
+				"power": 5,
+				"skill": 7,
+				"defense": 5,
+				"magic": 7,
+				"magicDefense": 6,
+				"speed": 6,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 14,
+						"max": 14
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 130,
+						"max": 179
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 148,
+						"max": 207
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 148,
+						"max": 246
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "kahn",
+			"gameId": 36,
+			"name": "Kahn",
+			"portrait": "/suikoden/suikoden-2/portraits/036.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"magic": 5,
+				"magicDefense": 5,
+				"speed": 4,
+				"luck": 3,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 80,
+						"max": 129
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 89,
+						"max": 148
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 89,
+						"max": 187
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "karen",
+			"gameId": 25,
+			"name": "Karen",
+			"portrait": "/suikoden/suikoden-2/portraits/025.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 3,
+				"magic": 4,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "kasumi",
+			"gameId": 73,
+			"name": "Kasumi",
+			"portrait": "/suikoden/suikoden-2/portraits/073.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 8,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 148,
+						"max": 197
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 166,
+						"max": 225
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 166,
+						"max": 264
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "killey",
+			"gameId": 44,
+			"name": "Killey",
+			"portrait": "/suikoden/suikoden-2/portraits/044.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "kinnison",
+			"gameId": 30,
+			"name": "Kinnison",
+			"portrait": "/suikoden/suikoden-2/portraits/030.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "koyu",
+			"gameId": 59,
+			"name": "Koyu",
+			"portrait": "/suikoden/suikoden-2/portraits/059.png",
+			"ranks": {
+				"power": 3,
+				"skill": 4,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "long-chan-chan",
+			"gameId": 69,
+			"name": "Long Chan-Chan",
+			"portrait": "/suikoden/suikoden-2/portraits/069.png",
+			"ranks": {
+				"power": 5,
+				"skill": 7,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 6,
+				"luck": 6,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 240,
+						"max": 240
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 694,
+						"max": 792
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 788,
+						"max": 906
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 944,
+						"max": 1140
+					}
+				}
+			}
+		},
+		{
+			"id": "lo-wen",
+			"gameId": 60,
+			"name": "Lo Wen",
+			"portrait": "/suikoden/suikoden-2/portraits/060.png",
+			"ranks": {
+				"power": 5,
+				"skill": 4,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 5,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "lorelai",
+			"gameId": 14,
+			"name": "Lorelai",
+			"portrait": "/suikoden/suikoden-2/portraits/014.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"magic": 4,
+				"magicDefense": 6,
+				"speed": 5,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "luc",
+			"gameId": 53,
+			"name": "Luc",
+			"portrait": "/suikoden/suikoden-2/portraits/053.png",
+			"ranks": {
+				"power": 0,
+				"skill": 5,
+				"defense": 0,
+				"magic": 8,
+				"magicDefense": 7,
+				"speed": 6,
+				"luck": 0,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 10,
+						"max": 10
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 10,
+						"max": 10
+					},
+					"magic": {
+						"min": 14,
+						"max": 14
+					},
+					"magicDefense": {
+						"min": 14,
+						"max": 14
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 10,
+						"max": 10
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 10,
+						"max": 59
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 10,
+						"max": 59
+					},
+					"magic": {
+						"min": 148,
+						"max": 197
+					},
+					"magicDefense": {
+						"min": 130,
+						"max": 179
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 10,
+						"max": 59
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 10,
+						"max": 69
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 10,
+						"max": 69
+					},
+					"magic": {
+						"min": 166,
+						"max": 225
+					},
+					"magicDefense": {
+						"min": 148,
+						"max": 207
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 10,
+						"max": 69
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 10,
+						"max": 108
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 10,
+						"max": 108
+					},
+					"magic": {
+						"min": 166,
+						"max": 264
+					},
+					"magicDefense": {
+						"min": 148,
+						"max": 246
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 10,
+						"max": 108
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "makumaku",
+			"gameId": 75,
+			"name": "Makumaku",
+			"portrait": "/suikoden/suikoden-2/portraits/075.png",
+			"ranks": {
+				"power": 1,
+				"skill": 3,
+				"defense": 2,
+				"magic": 4,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 3,
+				"hp": 1
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 11,
+						"max": 11
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 13,
+						"max": 13
+					}
+				},
+				"50": {
+					"power": {
+						"min": 29,
+						"max": 78
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 271,
+						"max": 369
+					}
+				},
+				"60": {
+					"power": {
+						"min": 29,
+						"max": 88
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 328,
+						"max": 446
+					}
+				},
+				"99": {
+					"power": {
+						"min": 29,
+						"max": 127
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 445,
+						"max": 641
+					}
+				}
+			}
+		},
+		{
+			"id": "mazus",
+			"gameId": 61,
+			"name": "Mazus",
+			"portrait": "/suikoden/suikoden-2/portraits/061.png",
+			"ranks": {
+				"power": 3,
+				"skill": 4,
+				"defense": 2,
+				"magic": 7,
+				"magicDefense": 8,
+				"speed": 4,
+				"luck": 1,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 14,
+						"max": 14
+					},
+					"magicDefense": {
+						"min": 14,
+						"max": 14
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 130,
+						"max": 179
+					},
+					"magicDefense": {
+						"min": 148,
+						"max": 197
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 29,
+						"max": 78
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 148,
+						"max": 207
+					},
+					"magicDefense": {
+						"min": 166,
+						"max": 225
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 29,
+						"max": 88
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 148,
+						"max": 246
+					},
+					"magicDefense": {
+						"min": 166,
+						"max": 264
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 29,
+						"max": 127
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "mcdohl",
+			"gameId": 82,
+			"name": "McDohl",
+			"portrait": "/suikoden/suikoden-2/portraits/082.png",
+			"ranks": {
+				"power": 6,
+				"skill": 7,
+				"defense": 6,
+				"magic": 7,
+				"magicDefense": 6,
+				"speed": 5,
+				"luck": 6,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 14,
+						"max": 14
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 130,
+						"max": 179
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 148,
+						"max": 207
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 148,
+						"max": 246
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "meg",
+			"gameId": 41,
+			"name": "Meg",
+			"portrait": "/suikoden/suikoden-2/portraits/041.png",
+			"ranks": {
+				"power": 3,
+				"skill": 5,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 4,
+				"luck": 7,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "mekumeku",
+			"gameId": 77,
+			"name": "Mekumeku",
+			"portrait": "/suikoden/suikoden-2/portraits/077.png",
+			"ranks": {
+				"power": 3,
+				"skill": 3,
+				"defense": 2,
+				"magic": 2,
+				"magicDefense": 2,
+				"speed": 4,
+				"luck": 5,
+				"hp": 2
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 13,
+						"max": 13
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 320,
+						"max": 418
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 387,
+						"max": 505
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 543,
+						"max": 739
+					}
+				}
+			}
+		},
+		{
+			"id": "miklotov",
+			"gameId": 32,
+			"name": "Miklotov",
+			"portrait": "/suikoden/suikoden-2/portraits/032.png",
+			"ranks": {
+				"power": 6,
+				"skill": 4,
+				"defense": 6,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 4,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 129,
+						"max": 178
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 147,
+						"max": 206
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 147,
+						"max": 245
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "mikumiku",
+			"gameId": 76,
+			"name": "Mikumiku",
+			"portrait": "/suikoden/suikoden-2/portraits/076.png",
+			"ranks": {
+				"power": 2,
+				"skill": 3,
+				"defense": 2,
+				"magic": 2,
+				"magicDefense": 2,
+				"speed": 7,
+				"luck": 3,
+				"hp": 2
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 11,
+						"max": 11
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 13,
+						"max": 13
+					}
+				},
+				"50": {
+					"power": {
+						"min": 60,
+						"max": 109
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 130,
+						"max": 179
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 320,
+						"max": 418
+					}
+				},
+				"60": {
+					"power": {
+						"min": 69,
+						"max": 128
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 148,
+						"max": 207
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 387,
+						"max": 505
+					}
+				},
+				"99": {
+					"power": {
+						"min": 69,
+						"max": 167
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 148,
+						"max": 246
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 543,
+						"max": 739
+					}
+				}
+			}
+		},
+		{
+			"id": "milie",
+			"gameId": 24,
+			"name": "Milie",
+			"portrait": "/suikoden/suikoden-2/portraits/024.png",
+			"ranks": {
+				"power": 2,
+				"skill": 3,
+				"defense": 3,
+				"magic": 4,
+				"magicDefense": 6,
+				"speed": 4,
+				"luck": 7,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 11,
+						"max": 11
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 60,
+						"max": 109
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 69,
+						"max": 128
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 69,
+						"max": 167
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "mokumoku",
+			"gameId": 78,
+			"name": "MokuMoku",
+			"portrait": "/suikoden/suikoden-2/portraits/078.png",
+			"ranks": {
+				"power": 4,
+				"skill": 1,
+				"defense": 4,
+				"magic": 1,
+				"magicDefense": 3,
+				"speed": 3,
+				"luck": 3,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 11,
+						"max": 11
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 29,
+						"max": 78
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 29,
+						"max": 88
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 29,
+						"max": 127
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "mondo",
+			"gameId": 63,
+			"name": "Mondo",
+			"portrait": "/suikoden/suikoden-2/portraits/063.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 4,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "mukumuku",
+			"gameId": 48,
+			"name": "Mukumuku",
+			"portrait": "/suikoden/suikoden-2/portraits/048.png",
+			"ranks": {
+				"power": 3,
+				"skill": 3,
+				"defense": 2,
+				"magic": 2,
+				"magicDefense": 3,
+				"speed": 5,
+				"luck": 3,
+				"hp": 2
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 13,
+						"max": 13
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 320,
+						"max": 418
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 387,
+						"max": 505
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 543,
+						"max": 739
+					}
+				}
+			}
+		},
+		{
+			"id": "nanami",
+			"gameId": 18,
+			"name": "Nanami",
+			"portrait": "/suikoden/suikoden-2/portraits/018.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 7,
+				"luck": 5,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 130,
+						"max": 179
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 148,
+						"max": 207
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 148,
+						"max": 246
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "nina",
+			"gameId": 55,
+			"name": "Nina",
+			"portrait": "/suikoden/suikoden-2/portraits/055.png",
+			"ranks": {
+				"power": 4,
+				"skill": 3,
+				"defense": 4,
+				"magic": 5,
+				"magicDefense": 6,
+				"speed": 4,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 80,
+						"max": 129
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 89,
+						"max": 148
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 89,
+						"max": 187
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "oulan",
+			"gameId": 46,
+			"name": "Oulan",
+			"portrait": "/suikoden/suikoden-2/portraits/046.png",
+			"ranks": {
+				"power": 5,
+				"skill": 4,
+				"defense": 7,
+				"magic": 1,
+				"magicDefense": 7,
+				"speed": 3,
+				"luck": 1,
+				"hp": 7
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 14,
+						"max": 14
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 14,
+						"max": 14
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 28,
+						"max": 28
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 130,
+						"max": 179
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 130,
+						"max": 179
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 29,
+						"max": 78
+					},
+					"hp": {
+						"min": 567,
+						"max": 665
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 148,
+						"max": 207
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 148,
+						"max": 207
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 29,
+						"max": 88
+					},
+					"hp": {
+						"min": 670,
+						"max": 788
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 148,
+						"max": 246
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 148,
+						"max": 246
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 29,
+						"max": 127
+					},
+					"hp": {
+						"min": 826,
+						"max": 1022
+					}
+				}
+			}
+		},
+		{
+			"id": "pesmerga",
+			"gameId": 13,
+			"name": "Pesmerga",
+			"portrait": "/suikoden/suikoden-2/portraits/013.png",
+			"ranks": {
+				"power": 8,
+				"skill": 5,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 6,
+				"speed": 3,
+				"luck": 1,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 148,
+						"max": 197
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 29,
+						"max": 78
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 166,
+						"max": 225
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 29,
+						"max": 88
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 166,
+						"max": 264
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 29,
+						"max": 127
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "rikimaru",
+			"gameId": 16,
+			"name": "Rikimaru",
+			"portrait": "/suikoden/suikoden-2/portraits/016.png",
+			"ranks": {
+				"power": 6,
+				"skill": 4,
+				"defense": 5,
+				"magic": 2,
+				"magicDefense": 2,
+				"speed": 3,
+				"luck": 3,
+				"hp": 8
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 30,
+						"max": 30
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 636,
+						"max": 734
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 748,
+						"max": 866
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 904,
+						"max": 1100
+					}
+				}
+			}
+		},
+		{
+			"id": "rina",
+			"gameId": 20,
+			"name": "Rina",
+			"portrait": "/suikoden/suikoden-2/portraits/020.png",
+			"ranks": {
+				"power": 3,
+				"skill": 4,
+				"defense": 3,
+				"magic": 6,
+				"magicDefense": 6,
+				"speed": 4,
+				"luck": 4,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 129,
+						"max": 178
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 147,
+						"max": 206
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 147,
+						"max": 245
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "rulodia",
+			"gameId": 74,
+			"name": "Rulodia",
+			"portrait": "/suikoden/suikoden-2/portraits/074.png",
+			"ranks": {
+				"power": 5,
+				"skill": 3,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 2,
+				"luck": 4,
+				"hp": 11
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 11,
+						"max": 11
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 70,
+						"max": 70
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 60,
+						"max": 109
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 714,
+						"max": 812
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 69,
+						"max": 128
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 788,
+						"max": 906
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 69,
+						"max": 167
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 866,
+						"max": 1062
+					}
+				}
+			}
+		},
+		{
+			"id": "sasuke",
+			"gameId": 62,
+			"name": "Sasuke",
+			"portrait": "/suikoden/suikoden-2/portraits/062.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 7,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 130,
+						"max": 179
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 148,
+						"max": 207
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 148,
+						"max": 246
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "sheena",
+			"gameId": 5,
+			"name": "Sheena",
+			"portrait": "/suikoden/suikoden-2/portraits/005.png",
+			"ranks": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"magic": 4,
+				"magicDefense": 5,
+				"speed": 4,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "shilo",
+			"gameId": 31,
+			"name": "Shilo",
+			"portrait": "/suikoden/suikoden-2/portraits/031.png",
+			"ranks": {
+				"power": 4,
+				"skill": 8,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 3,
+				"speed": 4,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 148,
+						"max": 197
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 166,
+						"max": 225
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 166,
+						"max": 264
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "shin",
+			"gameId": 15,
+			"name": "Shin",
+			"portrait": "/suikoden/suikoden-2/portraits/015.png",
+			"ranks": {
+				"power": 5,
+				"skill": 7,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 2,
+				"speed": 4,
+				"luck": 7,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 11,
+						"max": 11
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 60,
+						"max": 109
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 130,
+						"max": 179
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 128
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 148,
+						"max": 207
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 69,
+						"max": 167
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 148,
+						"max": 246
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "shiro",
+			"gameId": 26,
+			"name": "Shiro",
+			"portrait": "/suikoden/suikoden-2/portraits/026.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 7,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 130,
+						"max": 179
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 148,
+						"max": 207
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 148,
+						"max": 246
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "sid",
+			"gameId": 56,
+			"name": "Sid",
+			"portrait": "/suikoden/suikoden-2/portraits/056.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "sierra",
+			"gameId": 45,
+			"name": "Sierra",
+			"portrait": "/suikoden/suikoden-2/portraits/045.png",
+			"ranks": {
+				"power": 4,
+				"skill": 4,
+				"defense": 3,
+				"magic": 6,
+				"magicDefense": 5,
+				"speed": 5,
+				"luck": 2,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 129,
+						"max": 178
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 147,
+						"max": 206
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 147,
+						"max": 245
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "siegfried",
+			"gameId": 72,
+			"name": "Siegfried",
+			"portrait": "/suikoden/suikoden-2/portraits/072.png",
+			"ranks": {
+				"power": 6,
+				"skill": 4,
+				"defense": 4,
+				"magic": 5,
+				"magicDefense": 6,
+				"speed": 3,
+				"luck": 2,
+				"hp": 9
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 50,
+						"max": 50
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 80,
+						"max": 129
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 591,
+						"max": 689
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 89,
+						"max": 148
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 657,
+						"max": 775
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 89,
+						"max": 187
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 774,
+						"max": 970
+					}
+				}
+			}
+		},
+		{
+			"id": "simone",
+			"gameId": 65,
+			"name": "Simone",
+			"portrait": "/suikoden/suikoden-2/portraits/065.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 3,
+				"magic": 4,
+				"magicDefense": 6,
+				"speed": 4,
+				"luck": 3,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "stallion",
+			"gameId": 67,
+			"name": "Stallion",
+			"portrait": "/suikoden/suikoden-2/portraits/067.png",
+			"ranks": {
+				"power": 4,
+				"skill": 5,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 8,
+				"luck": 3,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 14,
+						"max": 14
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 148,
+						"max": 197
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 166,
+						"max": 225
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 166,
+						"max": 264
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "tai-ho",
+			"gameId": 38,
+			"name": "Tai Ho",
+			"portrait": "/suikoden/suikoden-2/portraits/038.png",
+			"ranks": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 5,
+				"speed": 4,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "tengaar",
+			"gameId": 8,
+			"name": "Tengaar",
+			"portrait": "/suikoden/suikoden-2/portraits/008.png",
+			"ranks": {
+				"power": 3,
+				"skill": 4,
+				"defense": 3,
+				"magic": 6,
+				"magicDefense": 5,
+				"speed": 4,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 129,
+						"max": 178
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 147,
+						"max": 206
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 147,
+						"max": 245
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "tomo",
+			"gameId": 17,
+			"name": "Tomo",
+			"portrait": "/suikoden/suikoden-2/portraits/017.png",
+			"ranks": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 5,
+				"luck": 4,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "tsai",
+			"gameId": 52,
+			"name": "Tsai",
+			"portrait": "/suikoden/suikoden-2/portraits/052.png",
+			"ranks": {
+				"power": 4,
+				"skill": 7,
+				"defense": 5,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 14,
+						"max": 14
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 130,
+						"max": 179
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 148,
+						"max": 207
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 148,
+						"max": 246
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "tuta",
+			"gameId": 22,
+			"name": "Tuta",
+			"portrait": "/suikoden/suikoden-2/portraits/022.png",
+			"ranks": {
+				"power": 2,
+				"skill": 3,
+				"defense": 1,
+				"magic": 2,
+				"magicDefense": 3,
+				"speed": 5,
+				"luck": 5,
+				"hp": 0
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 11,
+						"max": 11
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 10,
+						"max": 10
+					}
+				},
+				"50": {
+					"power": {
+						"min": 60,
+						"max": 109
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 29,
+						"max": 78
+					},
+					"magic": {
+						"min": 60,
+						"max": 109
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 80,
+						"max": 129
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 219,
+						"max": 317
+					}
+				},
+				"60": {
+					"power": {
+						"min": 69,
+						"max": 128
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 29,
+						"max": 88
+					},
+					"magic": {
+						"min": 69,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 89,
+						"max": 148
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 267,
+						"max": 385
+					}
+				},
+				"99": {
+					"power": {
+						"min": 69,
+						"max": 167
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 29,
+						"max": 127
+					},
+					"magic": {
+						"min": 69,
+						"max": 167
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 89,
+						"max": 187
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 384,
+						"max": 580
+					}
+				}
+			}
+		},
+		{
+			"id": "valeria",
+			"gameId": 12,
+			"name": "Valeria",
+			"portrait": "/suikoden/suikoden-2/portraits/012.png",
+			"ranks": {
+				"power": 6,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 6,
+				"luck": 5,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 129,
+						"max": 178
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 147,
+						"max": 206
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 147,
+						"max": 245
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		},
+		{
+			"id": "viki",
+			"gameId": 4,
+			"name": "Viki",
+			"portrait": "/suikoden/suikoden-2/portraits/004.png",
+			"ranks": {
+				"power": 2,
+				"skill": 5,
+				"defense": 2,
+				"magic": 6,
+				"magicDefense": 4,
+				"speed": 2,
+				"luck": 8,
+				"hp": 3
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 11,
+						"max": 11
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 11,
+						"max": 11
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 11,
+						"max": 11
+					},
+					"luck": {
+						"min": 14,
+						"max": 14
+					},
+					"hp": {
+						"min": 16,
+						"max": 16
+					}
+				},
+				"50": {
+					"power": {
+						"min": 60,
+						"max": 109
+					},
+					"skill": {
+						"min": 80,
+						"max": 129
+					},
+					"defense": {
+						"min": 60,
+						"max": 109
+					},
+					"magic": {
+						"min": 129,
+						"max": 178
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 60,
+						"max": 109
+					},
+					"luck": {
+						"min": 148,
+						"max": 197
+					},
+					"hp": {
+						"min": 359,
+						"max": 457
+					}
+				},
+				"60": {
+					"power": {
+						"min": 69,
+						"max": 128
+					},
+					"skill": {
+						"min": 89,
+						"max": 148
+					},
+					"defense": {
+						"min": 69,
+						"max": 128
+					},
+					"magic": {
+						"min": 147,
+						"max": 206
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 69,
+						"max": 128
+					},
+					"luck": {
+						"min": 166,
+						"max": 225
+					},
+					"hp": {
+						"min": 426,
+						"max": 544
+					}
+				},
+				"99": {
+					"power": {
+						"min": 69,
+						"max": 167
+					},
+					"skill": {
+						"min": 89,
+						"max": 187
+					},
+					"defense": {
+						"min": 69,
+						"max": 167
+					},
+					"magic": {
+						"min": 147,
+						"max": 245
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 69,
+						"max": 167
+					},
+					"luck": {
+						"min": 166,
+						"max": 264
+					},
+					"hp": {
+						"min": 582,
+						"max": 778
+					}
+				}
+			}
+		},
+		{
+			"id": "viktor",
+			"gameId": 3,
+			"name": "Viktor",
+			"portrait": "/suikoden/suikoden-2/portraits/003.png",
+			"ranks": {
+				"power": 10,
+				"skill": 4,
+				"defense": 7,
+				"magic": 1,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 5,
+				"hp": 6
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 14,
+						"max": 14
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 14,
+						"max": 14
+					},
+					"magic": {
+						"min": 11,
+						"max": 11
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 26,
+						"max": 26
+					}
+				},
+				"50": {
+					"power": {
+						"min": 128,
+						"max": 177
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 130,
+						"max": 179
+					},
+					"magic": {
+						"min": 29,
+						"max": 78
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 516,
+						"max": 614
+					}
+				},
+				"60": {
+					"power": {
+						"min": 137,
+						"max": 196
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 148,
+						"max": 207
+					},
+					"magic": {
+						"min": 29,
+						"max": 88
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 610,
+						"max": 728
+					}
+				},
+				"99": {
+					"power": {
+						"min": 137,
+						"max": 235
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 148,
+						"max": 246
+					},
+					"magic": {
+						"min": 29,
+						"max": 127
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 766,
+						"max": 962
+					}
+				}
+			}
+		},
+		{
+			"id": "vincent",
+			"gameId": 64,
+			"name": "Vincent",
+			"portrait": "/suikoden/suikoden-2/portraits/064.png",
+			"ranks": {
+				"power": 4,
+				"skill": 6,
+				"defense": 3,
+				"magic": 3,
+				"magicDefense": 6,
+				"speed": 4,
+				"luck": 3,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 12,
+						"max": 12
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 129,
+						"max": 178
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 79,
+						"max": 128
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 206
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 88,
+						"max": 147
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 147,
+						"max": 245
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 88,
+						"max": 186
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "wakaba",
+			"gameId": 68,
+			"name": "Wakaba",
+			"portrait": "/suikoden/suikoden-2/portraits/068.png",
+			"ranks": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"magic": 3,
+				"magicDefense": 4,
+				"speed": 6,
+				"luck": 6,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 13,
+						"max": 13
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 13,
+						"max": 13
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 200,
+						"max": 200
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 129,
+						"max": 178
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 129,
+						"max": 178
+					},
+					"luck": {
+						"min": 129,
+						"max": 178
+					},
+					"hp": {
+						"min": 574,
+						"max": 672
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 147,
+						"max": 206
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 147,
+						"max": 206
+					},
+					"luck": {
+						"min": 147,
+						"max": 206
+					},
+					"hp": {
+						"min": 650,
+						"max": 768
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 147,
+						"max": 245
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 147,
+						"max": 245
+					},
+					"luck": {
+						"min": 147,
+						"max": 245
+					},
+					"hp": {
+						"min": 806,
+						"max": 1002
+					}
+				}
+			}
+		},
+		{
+			"id": "yoshino",
+			"gameId": 57,
+			"name": "Yoshino",
+			"portrait": "/suikoden/suikoden-2/portraits/057.png",
+			"ranks": {
+				"power": 3,
+				"skill": 4,
+				"defense": 3,
+				"magic": 4,
+				"magicDefense": 4,
+				"speed": 4,
+				"luck": 5,
+				"hp": 4
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 12,
+						"max": 12
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 12,
+						"max": 12
+					},
+					"magic": {
+						"min": 12,
+						"max": 12
+					},
+					"magicDefense": {
+						"min": 12,
+						"max": 12
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 13,
+						"max": 13
+					},
+					"hp": {
+						"min": 20,
+						"max": 20
+					}
+				},
+				"50": {
+					"power": {
+						"min": 79,
+						"max": 128
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 79,
+						"max": 128
+					},
+					"magic": {
+						"min": 79,
+						"max": 128
+					},
+					"magicDefense": {
+						"min": 79,
+						"max": 128
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 80,
+						"max": 129
+					},
+					"hp": {
+						"min": 394,
+						"max": 492
+					}
+				},
+				"60": {
+					"power": {
+						"min": 88,
+						"max": 147
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 88,
+						"max": 147
+					},
+					"magic": {
+						"min": 88,
+						"max": 147
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 147
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 89,
+						"max": 148
+					},
+					"hp": {
+						"min": 470,
+						"max": 588
+					}
+				},
+				"99": {
+					"power": {
+						"min": 88,
+						"max": 186
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 88,
+						"max": 186
+					},
+					"magic": {
+						"min": 88,
+						"max": 186
+					},
+					"magicDefense": {
+						"min": 88,
+						"max": 186
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 89,
+						"max": 187
+					},
+					"hp": {
+						"min": 626,
+						"max": 822
+					}
+				}
+			}
+		},
+		{
+			"id": "zamza",
+			"gameId": 27,
+			"name": "Zamza",
+			"portrait": "/suikoden/suikoden-2/portraits/027.png",
+			"ranks": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"magic": 5,
+				"magicDefense": 5,
+				"speed": 3,
+				"luck": 2,
+				"hp": 5
+			},
+			"levels": {
+				"1": {
+					"power": {
+						"min": 13,
+						"max": 13
+					},
+					"skill": {
+						"min": 12,
+						"max": 12
+					},
+					"defense": {
+						"min": 13,
+						"max": 13
+					},
+					"magic": {
+						"min": 13,
+						"max": 13
+					},
+					"magicDefense": {
+						"min": 13,
+						"max": 13
+					},
+					"speed": {
+						"min": 12,
+						"max": 12
+					},
+					"luck": {
+						"min": 11,
+						"max": 11
+					},
+					"hp": {
+						"min": 24,
+						"max": 24
+					}
+				},
+				"50": {
+					"power": {
+						"min": 80,
+						"max": 129
+					},
+					"skill": {
+						"min": 79,
+						"max": 128
+					},
+					"defense": {
+						"min": 80,
+						"max": 129
+					},
+					"magic": {
+						"min": 80,
+						"max": 129
+					},
+					"magicDefense": {
+						"min": 80,
+						"max": 129
+					},
+					"speed": {
+						"min": 79,
+						"max": 128
+					},
+					"luck": {
+						"min": 60,
+						"max": 109
+					},
+					"hp": {
+						"min": 478,
+						"max": 576
+					}
+				},
+				"60": {
+					"power": {
+						"min": 89,
+						"max": 148
+					},
+					"skill": {
+						"min": 88,
+						"max": 147
+					},
+					"defense": {
+						"min": 89,
+						"max": 148
+					},
+					"magic": {
+						"min": 89,
+						"max": 148
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 148
+					},
+					"speed": {
+						"min": 88,
+						"max": 147
+					},
+					"luck": {
+						"min": 69,
+						"max": 128
+					},
+					"hp": {
+						"min": 572,
+						"max": 690
+					}
+				},
+				"99": {
+					"power": {
+						"min": 89,
+						"max": 187
+					},
+					"skill": {
+						"min": 88,
+						"max": 186
+					},
+					"defense": {
+						"min": 89,
+						"max": 187
+					},
+					"magic": {
+						"min": 89,
+						"max": 187
+					},
+					"magicDefense": {
+						"min": 89,
+						"max": 187
+					},
+					"speed": {
+						"min": 88,
+						"max": 186
+					},
+					"luck": {
+						"min": 69,
+						"max": 167
+					},
+					"hp": {
+						"min": 728,
+						"max": 924
+					}
+				}
+			}
+		}
+	]
+}

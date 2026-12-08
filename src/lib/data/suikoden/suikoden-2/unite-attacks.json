@@ -1,0 +1,344 @@
+[
+	{
+		"id": "buddy-attack",
+		"name": "Buddy Attack",
+		"memberIds": [1, 80],
+		"members": "Riou Jowy Atreides",
+		"target": "All enemies",
+		"damage": "1X",
+		"effect": "1X damage to all enemies"
+	},
+	{
+		"id": "family-attack",
+		"name": "Family Attack",
+		"memberIds": [1, 18],
+		"members": "Riou Nanami",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to one opponent; Chance of Nanami recovering some HP"
+	},
+	{
+		"id": "double-kraken-attack",
+		"name": "Double Kraken Attack",
+		"memberIds": [49, 74],
+		"members": "Abizboah Rulodia",
+		"target": "Front row",
+		"damage": "1x",
+		"effect": "1x damage to front row"
+	},
+	{
+		"id": "trick-attack",
+		"name": "Trick Attack",
+		"memberIds": [41, 42],
+		"members": "Meg Gadget",
+		"target": "All enemies",
+		"damage": "Special",
+		"effect": "Damages all enemies"
+	},
+	{
+		"id": "cross-attack",
+		"name": "Cross Attack",
+		"memberIds": [2, 3],
+		"members": "Flik Viktor",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy 30% chance of causing Knockdown"
+	},
+	{
+		"id": "bow-attack",
+		"name": "Bow Attack",
+		"memberIds": [30, 43, 67],
+		"members": "Two members from: Kinnison, Ayda, Stallion",
+		"target": "All enemies",
+		"damage": "0.5x",
+		"effect": "0.5x damage to all enemies."
+	},
+	{
+		"id": "warrior-attack",
+		"name": "Warrior Attack",
+		"memberIds": [8, 7],
+		"members": "Tengaar Hix",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to 1 enemy; Hix takes damage"
+	},
+	{
+		"id": "manly-attack",
+		"name": "Manly Attack",
+		"memberIds": [37, 16],
+		"members": "Amada Rikimaru",
+		"target": "Column",
+		"damage": "2x",
+		"effect": "2x damage to one column"
+	},
+	{
+		"id": "narcissus-attack",
+		"name": "Narcissus Attack",
+		"memberIds": [64, 65],
+		"members": "Vincent de Boule Simone Verdricci",
+		"target": "All enemies",
+		"damage": "0.5x",
+		"effect": "0.5x damage to all enemies If the Rose Bouquet is equipped, there is a 30% probability of causing Silence"
+	},
+	{
+		"id": "winger-attack",
+		"name": "Winger Attack",
+		"memberIds": [54, 56],
+		"members": "Chaco Sid",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to 1 enemy 30% chance of Poisoning them"
+	},
+	{
+		"id": "double-monster-attack",
+		"name": "Double Monster Attack",
+		"memberIds": [72, 50],
+		"members": "Sigfried Feather",
+		"target": "One enemy",
+		"damage": "3x",
+		"effect": "3x damage to one enemy; Sigfried and Feather become Unbalanced"
+	},
+	{
+		"id": "dad-and-daughter-attack",
+		"name": "Dad and Daughter Attack",
+		"memberIds": [52, 17],
+		"members": "Tsai Tomo",
+		"target": "All enemies",
+		"damage": "1x",
+		"effect": "1x damage to all enemies that are in front (even if they are in the back row and no one is in front of them)"
+	},
+	{
+		"id": "twin-fighter-attack",
+		"name": "Twin Fighter Attack",
+		"memberIds": [69, 68],
+		"members": "Long Chan-Chan Wakaba",
+		"target": "One enemy",
+		"damage": "3x",
+		"effect": "3x damage to one enemy but both characters must be Berserk"
+	},
+	{
+		"id": "rival-attack",
+		"name": "Rival Attack",
+		"memberIds": [12, 39],
+		"members": "Valeria Anita",
+		"target": "One enemy",
+		"damage": "3x",
+		"effect": "3x damage to one enemy; Valeria becomes Unbalanced"
+	},
+	{
+		"id": "knight-attack",
+		"name": "Knight Attack",
+		"memberIds": [33, 32],
+		"members": "Camus Miklotov",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to one enemy; 30% chance to become Unbalanced"
+	},
+	{
+		"id": "loyal-dog-attack",
+		"name": "Loyal Dog Attack",
+		"memberIds": [30, 26],
+		"members": "Kinnison Shiro",
+		"target": "Column",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy 0.5x damage to one column of enemies"
+	},
+	{
+		"id": "ninja-attack",
+		"name": "Ninja Attack",
+		"memberIds": [73, 63],
+		"members": "Kasumi Mondo",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy 30% chance of Knockdown Damage is increased if Secret Writings is equipped"
+	},
+	{
+		"id": "husband-and-wife-attack",
+		"name": "Husband and Wife Attack",
+		"memberIds": [35, 57],
+		"members": "Freed Yamamoto Yoshino Yamamoto",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to one enemy; Yoshino becomes Unbalanced"
+	},
+	{
+		"id": "bow-wow-attack",
+		"name": "Bow Wow Attack",
+		"memberIds": [26, 28, 29],
+		"members": "Shiro Gengen OR Gabocha",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5 x damage to one enemy"
+	},
+	{
+		"id": "tackle-attack",
+		"name": "Tackle Attack",
+		"memberIds": [23, 46],
+		"members": "Hanna Oulan",
+		"target": "All enemies",
+		"damage": "0.75x",
+		"effect": "0.75x damage to all enemies; Hanna and Oulan become Unbalanced"
+	},
+	{
+		"id": "swordsman-attack",
+		"name": "Swordsman Attack",
+		"memberIds": [15, 47],
+		"members": "Shin Genshu",
+		"target": "All enemies",
+		"damage": "0.5x",
+		"effect": "0.5 x damage to all enemies 20% chance of Instant Death"
+	},
+	{
+		"id": "heads-up",
+		"name": "Heads Up!!",
+		"memberIds": [4, 49, 74],
+		"members": "Viki Abizboah OR Rulodia",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to one enemy; Abizboah or Rulodia become Unbalanced."
+	},
+	{
+		"id": "kobold-attack",
+		"name": "Kobold Attack",
+		"memberIds": [28, 29],
+		"members": "Gengen Gabocha",
+		"target": "One enemy",
+		"damage": "1x",
+		"effect": "1x damage to one enemy 20% chance of becoming the 100 Kobold Attack; Gabocha becomes Unbalanced"
+	},
+	{
+		"id": "100-kobold-attack",
+		"name": "100 Kobold Attack",
+		"memberIds": [28, 29],
+		"members": "Gengen Gabocha",
+		"target": "All enemies",
+		"damage": "3x",
+		"effect": "20% chance of happening when selecting Kobold Attack Chance increases when Dog Whistle is equipped 3x damage to all enemies; Gengen and Gabocha become Unbalanced"
+	},
+	{
+		"id": "copycat-attack",
+		"name": "Copycat Attack",
+		"memberIds": [1, 71],
+		"members": "Riou Hoi",
+		"target": "One enemy",
+		"damage": "1x",
+		"effect": "1x damage to one enemy"
+	},
+	{
+		"id": "groupie-attack",
+		"name": "Groupie Attack",
+		"memberIds": [2, 55],
+		"members": "Flik Nina",
+		"target": "One enemy",
+		"damage": "2.5x",
+		"effect": "2.5x damage to one enemy; Nina becomes Unbalanced"
+	},
+	{
+		"id": "double-leader-attack",
+		"name": "Double Leader Attack",
+		"memberIds": [1, 82],
+		"members": "Riou Tir McDohl",
+		"target": "All enemies",
+		"damage": "0.75x",
+		"effect": "0.75x damage to all enemies"
+	},
+	{
+		"id": "circus-attack",
+		"name": "Circus Attack",
+		"memberIds": [20, 19, 21],
+		"members": "Rina Eilie Bolgan",
+		"target": "One enemy",
+		"damage": "2x",
+		"effect": "2x damage to one foe; Bolgan becomes Unbalanced"
+	},
+	{
+		"id": "beastmaster-attack",
+		"name": "Beastmaster Attack",
+		"memberIds": [51, 50, 72, 49, 74],
+		"members": "Badeaux Two From: Feather, Sigfried, Abizboah, and Rulodia",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy; Both monsters become Berserk"
+	},
+	{
+		"id": "flash-attack",
+		"name": "Flash Attack",
+		"memberIds": [21, 70, 69],
+		"members": "Bolgan Gantetsu Long Chan Chan",
+		"target": "All enemies",
+		"damage": "1.5x",
+		"effect": "1.5x damage to all enemies; 0.5x damage to all other allies"
+	},
+	{
+		"id": "beauty-attack",
+		"name": "Beauty Attack",
+		"memberIds": [73, 25, 14, 20],
+		"members": "Three of the following are required Kasumi Karen Lorelai Rina",
+		"target": "All enemies",
+		"damage": "0.25x",
+		"effect": "0.25x damage to all enemies 60% chance of causing sleep"
+	},
+	{
+		"id": "pretty-girl-attack",
+		"name": "Pretty Girl Attack",
+		"memberIds": [8, 24, 41],
+		"members": "Tengaar Millie Meg",
+		"target": "All enemies",
+		"damage": "0.5x",
+		"effect": "0.5x damage to all enemies"
+	},
+	{
+		"id": "fancy-lad-attack",
+		"name": "Fancy Lad Attack",
+		"memberIds": [2, 33, 32],
+		"members": "Flik Camus Miklotov",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy (2x if Invincible Smile is equipped) 25% chance of Instant Death (40% if Invincible Smile is equipped)"
+	},
+	{
+		"id": "pretty-boy-attack",
+		"name": "Pretty Boy Attack",
+		"memberIds": [9, 62, 53],
+		"members": "Futch Sasuke Luc",
+		"target": "All enemies",
+		"damage": "1x",
+		"effect": "1x damage to all enemies; The three become Unfriendly Futch and Sasuke take 20% damage"
+	},
+	{
+		"id": "bandit-attack",
+		"name": "Bandit Attack",
+		"memberIds": [58, 59, 60],
+		"members": "Gijimu Koyu Lo Wen",
+		"target": "One enemy",
+		"damage": "1.5x",
+		"effect": "1.5x damage to one enemy 30% chance of Knockdown"
+	},
+	{
+		"id": "servant-attack",
+		"name": "Servant Attack",
+		"memberIds": [45, 40, 21],
+		"members": "Sierra Mikain Bob Bolgan",
+		"target": "One enemy",
+		"damage": "4x",
+		"effect": "4x damage to one enemy, but it drains life from Bob and Bolgan.; Bob and Bolgan take damage of up to half of their HP, Sierra is healed by that amount"
+	},
+	{
+		"id": "true-beauty-attack",
+		"name": "True Beauty Attack",
+		"memberIds": [73, 25, 14, 20],
+		"members": "Kasumi Karen Lorelai Rina",
+		"target": "All enemies",
+		"damage": "0.25%",
+		"effect": "0.25% damage to all enemies 70% chance of inflicting sleep; -"
+	},
+	{
+		"id": "5-squirrel-attack",
+		"name": "5 Squirrel Attack",
+		"memberIds": [48, 75, 76, 77, 78],
+		"members": "Mukumuku Makumaku Mikumiku Mekumeku Mokumoku",
+		"target": "One enemy",
+		"damage": "Special",
+		"effect": "Carries one enemy away, causing Instant Death (90% success rate) For enemies immune to instant death (including bosses) - the success rate is 3%.; -"
+	}
+]

@@ -105,7 +105,7 @@
 			return {
 				...entry,
 				status: recruitmentStatus(entry),
-				portrait: `/data/suikoden/suikoden-1/portraits/${String(entry.gameId).padStart(3, '0')}.png`,
+				portrait: `/suikoden/suikoden-1/portraits/${String(entry.gameId).padStart(3, '0')}.png`,
 				requirementLabels,
 				blockerLabels,
 				searchText: [entry.name, entry.star, entry.location, entry.how, entry.missableNote, ...requirementLabels].join(
