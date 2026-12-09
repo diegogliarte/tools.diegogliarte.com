@@ -43,7 +43,7 @@
 	<meta name="twitter:image:alt" content={imageAlt} />
 </svelte:head>
 
-<h1 class="text-center text-large">{tool.title}</h1>
+<h1 class="mt-4 text-center text-large">{tool.title}</h1>
 <h2 class="text-center">{tool.description}</h2>
 
 <div
