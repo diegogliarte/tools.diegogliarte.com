@@ -157,7 +157,7 @@ export const suikoden1UniteAttacks: SuikodenUniteAttack[] = [
 		id: 'master-pupil',
 		name: 'Master & Pupil Attack',
 		memberIds: [8, 91],
-		members: 'Hero + Kai',
+		members: 'Tir McDohl + Kai',
 		target: 'All enemies',
 		damage: '1×',
 		effect: '—'

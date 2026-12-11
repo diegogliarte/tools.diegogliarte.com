@@ -440,6 +440,14 @@
 		"missable": false
 	},
 	{
+		"id": "teresa-wisemail",
+		"gameId": 101,
+		"name": "Teresa Wisemail",
+		"star": "Tenki",
+		"how": "Teresa joins automatically when you flee Greenhill.",
+		"missable": false
+	},
+	{
 		"id": "nina",
 		"gameId": 55,
 		"name": "Nina",
@@ -509,6 +517,14 @@
 		"name": "Miklotov",
 		"star": "Chimou",
 		"how": "Joins automatically alongside Camus after Rockaxe.",
+		"missable": false
+	},
+	{
+		"id": "kiba-windamier",
+		"gameId": 87,
+		"name": "Kiba Windamier",
+		"star": "Tenmou",
+		"how": "Events after you return to Matilda will lead to a battle; Kiba will automatically join after that.",
 		"missable": false
 	},
 	{
@@ -869,6 +885,62 @@
 		"name": "Mazus",
 		"star": "Chizen",
 		"how": "After the liberation of Greenhill, head to the Tinto Mines and speak to Mazus. So long as you have at least 100 recruits, this character deigns to join. Castle Level: 4",
+		"missable": false
+	},
+	{
+		"id": "tir-mcdohl",
+		"gameId": 82,
+		"name": "Tir McDohl",
+		"star": "None",
+		"how": "Load Suikoden I clear data when starting Suikoden II. After defeating Luca Blight, speak to Ko in Banner Village and complete Tir’s side quest. Afterwards, add him to the party at the McDohl home in Gregminster. Tir is a bonus character and does not count toward the 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "makumaku",
+		"gameId": 75,
+		"name": "Makumaku",
+		"star": "None",
+		"how": "After recruiting Mukumuku and reaching Castle Level 2, leave an open party slot and walk between Two River and Greenhill until Makumaku joins. Does not count toward the 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "mikumiku",
+		"gameId": 76,
+		"name": "Mikumiku",
+		"star": "None",
+		"how": "After recruiting Makumaku, leave an open party slot and walk between Greenhill and Forest Village until Mikumiku joins. Does not count toward the 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "mekumeku",
+		"gameId": 77,
+		"name": "Mekumeku",
+		"star": "None",
+		"how": "After recruiting Mikumiku, leave an open party slot and walk between Greenhill and the Matilda Forest Path until Mekumeku joins. Does not count toward the 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "mokumoku",
+		"gameId": 78,
+		"name": "Mokumoku",
+		"star": "None",
+		"how": "After recruiting Mekumeku, leave an open party slot and walk around the clearing south of Forest Village until Mokumoku joins. Does not count toward the 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "rulodia",
+		"gameId": 74,
+		"name": "Rulodia",
+		"star": "None",
+		"how": "At Castle Level 4, return to Abizboah’s pool in Tinto Mine with Abizboah in the active party and use the remaining Listening Crystal. Recruiting Rulodia prevents obtaining all 108 Stars.",
+		"missable": false
+	},
+	{
+		"id": "chuchara",
+		"gameId": 79,
+		"name": "Chuchara",
+		"star": "None",
+		"how": "After recruiting Abizboah and Rulodia, find Chuchara at the castle docks and catch him. No Listening Crystal is required. Does not count toward the 108 Stars.",
 		"missable": false
 	}
 ]

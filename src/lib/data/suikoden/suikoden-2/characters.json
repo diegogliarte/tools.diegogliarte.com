@@ -6625,9 +6625,9 @@
 			}
 		},
 		{
-			"id": "mcdohl",
+			"id": "tir-mcdohl",
 			"gameId": 82,
-			"name": "McDohl",
+			"name": "Tir McDohl",
 			"portrait": "/suikoden/suikoden-2/portraits/082.png",
 			"ranks": {
 				"power": 6,

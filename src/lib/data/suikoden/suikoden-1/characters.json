@@ -3157,10 +3157,10 @@
 			}
 		},
 		{
-			"id": "shu",
+			"id": "tir-mcdohl",
 			"gameId": 8,
 			"faceId": 105,
-			"name": "Hero",
+			"name": "Tir McDohl",
 			"nameStringId": 66,
 			"portrait": "/suikoden/suikoden-1/portraits/008.png",
 			"rune": {
