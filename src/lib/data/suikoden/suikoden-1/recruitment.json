@@ -5,7 +5,7 @@
 		"name": "Tir McDohl",
 		"star": "Tenkai",
 		"location": "Gregminster",
-		"how": "Joins automatically at the beginning of the story.",
+		"how": "Available from the start.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -16,7 +16,7 @@
 		"name": "Cleo",
 		"star": "Tenman",
 		"location": "Gregminster",
-		"how": "Joins automatically before first mission from Kraze.",
+		"how": "Joins automatically before the first mission from Kraze.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -27,7 +27,7 @@
 		"name": "Gremio",
 		"star": "Tenei",
 		"location": "Gregminster",
-		"how": "Joins automatically at start. Dies later - must collect all 107 other Stars to revive him for best ending.",
+		"how": "Joins automatically at the start. Recruit all 107 other Stars to revive him later.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -71,7 +71,7 @@
 		"name": "Tai Ho",
 		"star": "Tenhei",
 		"location": "Kaku",
-		"how": "Beat him at dice with the default 1,000 Potch bet at Kaku bar.",
+		"how": "Win his dice game at the Kaku tavern using the default 1,000 Potch bet.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -82,7 +82,7 @@
 		"name": "Luc",
 		"star": "Tenkan",
 		"location": "Toran Castle",
-		"how": "Joins automatically after taking Toran Lake Fortress. Delivered by Leknaat.",
+		"how": "Joins automatically after taking Toran Lake Fortress.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -104,7 +104,7 @@
 		"name": "Chandler",
 		"star": "Chikou",
 		"location": "Fortress of Kwaba",
-		"how": "Speak to him at Fortress of Kwaba after taking Toran Lake Fortress.",
+		"how": "Speak to him at the Fortress of Kwaba after taking Toran Lake Fortress.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -126,7 +126,7 @@
 		"name": "Lorelai",
 		"star": "Chikatsu",
 		"location": "Kouan",
-		"how": "Speak to her in Inn at Kouan. Tir must be at least level 25.",
+		"how": "Speak to her at the Kouan inn with Tir at level 25 or higher.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Hero level 25+"]
@@ -137,7 +137,7 @@
 		"name": "Maas",
 		"star": "Chibaku",
 		"location": "Great Forest Village",
-		"how": "Speak to him in blacksmith at Great Forest Village.",
+		"how": "Speak to him at the Great Forest Village blacksmith.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -148,7 +148,7 @@
 		"name": "Marie",
 		"star": "Chiin",
 		"location": "Seika",
-		"how": "Speak to her in Inn at Seika after taking Toran Lake Fortress.",
+		"how": "Speak to her at the Seika inn after taking Toran Lake Fortress.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -159,7 +159,7 @@
 		"name": "Onil",
 		"star": "Chizen",
 		"location": "Seika",
-		"how": "Speak to her in her house at Seika.",
+		"how": "Speak to her at her house in Seika.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -170,7 +170,7 @@
 		"name": "Sansuke",
 		"star": "Chiretsu",
 		"location": "Great Forest Village",
-		"how": "Speak to him in his house at Great Forest Village.",
+		"how": "Speak to him at his house in Great Forest Village.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -181,7 +181,7 @@
 		"name": "Sergei",
 		"star": "Chisou",
 		"location": "Kaku",
-		"how": "Speak to him in tavern at Kaku after taking castle. Installs elevator.",
+		"how": "Speak to him at the Kaku tavern after taking Toran Lake Fortress.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:1"]
@@ -192,7 +192,7 @@
 		"name": "Antonio",
 		"star": "Chisyu",
 		"location": "Seika",
-		"how": "After recruiting Marie, speak to her at HQ until she mentions needing a cook. Then talk to Antonio at Seika inn.",
+		"how": "After recruiting Marie, speak to her at headquarters until she mentions a cook. Then speak to Antonio at the Seika inn.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:marie", "manual:Talk to Marie at HQ until she asks for a cook"]
@@ -203,7 +203,7 @@
 		"name": "Rock",
 		"star": "Chison",
 		"location": "Kouan",
-		"how": "Speak to him in vault in Lepant's mansion during break-in.",
+		"how": "Speak to him in the vault during the break-in at Lepant’s mansion.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -225,7 +225,7 @@
 		"name": "Meg",
 		"star": "Chikei",
 		"location": "Kaku",
-		"how": "Speak to her outside Inn at Kaku with Juppo in active party.",
+		"how": "Bring Juppo to her outside the Kaku inn, then speak to her.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:juppo", "manual:Put Juppo in the active party"]
@@ -269,7 +269,7 @@
 		"name": "Lepant",
 		"star": "Tengou",
 		"location": "Kouan",
-		"how": "Joins automatically after saving Eileen from Kraze. Steal his sword first (talk to Giovanni then Krin), help free Eileen.",
+		"how": "Joins automatically after rescuing Eileen.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -280,7 +280,7 @@
 		"name": "Pahn",
 		"star": "Tentai",
 		"location": "Kouan",
-		"how": "Joins during the mandatory events at Kraze's Mansion.",
+		"how": "Joins automatically during the events at Kraze’s mansion.",
 		"missable": true,
 		"missableNote": "He dies permanently if he loses the duel with Teo.",
 		"requirements": []
@@ -291,7 +291,7 @@
 		"name": "Gaspar",
 		"star": "Chisyu",
 		"location": "Kaku",
-		"how": "Speak to him in tavern basement at Kaku. Win 5,000 Potch from his dice game.",
+		"how": "Win 5,000 Potch from his dice game in the Kaku tavern basement.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2", "manual:Win 5,000 Potch from him"]
@@ -335,7 +335,7 @@
 		"name": "Sheena",
 		"star": "Chimei",
 		"location": "Seika",
-		"how": "Speak to him at Inn in Seika with Lepant in active party.",
+		"how": "Bring Lepant to him at the Seika inn, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2", "recruit:lepant", "manual:Put Lepant in the active party"]
@@ -346,7 +346,7 @@
 		"name": "Viki",
 		"star": "Chitatsu",
 		"location": "Great Forest",
-		"how": "Allow her to join when encountered in Great Forest path to Kobold Village.",
+		"how": "Accept her request to join on the Great Forest path to Kobold Village.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -357,7 +357,7 @@
 		"name": "Meese",
 		"star": "Chihi",
 		"location": "Village of the Dwarves",
-		"how": "Speak to him at blacksmith in Village of Dwarves.",
+		"how": "Speak to him at the Village of the Dwarves blacksmith.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:maas"]
@@ -379,7 +379,7 @@
 		"name": "Templeton",
 		"star": "Chimou",
 		"location": "Village of the Elves",
-		"how": "After elves' village burns, leave and return. Speak to Templeton among ruins.",
+		"how": "After the Village of the Elves burns, leave the area, return, and speak to him in the ruins.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Return after the Village of the Elves is destroyed"]
@@ -390,7 +390,7 @@
 		"name": "Kuromimi",
 		"star": "Chitan",
 		"location": "Kobold Village",
-		"how": "Joins automatically on your return to Kobold Village after the Elves’ village burns, in place of Valeria, just before the Battle at Pannu Yakuta Castle.",
+		"how": "Joins automatically after returning to Kobold Village.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -412,7 +412,7 @@
 		"name": "Kwanda Rosman",
 		"star": "Tenmou",
 		"location": "Pannu Yakuta Castle",
-		"how": "After defeating him in duel, choose 'Something's wrong' to spare him, then 'I want you to join us.' MISSABLE: Do not execute him.",
+		"how": "After defeating him, choose “Something’s wrong,” then ask him to join.",
 		"missable": true,
 		"missableNote": "Executing him permanently prevents recruitment.",
 		"requirements": ["manual:Spare him after the duel"]
@@ -445,7 +445,7 @@
 		"name": "Fu Su Lu",
 		"star": "Tensatsu",
 		"location": "Kobold Village",
-		"how": "Speak to him at Inn in Kobold Village. Pay 10,000 Potch for his meal.",
+		"how": "Speak to him at the Kobold Village inn and pay 10,000 Potch for his meal.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Pay 10,000 Potch"]
@@ -456,7 +456,7 @@
 		"name": "Gon",
 		"star": "Chikaku",
 		"location": "Kobold Village",
-		"how": "Speak to him in southern house at Kobold Village with Kuromimi in active party.",
+		"how": "Bring Kuromimi to him in the southern house at Kobold Village, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:kuromimi", "manual:Put Kuromimi in the active party"]
@@ -467,7 +467,7 @@
 		"name": "Rubi",
 		"star": "Chisoku",
 		"location": "Kobold Village",
-		"how": "Speak to him in Inn at Kobold Village with Kirkis in party. Kirkis must be level 35 or higher.",
+		"how": "Bring Kirkis at level 35 or higher to him at the Kobold Village inn, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:kirkis", "manual:Raise Kirkis to level 35 and put him in the party"]
@@ -489,7 +489,7 @@
 		"name": "Flik",
 		"star": "Tenan",
 		"location": "Kaku",
-		"how": "After he storms out of HQ, follow him to Kaku with Viktor. Speak to him and agree to join forces.",
+		"how": "Follow him to Kaku with Viktor, then agree to join forces.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:viktor", "manual:Take Viktor to Kaku"]
@@ -500,7 +500,7 @@
 		"name": "Chapman",
 		"star": "Chiyu",
 		"location": "Antei",
-		"how": "Speak to him in Armor Shop at Antei.",
+		"how": "Speak to him at the Antei armor shop.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2"]
@@ -511,7 +511,7 @@
 		"name": "Eikei",
 		"star": "Chiyu",
 		"location": "Teien",
-		"how": "Speak to him at Teien with the Hero at level 40 or higher.",
+		"how": "Speak to him in Teien with Tir at level 40 or higher.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2", "manual:Hero level 40+"]
@@ -522,7 +522,7 @@
 		"name": "Hellion",
 		"star": "Chisyu",
 		"location": "Teien",
-		"how": "Speak to her at Inn/Item Shop in Teien. Allow her to join.",
+		"how": "Speak to her at the Teien inn and accept her request to join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2"]
@@ -533,7 +533,7 @@
 		"name": "Jabba",
 		"star": "Chisei",
 		"location": "Rikon",
-		"how": "Speak to him at Appraisal Shop in Rikon with Nameless Urn in inventory. Nameless Urn is random drop from Holly Fairy enemy outside Rikon.",
+		"how": "Bring a Nameless Urn to him at the Rikon appraisal shop.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Nameless Urn in inventory"]
@@ -544,7 +544,7 @@
 		"name": "Jeane",
 		"star": "Chiketsu",
 		"location": "Antei",
-		"how": "Talk to Jeane in Antei's rune shop once the castle reaches Level 3 (46+ recruits).",
+		"how": "Speak to her at the Antei rune shop.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3"]
@@ -555,7 +555,7 @@
 		"name": "Lotte",
 		"star": "Chiku",
 		"location": "Rikon",
-		"how": "Speak to her on upper floor of Rikon inn. Catch her cat in Kaku and return.",
+		"how": "Speak to her at the Rikon inn, find her cat in Kaku, then return to her.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Catch her cat in Kaku"]
@@ -566,7 +566,7 @@
 		"name": "Mina",
 		"star": "Chiin",
 		"location": "Antei",
-		"how": "Speak to her at Inn in Antei. Agree to dance with her. Tir must be equipped with Toe Shoes.",
+		"how": "Equip Tir with Toe Shoes, speak to her at the Antei inn, and agree to dance.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Equip Toe Shoes on the Hero"]
@@ -577,7 +577,7 @@
 		"name": "Anji",
 		"star": "Tenken",
 		"location": "Pirate's Hideout",
-		"how": "Speak to him at Pirate's Hideout with Tai Ho and Yam Koo in party. Agree to fight and beat Anji, Kanak, Leonardo within 5 rounds.",
+		"how": "Bring Tai Ho and Yam Koo to the Pirate’s Hideout, then defeat the pirates within five rounds.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": [
@@ -659,7 +659,7 @@
 		"name": "Esmeralda",
 		"star": "Chikai",
 		"location": "Antei",
-		"how": "Speak to her at Inn in Antei with Opal in inventory. Opal is found in Soniere Prison.",
+		"how": "Bring an Opal from Soniere Prison to her at the Antei inn.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Opal in inventory"]
@@ -681,7 +681,7 @@
 		"name": "Milich Oppenheimer",
 		"star": "Tenkyu",
 		"location": "Scarleticia Castle",
-		"how": "After defeating him, say he is not at fault for killing Gremio. MISSABLE: Do not agree with avenging Gremio.",
+		"how": "After defeating him, say he is not responsible for Gremio’s death.",
 		"missable": true,
 		"missableNote": "Choosing revenge permanently prevents recruitment.",
 		"requirements": ["manual:Forgive him after the battle"]
@@ -703,7 +703,7 @@
 		"name": "Kasios",
 		"star": "Chiraku",
 		"location": "Scarleticia Castle",
-		"how": "Speak to her at Scarleticia Castle with Milich in active party.",
+		"how": "Bring Milich to her at Scarleticia Castle, then speak to her.",
 		"missable": true,
 		"missableNote": "Cannot be recruited if Milich is lost.",
 		"requirements": ["recruit:milich-oppenheimer", "manual:Put Milich in the active party"]
@@ -736,7 +736,7 @@
 		"name": "Georges",
 		"star": "Chisatsu",
 		"location": "Kirov",
-		"how": "Speak to him at Inn in Kirov. Beat any of his card game records.",
+		"how": "Beat any record in his card game at the Kirov inn.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Beat one of his card-game records"]
@@ -747,7 +747,7 @@
 		"name": "Lester",
 		"star": "Chizou",
 		"location": "Kirov",
-		"how": "Taste both stews in houses left and right of Sarah in Kirov. Then speak to Lester in biggest house near dock.",
+		"how": "Taste both stews in Kirov, then speak to him in the large house near the dock.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Taste both stews in Kirov"]
@@ -758,7 +758,7 @@
 		"name": "Sarah",
 		"star": "Chisou",
 		"location": "Kirov",
-		"how": "Speak to her. Trade chain: Sugar→Yardstick→Salt→Soy Sauce→Soap. Give soap to Sarah.",
+		"how": "Trade Sugar for a Yardstick, Salt, Soy Sauce, then Soap. Give the Soap to Sarah.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Complete the Sugar-to-Soap trade chain"]
@@ -769,7 +769,7 @@
 		"name": "Blackman",
 		"star": "Chitou",
 		"location": "Kalekka",
-		"how": "Speak to him at Kalekka WITHOUT stepping on his plants. If you step on plants, leave area and return.",
+		"how": "Reach him in Kalekka without stepping on his plants, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -780,7 +780,7 @@
 		"name": "Kage",
 		"star": "Teni",
 		"location": "Secret Factory",
-		"how": "Speak to him at Secret Factory. Pay 20,000 Potch fee.",
+		"how": "Speak to him at the Secret Factory and pay his 20,000 Potch fee.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Pay 20,000 Potch"]
@@ -813,7 +813,7 @@
 		"name": "Melodye",
 		"star": "Chisa",
 		"location": "Kirov",
-		"how": "Speak to her at Kirov with Sound Orb in inventory. Sound Orb found at Kalekka.",
+		"how": "Bring the Sound Orb from Kalekka to her in Kirov, then speak to her.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Sound Orb in inventory"]
@@ -879,7 +879,7 @@
 		"name": "Kirke",
 		"star": "Chihei",
 		"location": "Fort Lorimar",
-		"how": "Speak to him at Fort Lorimar on second visit. Agree he can join.",
+		"how": "On the second visit to Fort Lorimar, speak to him and accept his request to join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2"]
@@ -890,7 +890,7 @@
 		"name": "Marco",
 		"star": "Chitai",
 		"location": "Warrior's Village",
-		"how": "Speak to him at Warrior's Village. Win 5,000 Potch from his cup game.",
+		"how": "Win 5,000 Potch from his cup game at the Warrior’s Village.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["manual:Win 5,000 Potch from him"]
@@ -901,7 +901,7 @@
 		"name": "Moose",
 		"star": "Chikyou",
 		"location": "Warrior's Village",
-		"how": "Speak to him in weapon shop with Maas, Meese, and Mose in active party.",
+		"how": "Bring Maas, Meese, and Mose to him at the Warrior’s Village weapon shop.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:maas", "recruit:meese", "recruit:mose", "manual:Put Maas, Meese, and Mose in the party"]
@@ -912,7 +912,7 @@
 		"name": "Zen",
 		"star": "Chikei",
 		"location": "Qlon Temple",
-		"how": "Speak to him behind Qlon Temple with Red, Blue, and Yellow Flower Seeds in inventory.",
+		"how": "Bring Red, Blue, and Yellow Flower Seeds to him behind Qlon Temple.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Red, Blue, and Yellow Flower Seeds in inventory"]
@@ -934,7 +934,7 @@
 		"name": "Quincy",
 		"star": "Chiyu",
 		"location": "Garan Fortress",
-		"how": "Speak to him at Garan Fortress with at least 80 recruits (alive, not 'away').",
+		"how": "Speak to him at Garan Fortress with at least 80 living, available recruits.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["count:80"]
@@ -956,7 +956,7 @@
 		"name": "Hugo",
 		"star": "Chisui",
 		"location": "Qlon Temple",
-		"how": "Speak to him at Qlon Temple with Illustrated War Scroll in inventory.",
+		"how": "Bring the Illustrated War Scroll to him at Qlon Temple.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Illustrated War Scroll in inventory"]
@@ -967,7 +967,7 @@
 		"name": "Window",
 		"star": "Chisu",
 		"location": "Warrior's Village",
-		"how": "Speak to him in item shop with Window Orb in inventory. Window Orb from Qlon cave.",
+		"how": "Bring the Window Orb from Qlon Cave to him at the Warrior’s Village item shop.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3", "manual:Window Orb in inventory"]
@@ -1000,7 +1000,7 @@
 		"name": "Clive",
 		"star": "Tensyo",
 		"location": "Rikon",
-		"how": "Castle Level 4, then a 50% chance of appearing in the Rikon inn on each visit. Speak to him to recruit.",
+		"how": "At Castle Level 4, enter the Rikon inn until he appears, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:4", "manual:Re-enter Rikon until he appears at the inn"]
@@ -1011,7 +1011,7 @@
 		"name": "Crowley",
 		"star": "Chizen",
 		"location": "Cave of the Past",
-		"how": "Speak to him in the secret passage in the Cave of the Past at Qlon Temple. Requires max castle level.",
+		"how": "At Castle Level 4, speak to him in the hidden passage inside Qlon Cave.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:4"]
@@ -1022,7 +1022,7 @@
 		"name": "Pesmerga",
 		"star": "Teni",
 		"location": "Neclord's Castle",
-		"how": "Speak to him at the very top of Neclord's Castle.",
+		"how": "Speak to him at the top of Neclord’s Castle.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:4", "manual:Reach the top of Neclord's Castle"]
@@ -1033,7 +1033,7 @@
 		"name": "Leon Silverberg",
 		"star": "Chikai",
 		"location": "Kalekka",
-		"how": "Speak to him at Kalekka. Return to HQ, speak to Mathiu to get letter. Deliver letter to Leon. MISSABLE: Do this before Moravia — the window closes there.",
+		"how": "Speak to him in Kalekka, obtain Mathiu’s letter at headquarters, then deliver it to Leon.",
 		"missable": true,
 		"missableNote": "Complete his letter chain before the Shasarazade attack.",
 		"requirements": ["castle:4", "manual:Get Mathiu's letter and deliver it before Moravia"]
@@ -1044,7 +1044,7 @@
 		"name": "Fuma",
 		"star": "Chikou",
 		"location": "Dragon Knights' Fortress",
-		"how": "Speak to him hiding at upper-right of Dragon Knights' Fortress.",
+		"how": "Find him hiding outside the Dragon Knights’ Fortress, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3"]
@@ -1055,7 +1055,7 @@
 		"name": "Kreutz",
 		"star": "Tenku",
 		"location": "Dragon Knights' Fortress",
-		"how": "Speak to him at Dragon Knights' Fortress with Humphrey in active party.",
+		"how": "Bring Humphrey to him at the Dragon Knights’ Fortress, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["recruit:humphrey-mintz", "manual:Put Humphrey in the active party"]
@@ -1110,7 +1110,7 @@
 		"name": "Mace",
 		"star": "Chiko",
 		"location": "Seek Valley",
-		"how": "Speak to him at Seek Valley with Maas, Meese, Moose, and Mose in party. MISSABLE: Only recruitable before Moravia Castle mission and before Shasarazade.",
+		"how": "Bring Maas, Meese, Moose, and Mose to him in Seek Valley.",
 		"missable": true,
 		"missableNote": "Recruit him before the Shasarazade attack.",
 		"requirements": [
@@ -1128,7 +1128,7 @@
 		"name": "Griffith",
 		"star": "Tenritsu",
 		"location": "Northern Checkpoint",
-		"how": "After defeating him at Northern Checkpoint, he automatically joins.",
+		"how": "Joins automatically after his defeat at the Northern Checkpoint.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1161,7 +1161,7 @@
 		"name": "Vincent",
 		"star": "Chichin",
 		"location": "Moravia Castle",
-		"how": "After saving Warren and Viktor, speak to him on top floor of Moravia Castle.",
+		"how": "After rescuing Warren and Viktor, speak to him on the top floor of Moravia Castle.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1172,7 +1172,7 @@
 		"name": "Maximillian",
 		"star": "Chii",
 		"location": "Northern Checkpoint",
-		"how": "After saving Warren and Viktor, enter Northern Checkpoint and allow him to join.",
+		"how": "After rescuing Warren and Viktor, enter the Northern Checkpoint and accept his offer.",
 		"missable": true,
 		"missableNote": "Refusing his offer permanently loses both Maximillian and Sancho.",
 		"requirements": []
@@ -1194,7 +1194,7 @@
 		"name": "Sonya Shulen",
 		"star": "Tenjyu",
 		"location": "Castle (dungeon)",
-		"how": "After mission at Shasarazade, speak to her in dungeon at HQ. Request her assistance.",
+		"how": "After the Shasarazade mission, speak to her in the headquarters dungeon and ask her to join.",
 		"missable": true,
 		"missableNote": "Choose the dialogue options that ask her to join.",
 		"requirements": ["manual:Defeat her at Shasarazade first"]

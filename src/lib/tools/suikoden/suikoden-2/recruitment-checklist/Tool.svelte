@@ -4,7 +4,7 @@
 	import FilterBar from '#lib/components/ui/filter-bar.svelte';
 	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 	import recruitmentData from '#lib/data/suikoden/suikoden-2/recruitment.json';
-	import CharacterCell from './components/character-cell.svelte';
+	import CharacterCell from '#lib/tools/suikoden/components/recruitment-character-cell.svelte';
 
 	type RecruitmentEntry = {
 		id: string;

@@ -5,7 +5,7 @@
 		"name": "Riou",
 		"star": "Tenkai",
 		"location": "Kyaro",
-		"how": "As the protagonist, he’s already there at the start of Suikoden 2, of course.",
+		"how": "Available from the start.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -15,8 +15,8 @@
 		"gameId": 48,
 		"name": "Mukumuku",
 		"star": "Chima",
-		"location": "Kyaro",
-		"how": "When you get to Kyaro with Jowy, head towards Riou’s house. North of his house and a little to the East there’s a tree. Interact with the large tree three times. This has to be done before meeting Nanami. Second Chance: If you miss Mukumuku in Kyaro, wait until after you liberate Greenhill. Then speak to NPCs in Greenhill until someone talks about a ‘red-caped squirrel’. At this point, walk the path from Greenhill to Muse repeatedly, with an empty slot in your party. This is random - but eventually, Mukumuku will fill the empty slot in your party.",
+		"location": "Greenhill",
+		"how": "Before meeting Nanami, examine the large tree beside Genkaku’s dojo three times. If missed, walk between Greenhill and Muse with an open party slot after liberating Greenhill.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -27,7 +27,7 @@
 		"name": "Nanami",
 		"star": "Tenjyu",
 		"location": "Kyaro",
-		"how": "Nanami offers to join you when you talk with her in Kyaro. If you refuse, she’ll join later automatically anyway.",
+		"how": "Speak to her in Kyaro. She joins automatically later if refused.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -38,7 +38,7 @@
 		"name": "Gengen",
 		"star": "Chitan",
 		"location": "Kyaro",
-		"how": "Will join automatically when you return from Kyaro.",
+		"how": "Joins automatically after returning from Kyaro.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -49,7 +49,7 @@
 		"name": "Rikimaru",
 		"star": "Chian",
 		"location": "Ryube",
-		"how": "Find him in Ryube, out cold. Talk to him and pay the 3000 potch tab for his meal at the Inn. Second Chance: If you miss him, later on after the situation changes in Ryube, he’ll instead be in Coronet. Again, you’ll need to pay for his meal.",
+		"how": "Pay his 3,000 Potch meal bill in Ryube. If missed, recruit him later in Coronet.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -60,7 +60,7 @@
 		"name": "Millie",
 		"star": "Chiku",
 		"location": "Ryube",
-		"how": "In Ryube, talk to her and agree to help her find her pet Bonaparte in Ryube Forest. You’ll want to head East in the Forest.",
+		"how": "Speak to her in Ryube, then find Bonaparte in Ryube Forest.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -71,7 +71,7 @@
 		"name": "Kinnison",
 		"star": "Chisin",
 		"location": "Ryube",
-		"how": "In Ryube Forest, instead of going east for Millie's quest, take the path north. Place the bird/it’s nest back into the tree. Leave the forest - possibly to go off to do Millie’s quest - and then later return to the same screen. Explain that you helped the bird, and both Kinnison and Shiro will join you.",
+		"how": "Return the bird’s nest in northern Ryube Forest, leave the area, then return.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -82,7 +82,7 @@
 		"name": "Shiro",
 		"star": "Chitai",
 		"location": "Ryube Forest",
-		"how": "See above for Kinnison’s recruitment; these two join as a pair.",
+		"how": "Joins with Kinnison.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -93,7 +93,7 @@
 		"name": "Zamza",
 		"star": "Chisyu",
 		"location": "Toto",
-		"how": "Talk to him in Toto with Nanami in your party. Second Chance: He can be recruited later in South Window too.",
+		"how": "Speak to him in Toto with Nanami in the party. If missed, recruit him later in South Window.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -104,7 +104,7 @@
 		"name": "Apple",
 		"star": "Chifuku",
 		"location": "Toto",
-		"how": "Automatically joins after the grim events in Toto.",
+		"how": "Joins automatically after the events in Toto.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -115,7 +115,7 @@
 		"name": "Hanna",
 		"star": "Tensatsu",
 		"location": "Toto",
-		"how": "After recruiting Apple, talk to her in Toto.",
+		"how": "After recruiting Apple, speak to Hanna in Toto.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -125,8 +125,8 @@
 		"gameId": 52,
 		"name": "Tsai",
 		"star": "Tenyu",
-		"location": "Ryube",
-		"how": "He’s in Ryube Forest, but joins automatically as the story progresses.",
+		"location": "Story",
+		"how": "Joins automatically during the story.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -137,7 +137,7 @@
 		"name": "Tuta",
 		"star": "Chijyu",
 		"location": "Muse",
-		"how": "Talk to him in Muse after receiving your first assignment from Jess. He can be found walking around outside a building north of the Inn.",
+		"how": "Speak to him in Muse after receiving the first assignment from Jess.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -148,7 +148,7 @@
 		"name": "Anita",
 		"star": "Tenkyu",
 		"location": "Muse",
-		"how": "Find her at the Muse Inn. You will need to talk to her several times, leaving and re-entering the town between each conversation. She’ll ask you to do things for her - you’ll need to do them, leave town, re-enter, and talk to her again. After running three errands, she’ll offer to join.",
+		"how": "Complete three requests for her at the Muse inn. Leave and re-enter between each request.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -159,7 +159,7 @@
 		"name": "Templeton",
 		"star": "Chimou",
 		"location": "Mercenary Fortress",
-		"how": "Find this returning Suikoden 1 Character at the Mercenary Fortress after receiving your first mission from Jess. You can leave this until later if you wish; Templeton will still be at the Fortress.",
+		"how": "Speak to him at the Mercenary Fortress after receiving the first assignment from Jess.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -170,7 +170,7 @@
 		"name": "Gilbert",
 		"star": "Chisatsu",
 		"location": "Story",
-		"how": "You’ll want to save before the third major battle, as this is a difficult recruit. This is your only shot at this! When the Highland Army needs to be stalled, focus on attacking Gilbert. You need to damage his unit - if you do, he’ll switch sides. Keep an eye out for him saying he's \"falling back\" to know you've done it right. If he dies, reload the save.",
+		"how": "Damage his unit during the third army battle. Do not defeat him.",
 		"missable": true,
 		"missableNote": "Damage his unit during the third army battle without defeating him.",
 		"requirements": []
@@ -181,7 +181,7 @@
 		"name": "Bolgan",
 		"star": "Tenpai",
 		"location": "Coronet",
-		"how": "Joins automatically in Coronet during the escape sequence, after defeating Tai Ho.",
+		"how": "Joins automatically during the escape through Coronet.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -192,7 +192,7 @@
 		"name": "Eilie",
 		"star": "Tenzai",
 		"location": "Coronet",
-		"how": "How to Recruit: Joins automatically in Coronet during the escape sequence alongside Bolgan and Rina.",
+		"how": "Joins automatically during the escape through Coronet.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -203,7 +203,7 @@
 		"name": "Rina",
 		"star": "Tenken",
 		"location": "Coronet",
-		"how": "Joins automatically in Coronet during the escape sequence with the other two.",
+		"how": "Joins automatically during the escape through Coronet.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -214,7 +214,7 @@
 		"name": "Flik",
 		"star": "Tenan",
 		"location": "Story",
-		"how": "Joins you automatically before the meeting with Granmeyer alongside Viktor.",
+		"how": "Joins automatically before meeting Granmeyer.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -225,7 +225,7 @@
 		"name": "Viktor",
 		"star": "Tenko",
 		"location": "Story",
-		"how": "Automatically recruited before meeting with Granmeyer alongside Flik.",
+		"how": "Joins automatically before meeting Granmeyer.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -236,7 +236,7 @@
 		"name": "Freed Yamamoto",
 		"star": "Tenbou",
 		"location": "Story",
-		"how": "Joins you automatically after your meeting with Granmeyer.",
+		"how": "Joins automatically after meeting Granmeyer.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -247,7 +247,7 @@
 		"name": "Shu",
 		"star": "Tenki",
 		"location": "Radat",
-		"how": "Will automatically join up after you find the gold coin in Radat as the story progresses.",
+		"how": "Joins automatically after completing the gold coin task in Radat.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -258,7 +258,7 @@
 		"name": "Barbara",
 		"star": "Chison",
 		"location": "Story",
-		"how": "One of four characters that automatically joins after you defeat Solon Jhee's Army.",
+		"how": "Joins automatically after defeating Solon Jhee’s army.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -269,7 +269,7 @@
 		"name": "Huan",
 		"star": "Chirei",
 		"location": "Story",
-		"how": "Next of the four characters that automatically joins after you defeat Solon Jhee's Army.",
+		"how": "Joins automatically after defeating Solon Jhee’s army.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -280,7 +280,7 @@
 		"name": "Leona",
 		"star": "Chihi",
 		"location": "Story",
-		"how": "Joins automatically after defeating Solon Jhee's Army alongside Barbara, Huan, and Luc.",
+		"how": "Joins automatically after defeating Solon Jhee’s army.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -291,7 +291,7 @@
 		"name": "Luc",
 		"star": "Tenkai",
 		"location": "Story",
-		"how": "The final character to be automatically recruited after you defeat Solon Jhee's Army.",
+		"how": "Joins automatically after defeating Solon Jhee’s army.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -302,7 +302,7 @@
 		"name": "Amada",
 		"star": "Chiman",
 		"location": "Radat",
-		"how": "You’ll need to defeat Amada in a duel at Radat in order to shut the Sluice Gate after you agree to take Fitcher to Two River City.",
+		"how": "Defeat him in a duel at Radat.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -312,8 +312,8 @@
 		"gameId": 38,
 		"name": "Tai Ho",
 		"star": "Tenhei",
-		"location": "Two River",
-		"how": "After agreeing to take Fitcher to Two River City, win 5000 Potch from Tai Ho in his game. This happens in Kuskus, at the port.",
+		"location": "Kuskus",
+		"how": "Win 5,000 Potch from him at the Kuskus port.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -323,8 +323,8 @@
 		"gameId": 100,
 		"name": "Yam Koo",
 		"star": "Tenson",
-		"location": "Kuskus",
-		"how": "See above; Yam Koo joins alongside Tai Ho in Kuskus.",
+		"location": "Story",
+		"how": "Joins with Tai Ho.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -335,7 +335,7 @@
 		"name": "Oulan",
 		"star": "Chiaku",
 		"location": "Kuskus",
-		"how": "Enter Kuskus with an all-female party - the hero doesn’t count towards this, obviously. Speak with the old lady near the entrance to the town, then head West over the bridge to trigger an encounter that recruits Oulan..",
+		"how": "Enter Kuskus with Riou and five women. Speak to the woman near the entrance, then cross the bridge.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -346,7 +346,7 @@
 		"name": "Richmond",
 		"star": "Chiyu",
 		"location": "Radat",
-		"how": "Talk to him in the southern part of Radat and accept his challenge. To trigger the recruitment, lose the coin flip game to him, then head to the bar in the north of town. Talk to the guy on your left as you enter to get a ‘special coin’. Return to Richmond, and play the game again using the coin.",
+		"how": "Lose his coin toss, obtain the special coin from the Radat tavern, then challenge him again.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -357,7 +357,7 @@
 		"name": "Yoshino Yamamoto",
 		"star": "Tenkoku",
 		"location": "Radat",
-		"how": "Talk to her in Radat while you also have Freed Yamamoto in your current party.",
+		"how": "Speak to her in Radat with Freed in the party.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -367,8 +367,8 @@
 		"gameId": 95,
 		"name": "Alex",
 		"star": "Chisu",
-		"location": "North Window",
-		"how": "After events in North Window, head to South Window, and go upstairs in the Inn to find Alex and Hilda hanging out. Talk to them to have them join.",
+		"location": "South Window",
+		"how": "Speak to him upstairs at the South Window inn after the North Window events.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -378,8 +378,8 @@
 		"gameId": 94,
 		"name": "Hilda",
 		"star": "Chiin",
-		"location": "South Window",
-		"how": "In South Window’s Inn, upstairs. Joins alongside Alex.",
+		"location": "Story",
+		"how": "Joins with Alex.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -389,8 +389,8 @@
 		"gameId": 105,
 		"name": "Adlai",
 		"star": "Chisou",
-		"location": "South Window",
-		"how": "Adlai is in South Window. Find him north-east of the Trader’s Shop. You’ll need to obtain a Wooden Shield (purchasable from, the Armony), Wind Crystal (buy from the Rune Shop), and Sacrificial Jizo (Bolgan has one, or they’re sold by Alex at HQ). Bring the items. When you get the chance, Throw the Wind Crystal at him. He joins.",
+		"location": "Story",
+		"how": "Give him a Wooden Shield, a Wind Crystal, and a Sacrificial Jizo. Throw the Wind Crystal when prompted.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -401,7 +401,7 @@
 		"name": "Clive",
 		"star": "Tensyo",
 		"location": "Muse",
-		"how": "You must have spoken to Elza and completed the Package Side Quest in Muse City earlier on, as directed under the ‘While In Muse’ heading of this guide. If you did that, you can now speak to Clive in South Window to recruit him. Note: Recruiting Clive triggers an entire side quest that's easily missable but that is also one of Suikoden 2's most famous - check out our Clive's Quest guide for more information on that.",
+		"how": "After completing the Elza package sequence in Muse, speak to him in South Window.",
 		"missable": true,
 		"missableNote": "Complete the Elza package sequence during the first visit to Muse.",
 		"requirements": []
@@ -412,7 +412,7 @@
 		"name": "Taki",
 		"star": "Chizen",
 		"location": "Lakewest",
-		"how": "When you reach Lakewest Village, find Taki inside a house and talk to her three times.",
+		"how": "Speak to her three times in Lakewest.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -422,8 +422,8 @@
 		"gameId": 107,
 		"name": "Hans",
 		"star": "Chiyu",
-		"location": "Two River",
-		"how": "Find Hans upstairs in the Two River Inn. Talk to him and allow him to open a shop in your Castle for him to join. If you let him do it for free, he joins immediately. If you ask for cash, it’ll take a while - but he will eventually join regardless.",
+		"location": "Story",
+		"how": "Allow him to open an armor shop. Letting him open it for free recruits him immediately.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -433,8 +433,8 @@
 		"gameId": 90,
 		"name": "Tetsu",
 		"star": "Chiyu",
-		"location": "Two River",
-		"how": "You’ll need an item for this - go to Two Rivers and buy some Fried Tacos from the Kobold District there. In battle, use the Fried Tacos on a Riou until he is ‘Toasty’. Now, in Lakewest, go to a house in the north-west to find Tetsu. If you’re sufficiently toasty, Tetsu joins.",
+		"location": "Lakewest",
+		"how": "Use Fried Tacos on Riou, then speak to Tetsu in Lakewest while Riou is Toasty.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -445,7 +445,7 @@
 		"name": "Chaco",
 		"star": "Tenkou",
 		"location": "Two River",
-		"how": "One of three characters who’ll join after you repel Highland at Two River City.",
+		"how": "Joins automatically after defending Two River.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -456,7 +456,7 @@
 		"name": "Fitcher",
 		"star": "Tenritsu",
 		"location": "Two River",
-		"how": "Joins automatically after you save Two River City.",
+		"how": "Joins automatically after defending Two River.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -467,7 +467,7 @@
 		"name": "Ridley Wizen",
 		"star": "Tengou",
 		"location": "Two River",
-		"how": "Automatically joins the party after you save Two River City, alongside Chaco and Fitcher.",
+		"how": "Joins automatically after defending Two River.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -477,7 +477,7 @@
 		"gameId": 75,
 		"name": "Makumaku",
 		"star": "None",
-		"how": "After recruiting Mukumuku and reaching Castle Level 2, leave an open party slot and walk between Two River and Greenhill until Makumaku joins. Does not count toward the 108 Stars.",
+		"how": "Walk between Two River and Greenhill with an open party slot.",
 		"location": "Two River–Greenhill",
 		"missable": false,
 		"missableNote": "",
@@ -489,32 +489,32 @@
 		"name": "Stallion",
 		"star": "Tensoku",
 		"location": "Radat",
-		"how": "Stallion can be found dashing around Radat. You must have used the Run Away or Let Go command 50 times - after which, you can challenge him to a race.",
+		"how": "Use Run Away or Let Go 50 times, then defeat him in a race at Radat.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2", "manual:Run Away or Let Go 50 times"]
+		"requirements": ["manual:Run Away or Let Go 50 times"]
 	},
 	{
 		"id": "hai-yo",
 		"gameId": 66,
 		"name": "Hai Yo",
 		"star": "Chizou",
-		"location": "Two River",
-		"how": "After you get back from Two River, go to the north-eastern part of the castle. Talk to Hai Yo and he’ll join to be your personal cook.",
+		"location": "Headquarters",
+		"how": "Speak to him in the headquarters kitchen after defending Two River.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "shilo",
 		"gameId": 31,
 		"name": "Shilo",
 		"star": "Chisyu",
-		"location": "Two River",
-		"how": "After helping Two River, find Shilo in the Lakewest Inn and win 5,000 potch from him in Chinchorin.",
+		"location": "Lakewest",
+		"how": "Win 5,000 Potch from him at the Lakewest inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "sid",
@@ -522,10 +522,10 @@
 		"name": "Sid",
 		"star": "Chido",
 		"location": "Two River",
-		"how": "Enter his room in Two River City's sewers with Chaco in your currently active party.",
+		"how": "Speak to him in the Two River sewers with Chaco in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2", "recruit:chaco"]
+		"requirements": ["recruit:chaco"]
 	},
 	{
 		"id": "gabocha",
@@ -533,10 +533,10 @@
 		"name": "Gabocha",
 		"star": "Chikaku",
 		"location": "Two River",
-		"how": "Gabocha lives in Two River City’s Kobold District. Head to his house, the first in the area, with Gengen in your party.",
+		"how": "Speak to him in the Two River Kobold District with Gengen in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2", "recruit:gengen"]
+		"requirements": ["recruit:gengen"]
 	},
 	{
 		"id": "gadget",
@@ -544,10 +544,10 @@
 		"name": "Gadget",
 		"star": "Chisyun",
 		"location": "Greenhill/Muse Border",
-		"how": "Find Meg on the Greenhill/Muse border, bothering guards. When she joins (see below), so does Gadget.",
+		"how": "Joins with Meg.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "meg",
@@ -555,10 +555,10 @@
 		"name": "Meg",
 		"star": "Chikei",
 		"location": "Greenhill",
-		"how": "Another returning Suikoden 1 Character, find Meg at the Greenhill/Muse border. Talk to her and she’ll join along with Gadget.",
+		"how": "Speak to her at the Greenhill–Muse border.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "wakaba",
@@ -566,10 +566,10 @@
 		"name": "Wakaba",
 		"star": "Chiyu",
 		"location": "Forest Village",
-		"how": "Riou has to be Level 30 or higher for this one. Once you fit that requirement, talk to Wakaba in the Forest Village.",
+		"how": "Speak to her in Forest Village when Riou is level 30 or higher.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "tony",
@@ -577,21 +577,21 @@
 		"name": "Tony",
 		"star": "Chitou",
 		"location": "Forest Village",
-		"how": "In the Forest Village, go to the Elder’s House and speak to Tony twice within. I like to call him Tony Two Times.",
+		"how": "Speak to him twice in the Forest Village elder’s house.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "hix",
 		"gameId": 7,
 		"name": "Hix",
 		"star": "Tenrou",
-		"location": "Lakewest",
-		"how": "Head to Lakewest’s Inn, and talk to Hix and Tengaar within. This will lead to you going to Kobold Village to help Hix, after which Talk to Hix and Tengaar in the Lakewest Inn. Then help Hix in Kobold Village.",
+		"location": "Kobold Village",
+		"how": "Complete the Kobold Village quest started at the Lakewest inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "tengaar",
@@ -599,10 +599,10 @@
 		"name": "Tengaar",
 		"star": "Tensui",
 		"location": "Story",
-		"how": "Follow the above instructions for Hix, and Tengaar will join at the same time.",
+		"how": "Joins with Hix.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "emilia",
@@ -610,7 +610,7 @@
 		"name": "Emilia",
 		"star": "Chisui",
 		"location": "Greenhill",
-		"how": "Emilia shows you around when you arrive at Greenhill as students. Later on, speak to her and tell her what you were really up to. She’ll join to act as your Librarian.",
+		"how": "Speak to her during the Greenhill mission and reveal the party’s identity.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -621,7 +621,7 @@
 		"name": "Teresa Wisemail",
 		"star": "Tenki",
 		"location": "Greenhill",
-		"how": "Teresa joins automatically when you flee Greenhill.",
+		"how": "Joins automatically when leaving Greenhill.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -632,7 +632,7 @@
 		"name": "Nina",
 		"star": "Tenfu",
 		"location": "Greenhill",
-		"how": "Nina joins alongside Teresa when you leave Greenhill.",
+		"how": "Joins automatically when leaving Greenhill.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -643,7 +643,7 @@
 		"name": "Shin",
 		"star": "Chisatsu",
 		"location": "Greenhill",
-		"how": "As Teresa’s sworn protector, Shin joins you when you escape from Greenhill alongside her.",
+		"how": "Joins automatically when leaving Greenhill.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -653,11 +653,11 @@
 		"gameId": 116,
 		"name": "Jeane",
 		"star": "Chiketsu",
-		"location": "Greenhill",
-		"how": "Once you finish your business in Greenhill, find Jeane at the Two River City Rune Shop. Speak to her and she’ll join as your Runemaster.",
+		"location": "Two River",
+		"how": "Speak to her at the Two River rune shop after the Greenhill mission.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2"]
+		"requirements": []
 	},
 	{
 		"id": "yuzu",
@@ -665,18 +665,18 @@
 		"name": "Yuzu",
 		"star": "Chisyu",
 		"location": "Kobold Village",
-		"how": "First off, you must have Hix and Tengaar already recruited. With that done, talk to this girl at Kobold Village after the events in Greenhill. Help her to find three sheep around Kobold Village.",
+		"how": "Speak to her in Kobold Village, then find the three sheep.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2", "recruit:hix", "recruit:tengaar"]
+		"requirements": ["recruit:hix", "recruit:tengaar"]
 	},
 	{
 		"id": "viki",
 		"gameId": 4,
 		"name": "Viki",
 		"star": "Chitatsu",
-		"location": "Headquarters",
-		"how": "Viki will run into you when you’re travelling to Matilda through the Forest Path. Agree to let her stay at your \"house”, by which we mean, of course, your Castle.",
+		"location": "Forest Path to Matilda",
+		"how": "Allow her to join when encountered on the Forest Path to Matilda.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -686,7 +686,7 @@
 		"gameId": 76,
 		"name": "Mikumiku",
 		"star": "None",
-		"how": "After recruiting Makumaku, leave an open party slot and walk between Greenhill and Forest Village until Mikumiku joins. Does not count toward the 108 Stars.",
+		"how": "Walk between Greenhill and Forest Village with an open party slot.",
 		"location": "Greenhill–Forest Village",
 		"missable": false,
 		"missableNote": "",
@@ -697,7 +697,7 @@
 		"gameId": 77,
 		"name": "Mekumeku",
 		"star": "None",
-		"how": "After recruiting Mikumiku, leave an open party slot and walk between Greenhill and the Matilda Forest Path until Mekumeku joins. Does not count toward the 108 Stars.",
+		"how": "Walk between Greenhill and the Matilda Forest Path with an open party slot.",
 		"location": "Greenhill–Matilda",
 		"missable": false,
 		"missableNote": "",
@@ -708,7 +708,7 @@
 		"gameId": 78,
 		"name": "Mokumoku",
 		"star": "None",
-		"how": "After recruiting Mekumeku, leave an open party slot and walk around the clearing south of Forest Village until Mokumoku joins. Does not count toward the 108 Stars.",
+		"how": "Walk through the clearing south of Forest Village with an open party slot.",
 		"location": "Forest Village",
 		"missable": false,
 		"missableNote": "",
@@ -720,7 +720,7 @@
 		"name": "Futch",
 		"star": "Chibi",
 		"location": "Story",
-		"how": "You’ll need to complete a quest Futch shares with Humphrey. Find them at Highway Village. To trigger it, speak to Humphrey at the Inn there, stay overnight, and then help the duo out on Rakutei Mountain.",
+		"how": "Complete the Rakutei Mountain quest started at the Highway Village inn.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -731,7 +731,7 @@
 		"name": "Humphrey Mintz",
 		"star": "Tenyu",
 		"location": "Story",
-		"how": "At the Highway Village Inn, speak to Humphrey, then stay overnight. Agree to help the pair out on Rakutei Mountain, and they’ll join after you give them an assist. Futch joins as part of the bargain.",
+		"how": "Complete the Rakutei Mountain quest started at the Highway Village inn.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -742,7 +742,7 @@
 		"name": "Camus",
 		"star": "Chiki",
 		"location": "Story",
-		"how": "Joins automatically as the story progresses through Matilda and Rockaxe.",
+		"how": "Joins automatically after the events in Rockaxe.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -753,7 +753,7 @@
 		"name": "Miklotov",
 		"star": "Chimou",
 		"location": "Story",
-		"how": "Joins automatically alongside Camus after Rockaxe.",
+		"how": "Joins automatically after the events in Rockaxe.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -764,7 +764,7 @@
 		"name": "Kiba Windamier",
 		"star": "Tenmou",
 		"location": "Story",
-		"how": "Events after you return to Matilda will lead to a battle; Kiba will automatically join after that.",
+		"how": "Joins automatically after the battle following the Matilda events.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -775,7 +775,7 @@
 		"name": "Klaus",
 		"star": "Chikai",
 		"location": "Story",
-		"how": "Joins automatically alongside Kiba once you finish that chunk of the story.",
+		"how": "Joins automatically with Kiba.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -785,11 +785,11 @@
 		"gameId": 51,
 		"name": "Badeaux",
 		"star": "Chibaku",
-		"location": "Story",
-		"how": "Return to the Forest Path that leads to Matlida and talk to Badeaux, but make sure you have an animal-type party member in your active party - Shiro will do.",
+		"location": "Forest Path to Matilda",
+		"how": "Speak to him on the Forest Path to Matilda with an animal in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "connell",
@@ -797,10 +797,10 @@
 		"name": "Connell",
 		"star": "Chisa",
 		"location": "Forest Village",
-		"how": "Find Connell in the Forest Village and talk to him when you have a Sound Set in your inventory. One can be found in the Radat Item shop.",
+		"how": "Speak to him in Forest Village with a Sound Set in the inventory.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "ayda",
@@ -808,7 +808,7 @@
 		"name": "Ayda",
 		"star": "Chisou",
 		"location": "Forest Village",
-		"how": "Once you’ve recruited Badeaux, go to the Forest Village. Fight the Griffins to save the other Griffin; then use Badeaux’s Listening Crystals to talk to the Griffin you saved. Feather will join, as will Ayda.",
+		"how": "Defeat the griffins in Forest Village, then use a Listening Crystal on Feather. She joins with Feather.",
 		"missable": true,
 		"missableNote": "Win the griffin battle and recruit Feather.",
 		"requirements": []
@@ -819,7 +819,7 @@
 		"name": "Feather",
 		"star": "Tenman / Tentai",
 		"location": "Forest Village",
-		"how": "As above for Ayda’s recruitment, defeat the Griffins in the Forest Village and then use the Listening Crystals to talk to the Griffin.",
+		"how": "Defeat the griffins in Forest Village, then use a Listening Crystal on Feather.",
 		"missable": true,
 		"missableNote": "Win the griffin battle and use a Listening Crystal.",
 		"requirements": []
@@ -830,7 +830,7 @@
 		"name": "Sigfried",
 		"star": "Tenman / Tentai",
 		"location": "Story",
-		"how": "Hix and Tengaar must have been recruited, which if you’re following this guide, they have. Now go through the Path of the Maidens, to the large tree in the forest. You’ll need to have a ‘Pure Maiden’ in the party, and then use the Listening Crystals you got from Badeaux. For the Maiden, most young female party members count, but don’t bring Sierra.",
+		"how": "Bring a pure maiden to the large tree on the Path of the Maidens, then use a Listening Crystal.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -840,22 +840,22 @@
 		"gameId": 109,
 		"name": "Lebrante",
 		"star": "Chisei",
-		"location": "Gregminster",
-		"how": "You’ll need to have a Celadon Urn in your inventory. Gregminster’s trade shop has one. With one in hand, go to the Radat Appraisal Shop and speak to Lenrante.",
+		"location": "Radat",
+		"how": "Bring a Celadon Urn to the Radat appraisal shop and speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "simone-verdricci",
 		"gameId": 65,
 		"name": "Simone Verdricci",
 		"star": "Chikai",
-		"location": "Banner Village",
-		"how": "A Rose Brooch is required here; they can crop up in the Rare Finds shops, especially the one in Banner Village. Grab one when you see it, and then head to the Sluice Gate in Radat. Talk to him with the Brooch in your possession.",
+		"location": "Radat",
+		"how": "Bring a Rose Brooch to the Radat sluice gate and speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "kasumi",
@@ -863,7 +863,7 @@
 		"name": "Kasumi",
 		"star": "Chikyu (Kasumi), Tensyo (Valeria)",
 		"location": "Headquarters",
-		"how": "You’ll have to choose which of these characters from the previous game returning in Suikoden 2 gets to join you, but it’s an either/or choice - you only get one. Valeria is the better fighter, but Kasumi will allow you to get into Rokkaku earlier, which is very useful. The choice is yours, at any rate.",
+		"how": "Choose Kasumi or Valeria at headquarters. Only one can join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -874,7 +874,7 @@
 		"name": "Valeria",
 		"star": "Chikyu (Kasumi), Tensyo (Valeria)",
 		"location": "Headquarters",
-		"how": "You’ll have to choose which of these characters from the previous game returning in Suikoden 2 gets to join you, but it’s an either/or choice - you only get one. Valeria is the better fighter, but Kasumi will allow you to get into Rokkaku earlier, which is very useful. The choice is yours, at any rate.",
+		"how": "Choose Kasumi or Valeria at headquarters. Only one can join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -885,7 +885,7 @@
 		"name": "Sheena",
 		"star": "Chimei",
 		"location": "Gregminster",
-		"how": "Sheena is recruited automatically after your meeting with President Lepant.",
+		"how": "Joins automatically after meeting President Lepant.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -896,10 +896,10 @@
 		"name": "Lorelai",
 		"star": "Chikatsu",
 		"location": "Gregminster",
-		"how": "Find Lorelai in Gregminster and simply talk to her to recruit her. If Killey is with you, there’s extra dialogue to be heard.",
+		"how": "Speak to her in Gregminster.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "gordon",
@@ -907,10 +907,10 @@
 		"name": "Gordon",
 		"star": "Chikou",
 		"location": "Gregminster",
-		"how": "Gordon is in the trade shop at Gregminster. You’ll need to have racked up a total of 50,000 profit from trading for him to join. Trades made prior to taking on Gordon’s challenge does count, also. Be aware that any sales made when you already have a full wallet don’t count towards anything; your actual wallet has to rise for it to count.",
+		"how": "Earn 50,000 Potch in trade profit, then speak to him at the Gregminster trade shop.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "mondo",
@@ -918,7 +918,7 @@
 		"name": "Mondo",
 		"star": "Chikou",
 		"location": "Rokkaku",
-		"how": "One of two Ninjas able to be recruited in the Rokkaku, the Ninja Village. You can reach this earlier if you picked Kasumi earlier. The entrance to the village is hidden in the fourth screen of the Forest Path towards Gregminster; after climbing all the ladders up the mountain, head east while pressing into the southern tree line. Eventually there’s a hidden gap where you can pass through the trees, leading to the Ninja’s home. with Kasumi, Castle Level 4 with Valeria.",
+		"how": "Enter Rokkaku with Kasumi at Castle Level 3 or Valeria at Castle Level 4, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3"]
@@ -929,7 +929,7 @@
 		"name": "Sasuke",
 		"star": "Chikyou",
 		"location": "Rokkaku",
-		"how": "See above; this other ninja character is recruited when you finally access Rokkaku, which is accomplished either with Kasumi or with a Level 4 Castle. with Kasumi, Castle Level 4 with Valeria.",
+		"how": "Enter Rokkaku with Kasumi at Castle Level 3 or Valeria at Castle Level 4, then speak to him.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:3"]
@@ -940,10 +940,10 @@
 		"name": "Bob",
 		"star": "Chikei",
 		"location": "Two River",
-		"how": "There’s strength in numbers, and Bob wants to see ‘em. Chat with Bob in Two River City’s Kobold District when you have at least 80 recruits.",
+		"how": "Speak to him in the Two River Kobold District after recruiting 80 characters.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3", "count:80"]
+		"requirements": ["count:80"]
 	},
 	{
 		"id": "tomo",
@@ -951,17 +951,17 @@
 		"name": "Tomo",
 		"star": "Chikyu / Tensyo",
 		"location": "Ryube",
-		"how": "Tsai will ask you to take him to Ryube to pick up some tools. Have Tsai in your active party and do as he asks to recruit Tomo.",
+		"how": "Bring Tsai to his home in Ryube.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3", "recruit:tsai"]
+		"requirements": ["recruit:tsai"]
 	},
 	{
 		"id": "tir-mcdohl",
 		"gameId": 82,
 		"name": "Tir McDohl",
 		"star": "None",
-		"how": "Load Suikoden I clear data when starting Suikoden II. After defeating Luca Blight, speak to Ko in Banner Village and complete Tir’s side quest. Afterwards, add him to the party at the McDohl home in Gregminster. Tir is a bonus character and does not count toward the 108 Stars.",
+		"how": "After defeating Luca Blight, speak to Ko in Banner Village and complete Tir’s side quest. Re-add Tir at his home in Gregminster.",
 		"location": "Banner Village",
 		"missable": false,
 		"missableNote": "",
@@ -973,10 +973,10 @@
 		"name": "Annallee",
 		"star": "Chiraku",
 		"location": "South Window",
-		"how": "Annallee can be found in the South Window Inn, after the events in Luca. After she leaves the Inn, follow her north-east. Speak to her and ask her to sing. Castle Level: 3",
+		"how": "Speak to her at the South Window inn, follow her, then ask her to sing.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "killey",
@@ -984,10 +984,10 @@
 		"name": "Killey",
 		"star": "Tenbi",
 		"location": "South Window",
-		"how": "Find Killey in South Window, and mention you know Alex. Return to HQ and talk to Alex. Killey appears. After this, go back to Killey in South Window again and repeatedly ask him to join until he relents.",
+		"how": "Mention Alex to him in South Window, speak to Alex at headquarters, then return and ask Killey to join.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3", "recruit:alex"]
+		"requirements": ["recruit:alex"]
 	},
 	{
 		"id": "karen",
@@ -995,10 +995,10 @@
 		"name": "Karen",
 		"star": "Chiin",
 		"location": "Kuskus",
-		"how": "Find Karen in Kuskus Village any time after Luca Blight; agree to dance with her and she will join.",
+		"how": "Complete her dance in Kuskus.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "maximillian",
@@ -1006,10 +1006,10 @@
 		"name": "Maximillian",
 		"star": "Chii",
 		"location": "South Window",
-		"how": "Find Max in South Window, and agree he can join you. This happens after defeating Luca Blight.",
+		"how": "Speak to him in South Window and accept his offer.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "hoi",
@@ -1017,10 +1017,10 @@
 		"name": "Hoi",
 		"star": "Chizoku",
 		"location": "Radat",
-		"how": "After the Luca Blight events, find Hoi in Radat City’s pub. Talk, recruit, done.",
+		"how": "Speak to him at the Radat tavern after defeating Luca Blight.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "long-chan-chan",
@@ -1028,10 +1028,10 @@
 		"name": "Long Chan Chan",
 		"star": "Chihi",
 		"location": "Crom",
-		"how": "Have Wakaba in your active party, and then go to the Inn at Crom. Long Chan Chan exits the Inn; follow them to behind the item shop and talk.",
+		"how": "Bring Wakaba to the Crom inn, follow him, then speak to him behind the item shop.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:2", "recruit:wakaba"]
+		"requirements": ["recruit:wakaba"]
 	},
 	{
 		"id": "tenkou",
@@ -1039,10 +1039,10 @@
 		"name": "Tenkou",
 		"star": "Chiri",
 		"location": "Crom",
-		"how": "Find Tenkou at Crom and chat with a Window Setting in your inventory. If you don’t have one of these drops, you may need to return later.",
+		"how": "Speak to him in Crom with a Window Setting in the inventory.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "raura",
@@ -1050,10 +1050,10 @@
 		"name": "Raura",
 		"star": "Chikou",
 		"location": "Tinto",
-		"how": "Find her in Tinto, and ask her to join. Mention Jeane is with you - she must be recruited, of course - and Raura will join.",
+		"how": "Speak to her in Tinto after recruiting Jeane.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3", "recruit:jeane"]
+		"requirements": ["recruit:jeane"]
 	},
 	{
 		"id": "gijimu",
@@ -1061,7 +1061,7 @@
 		"name": "Gijimu",
 		"star": "Chikyou",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1072,7 +1072,7 @@
 		"name": "Hauser",
 		"star": "Tenyu",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1083,7 +1083,7 @@
 		"name": "Kahn Marley",
 		"star": "Chihei",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1094,7 +1094,7 @@
 		"name": "Koyu",
 		"star": "Chisoku",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1105,7 +1105,7 @@
 		"name": "Lo Wen",
 		"star": "Chii",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1116,7 +1116,7 @@
 		"name": "Marlowe",
 		"star": "Chiyou",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1127,7 +1127,7 @@
 		"name": "Sierra Mikain",
 		"star": "Tenei",
 		"location": "Story",
-		"how": "Automatically joins your group after defeating Neclord.",
+		"how": "Joins automatically after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1138,7 +1138,7 @@
 		"name": "Jess",
 		"star": "Tenku",
 		"location": "Story",
-		"how": "Jess will apologize after you defeat Neclord - accept that apology in order to recruit. If you reject, you miss out on this character, so don't let your anger get the better of you!",
+		"how": "Accept his apology after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1149,10 +1149,10 @@
 		"name": "Georg Prime",
 		"star": "Teni",
 		"location": "Drakemouth–Tigermouth Pass",
-		"how": "After defeating Neclord, you’ll be heading back up the Mountain Path to Tigermouth Village path. Find him on that path and talk to him to recruit.",
+		"how": "Speak to him on the Drakemouth–Tigermouth Pass after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "gantetsu",
@@ -1160,7 +1160,7 @@
 		"name": "Gantetsu",
 		"star": "Chiziku",
 		"location": "South Window",
-		"how": "As soon as you return from the Neclord events, speak with Gantetsu at South Window. If you fail the stat check here, stack your active party with characters that have high attack stats and try again - you need at least 400 total strength between you..",
+		"how": "Speak to him in South Window with at least 400 combined party strength.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1171,10 +1171,10 @@
 		"name": "Abizboah",
 		"star": "Tentai / Tenman",
 		"location": "Tinto",
-		"how": "You will once again need Badeaux’s Listening Crystals. Go to Tinto Mines and uise the Crystal in the pool of water near the entrance.",
+		"how": "Use a Listening Crystal at the pool in Tinto Mine.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "boris-wizen",
@@ -1182,7 +1182,7 @@
 		"name": "Boris Wizen",
 		"star": "Tengou",
 		"location": "Headquarters",
-		"how": "Boris is actually a like-for-like replacement for Ridley. If you chose to run away with Nanami during the events in Tinto, Ridley will leave - but Boris will replace him, also taking up his star.",
+		"how": "Joins automatically in place of Ridley if Ridley dies during the Tinto events.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1193,10 +1193,10 @@
 		"name": "Pico",
 		"star": "Chiretsu",
 		"location": "Greenhill",
-		"how": "You will need Annallee to have been recruited. Once that’s the case, find Pico in the Greenhill Inn and tell him about her.",
+		"how": "Speak to him at the Greenhill inn after recruiting Annallee.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "alberto",
@@ -1204,21 +1204,21 @@
 		"name": "Alberto",
 		"star": "Chiken",
 		"location": "Tinto",
-		"how": "With both Annallee and Pico recruited, now find Alberto in the Tinto Armor shop. Again, mention Annallee and he will join up.",
+		"how": "Speak to him at the Tinto armor shop after recruiting Annallee and Pico.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "jude",
 		"gameId": 115,
 		"name": "Jude",
 		"star": "Chibun",
-		"location": "Greenhill",
-		"how": "Find Jude in the New Leaf Academy at Greenhill, and chat. Then go to the Forest Village - a villager here has Clay. Bring the Clay back to Jude, and he’ll join.",
+		"location": "Forest Village",
+		"how": "Speak to him at New Leaf Academy, obtain Clay in Forest Village, then return to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": []
 	},
 	{
 		"id": "tessai",
@@ -1226,7 +1226,7 @@
 		"name": "Tessai",
 		"star": "Chiko",
 		"location": "Kuskus",
-		"how": "Talk to Tessai in the Kuskus Weaponsmithy; you’ll need Viktor in your active party to activate the recruitment.",
+		"how": "Speak to him at the Kuskus weapon shop with Viktor in the party.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -1237,10 +1237,10 @@
 		"name": "Vincent",
 		"star": "Chichin",
 		"location": "Radat",
-		"how": "Go back to the Radat Sluice Gate with Simone in your party and talk to Vincent to get another recruit.",
+		"how": "Speak to him at the Radat sluice gate with Simone in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:4"]
+		"requirements": []
 	},
 	{
 		"id": "genshu",
@@ -1248,21 +1248,21 @@
 		"name": "Genshu",
 		"star": "Chiei",
 		"location": "Kuskus",
-		"how": "You need one character in your party with a Weapon Level of at least 14 for this to work. With that person in your party, ride the boat from Kuskus to Coronet, and speak with Genshu.",
+		"how": "Take the boat from Kuskus to Coronet with a party member whose weapon is level 14 or higher.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:4", "manual:One party member with a Level 14 weapon"]
+		"requirements": ["manual:One party member with a Level 14 weapon"]
 	},
 	{
 		"id": "pesmerga",
 		"gameId": 13,
 		"name": "Pesmerga",
 		"star": "Teni",
-		"location": "Story",
-		"how": "Get to the end of the Cave of Wind, and then talk to him.",
+		"location": "Cave of the Wind",
+		"how": "Speak to him at the end of the Cave of the Wind.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:4"]
+		"requirements": []
 	},
 	{
 		"id": "mazus",
@@ -1270,17 +1270,17 @@
 		"name": "Mazus",
 		"star": "Chizen",
 		"location": "Greenhill",
-		"how": "After the liberation of Greenhill, head to the Tinto Mines and speak to Mazus. So long as you have at least 100 recruits, this character deigns to join. Castle Level: 4",
+		"how": "After liberating Greenhill, speak to him in Tinto Mine.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:4"]
+		"requirements": []
 	},
 	{
 		"id": "rulodia",
 		"gameId": 74,
 		"name": "Rulodia",
 		"star": "None",
-		"how": "At Castle Level 4, return to Abizboah’s pool in Tinto Mine with Abizboah in the active party and use the remaining Listening Crystal. Recruiting Rulodia prevents obtaining all 108 Stars.",
+		"how": "Return to Abizboah’s pool with Abizboah in the party and use the remaining Listening Crystal.",
 		"location": "Tinto Mine",
 		"missable": false,
 		"missableNote": "",
@@ -1291,7 +1291,7 @@
 		"gameId": 79,
 		"name": "Chuchara",
 		"star": "None",
-		"how": "After recruiting Abizboah and Rulodia, find Chuchara at the castle docks and catch him. No Listening Crystal is required. Does not count toward the 108 Stars.",
+		"how": "After recruiting Abizboah and Rulodia, catch Chuchara at the headquarters docks.",
 		"location": "Headquarters",
 		"missable": false,
 		"missableNote": "",
