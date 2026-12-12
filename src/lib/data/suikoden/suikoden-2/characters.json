@@ -154,6 +154,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 40,
+				"right": 1,
+				"left": 25
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 3,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 3
 			}
 		},
 		{
@@ -308,6 +324,22 @@
 						"max": 1062
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 100,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 0,
+				"water": 4,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -462,6 +494,22 @@
 						"max": 1022
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -616,6 +664,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 50
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 2,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -770,6 +834,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 42
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 3,
+				"wind": 3,
+				"earth": 2,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -924,6 +1004,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -1078,6 +1174,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 42,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 0,
+				"dark": 2,
+				"bright": 0
 			}
 		},
 		{
@@ -1232,6 +1344,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -1386,6 +1514,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 47
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 2,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -1540,6 +1684,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 55,
+				"right": 45,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 5,
+				"bright": 4
 			}
 		},
 		{
@@ -1694,6 +1854,22 @@
 						"max": 1088
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 4,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -1848,6 +2024,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -2002,6 +2194,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 25
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 4,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -2156,6 +2364,22 @@
 						"max": 970
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 40,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 2,
+				"earth": 4,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -2310,6 +2534,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 23
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 3,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 2,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -2464,6 +2704,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 40
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -2618,6 +2874,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 30
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 3,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -2772,6 +3044,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 4,
+				"earth": 5,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -2926,6 +3214,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 100,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -3080,6 +3384,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 57,
+				"right": 1,
+				"left": 37
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 2,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 1,
+				"dark": 0,
+				"bright": 4
 			}
 		},
 		{
@@ -3234,6 +3554,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 5,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -3388,6 +3724,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -3542,6 +3894,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 0,
+				"earth": 4,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -3696,6 +4064,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -3850,6 +4234,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 65,
+				"right": 1,
+				"left": 40
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 2
 			}
 		},
 		{
@@ -4004,6 +4404,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -4158,6 +4574,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 100,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -4312,6 +4744,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 5,
+				"resurrection": 3,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -4466,6 +4914,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 80,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 3,
+				"dark": 4,
+				"bright": 3
 			}
 		},
 		{
@@ -4620,6 +5084,22 @@
 						"max": 1022
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 100,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 0,
+				"resurrection": 4,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -4774,6 +5254,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 30,
+				"right": 1,
+				"left": 15
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 2,
+				"earth": 3,
+				"lightning": 2,
+				"resurrection": 3,
+				"dark": 1,
+				"bright": 2
 			}
 		},
 		{
@@ -4928,6 +5424,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 52,
+				"right": 1,
+				"left": 28
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 3,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 1,
+				"dark": 3,
+				"bright": 3
 			}
 		},
 		{
@@ -5082,6 +5594,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 58,
+				"right": 1,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 3,
+				"earth": 2,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 2
 			}
 		},
 		{
@@ -5236,6 +5764,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 50,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -5390,6 +5934,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 55,
+				"right": 1,
+				"left": 30
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 1,
+				"water": 3,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 1,
+				"resurrection": 2,
+				"dark": 1,
+				"bright": 4
 			}
 		},
 		{
@@ -5544,6 +6104,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 35
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -5698,6 +6274,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -5852,6 +6444,22 @@
 						"max": 1140
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 40
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 2,
+				"water": 4,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -6006,6 +6614,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 4,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -6160,6 +6784,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 30,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 4,
+				"wind": 3,
+				"earth": 2,
+				"lightning": 2,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 4
 			}
 		},
 		{
@@ -6314,6 +6954,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 1,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 1,
+				"wind": 1,
+				"earth": 1,
+				"lightning": 2,
+				"resurrection": 2,
+				"dark": 1,
+				"bright": 2
 			}
 		},
 		{
@@ -6468,6 +7124,22 @@
 						"max": 641
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 60,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 5,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 5
 			}
 		},
 		{
@@ -6622,6 +7294,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 1,
+				"left": 1
+			},
+			"fixedRuneSlots": 2,
+			"affinities": {
+				"fire": 1,
+				"water": 2,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 1,
+				"resurrection": 1,
+				"dark": 2,
+				"bright": 3
 			}
 		},
 		{
@@ -6776,6 +7464,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 1,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 2,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 1,
+				"bright": 2
 			}
 		},
 		{
@@ -6930,6 +7634,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 25,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 5,
+				"water": 3,
+				"wind": 1,
+				"earth": 5,
+				"lightning": 1,
+				"resurrection": 5,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -7084,6 +7804,22 @@
 						"max": 739
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 5,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -7238,6 +7974,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 52
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 2,
+				"water": 0,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -7392,6 +8144,22 @@
 						"max": 739
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 5,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -7546,6 +8314,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 35,
+				"right": 12,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 1,
+				"water": 5,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 1,
+				"resurrection": 4,
+				"dark": 2,
+				"bright": 1
 			}
 		},
 		{
@@ -7700,6 +8484,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 100,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 0,
+				"earth": 5,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -7854,6 +8654,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 45,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -8008,6 +8824,22 @@
 						"max": 739
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 100,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 5,
+				"water": 0,
+				"wind": 0,
+				"earth": 0,
+				"lightning": 0,
+				"resurrection": 0,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -8162,6 +8994,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 16
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 5,
+				"earth": 3,
+				"lightning": 5,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -8316,6 +9164,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 53,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 1,
+				"water": 3,
+				"wind": 3,
+				"earth": 2,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 3
 			}
 		},
 		{
@@ -8470,6 +9334,22 @@
 						"max": 1022
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 33,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 0,
+				"resurrection": 4,
+				"dark": 0,
+				"bright": 0
 			}
 		},
 		{
@@ -8624,6 +9504,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 3,
+				"resurrection": 0,
+				"dark": 2,
+				"bright": 0
 			}
 		},
 		{
@@ -8778,6 +9674,22 @@
 						"max": 1100
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -8932,6 +9844,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 35,
+				"right": 1,
+				"left": 22
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 2,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 3
 			}
 		},
 		{
@@ -9086,6 +10014,22 @@
 						"max": 1062
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 2,
+			"affinities": {
+				"fire": 0,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 0,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -9240,6 +10184,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -9394,6 +10354,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 45,
+				"right": 1,
+				"left": 40
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -9548,6 +10524,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -9702,6 +10694,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 2,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -9856,6 +10864,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 3,
+				"earth": 4,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -10010,6 +11034,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 52,
+				"right": 40,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 4,
+				"resurrection": 2,
+				"dark": 2,
+				"bright": 0
 			}
 		},
 		{
@@ -10164,6 +11204,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 55,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 2,
+				"earth": 3,
+				"lightning": 1,
+				"resurrection": 0,
+				"dark": 1,
+				"bright": 3
 			}
 		},
 		{
@@ -10318,6 +11374,22 @@
 						"max": 970
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 70,
+				"right": 38,
+				"left": 1
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 3,
+				"wind": 3,
+				"earth": 3,
+				"lightning": 2,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 2
 			}
 		},
 		{
@@ -10472,6 +11544,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 5,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -10626,6 +11714,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 1,
+				"right": 25,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 3,
+				"water": 4,
+				"wind": 1,
+				"earth": 3,
+				"lightning": 2,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -10780,6 +11884,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 4,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -10934,6 +12054,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 32
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -11088,6 +12224,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 45
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 3,
+				"wind": 2,
+				"earth": 1,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -11242,6 +12394,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 20
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 2,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 2,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -11396,6 +12564,22 @@
 						"max": 580
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 35,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 4,
+				"water": 1,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -11550,6 +12734,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 45
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 2,
+				"water": 0,
+				"wind": 4,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -11704,6 +12904,22 @@
 						"max": 778
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 30,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 5,
+				"water": 5,
+				"wind": 5,
+				"earth": 5,
+				"lightning": 5,
+				"resurrection": 5,
+				"dark": 5,
+				"bright": 5
 			}
 		},
 		{
@@ -11858,6 +13074,22 @@
 						"max": 962
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 30
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 3,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 3,
+				"resurrection": 4,
+				"dark": 3,
+				"bright": 0
 			}
 		},
 		{
@@ -12012,6 +13244,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 100
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 4,
+				"water": 0,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 5,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -12166,6 +13414,22 @@
 						"max": 1002
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 45
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 2,
+				"water": 4,
+				"wind": 4,
+				"earth": 4,
+				"lightning": 4,
+				"resurrection": 4,
+				"dark": 4,
+				"bright": 0
 			}
 		},
 		{
@@ -12320,6 +13584,22 @@
 						"max": 822
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 35,
+				"left": 1
+			},
+			"fixedRuneSlots": 0,
+			"affinities": {
+				"fire": 2,
+				"water": 1,
+				"wind": 2,
+				"earth": 2,
+				"lightning": 2,
+				"resurrection": 2,
+				"dark": 2,
+				"bright": 0
 			}
 		},
 		{
@@ -12474,6 +13754,22 @@
 						"max": 924
 					}
 				}
+			},
+			"runeSlots": {
+				"head": 100,
+				"right": 1,
+				"left": 15
+			},
+			"fixedRuneSlots": 1,
+			"affinities": {
+				"fire": 1,
+				"water": 4,
+				"wind": 4,
+				"earth": 3,
+				"lightning": 3,
+				"resurrection": 3,
+				"dark": 3,
+				"bright": 0
 			}
 		}
 	]

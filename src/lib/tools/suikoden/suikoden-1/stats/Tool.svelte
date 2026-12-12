@@ -1,9 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
 	import NumberInput from '#lib/components/ui/number-input.svelte';
 	import CharacterCell from './components/character-cell.svelte';
 	import RuneCell from './components/rune-cell.svelte';
+	import SpellChargesCell from '../../components/spell-charges-cell.svelte';
+	import { suikoden1SpellCharges } from '../../spell-charges';
 	import {
 		loadSuikoden1Stats,
 		statKeys,
@@ -26,6 +29,7 @@
 	let data = $state<SuikodenStatsData | null>(null);
 	let level = $state(60);
 	let weaponLevel = $state(16);
+	let showMinMax = $state(false);
 
 	onMount(async () => {
 		data = await loadSuikoden1Stats();
@@ -57,13 +61,15 @@
 	}
 
 	function formatValue(value: StatRange) {
+		if (!showMinMax) return String((value.min + value.max) / 2);
 		return value.min === value.max ? String(value.min) : `${value.min}–${value.max}`;
 	}
+	const numericValue = (value: StatRange) => (showMinMax ? value.max : (value.min + value.max) / 2);
 
 	type CharacterRow = SuikodenCharacter & {
 		weaponRange: 'S' | 'M' | 'L';
-		weaponName: string;
 		weaponAttack: number;
+		spells?: never;
 	} & Record<SuikodenStatKey, StatRange>;
 
 	type StatRow = SuikodenCharacter & Record<SuikodenStatKey, StatRange>;
@@ -80,20 +86,30 @@
 
 	const rows = $derived.by<CharacterRow[]>(() => {
 		return statRows.map((character) => {
-			const weaponName =
-				weaponLevel < character.weapon.nameLevels[0]
-					? character.weapon.names[0]
-					: weaponLevel < character.weapon.nameLevels[1]
-						? character.weapon.names[1]
-						: character.weapon.names[2];
 			return {
 				...character,
 				weaponRange: character.weapon.range,
-				weaponName,
 				weaponAttack: character.weapon.attack[weaponLevel - 1]
 			};
 		});
 	});
+
+	const statColumns = statKeys.map((stat): Column<CharacterRow> => ({
+		key: stat,
+		label: labels[stat],
+		value: (row) => formatValue(row[stat]),
+		sortValue: (row) => numericValue(row[stat])
+	}));
+	const spellColumn: Column<CharacterRow> = {
+		key: 'spells',
+		label: 'Spells',
+		width: '125px',
+		sortValue: (row) => suikoden1SpellCharges(numericValue(row.magic))[3],
+		renderComponent: (row) => ({
+			component: SpellChargesCell,
+			props: { magic: row.magic, game: 1 as const, display: showMinMax ? 'range' : 'average' }
+		})
+	};
 
 	const columns: Column<CharacterRow>[] = [
 		{
@@ -124,34 +140,24 @@
 			sortValue: (row) => ({ S: 1, M: 2, L: 3 })[row.weaponRange]
 		},
 		{
-			key: 'weaponName',
-			label: 'Weapon',
-			width: '190px',
-			value: (row) => row.weaponName,
-			searchValue: (row) => row.weapon.names.join(' ')
-		},
-		{
 			key: 'weaponAttack',
 			label: 'ATK',
 			value: (row) => row.weaponAttack,
 			sortValue: (row) => row.weaponAttack
 		},
-		...statKeys.map((stat): Column<CharacterRow> => ({
-			key: stat,
-			label: labels[stat],
-			value: (row) => formatValue(row[stat]),
-			sortValue: (row) => row[stat].max
-		}))
+		...statColumns,
+		spellColumn
 	];
 </script>
 
-<div class="mb-4 flex gap-3">
+<div class="mb-4 flex flex-wrap items-end gap-3">
 	<div class="w-36">
 		<NumberInput label="Level" bind:value={level} min={1} max={99} />
 	</div>
 	<div class="w-36">
 		<NumberInput label="Weapon level" bind:value={weaponLevel} min={1} max={16} />
 	</div>
+	<CheckboxInput label="Show min/max" bind:checked={showMinMax} />
 </div>
 
 {#if data}
