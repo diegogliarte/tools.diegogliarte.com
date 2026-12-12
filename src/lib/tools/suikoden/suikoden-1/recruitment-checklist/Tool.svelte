@@ -54,7 +54,10 @@
 	const recruitedCount = $derived(entries.filter((entry) => isRecruited(entry.id)).length);
 	const castleLevel = $derived(recruitedCount >= 91 ? 4 : recruitedCount >= 46 ? 3 : recruitedCount >= 25 ? 2 : 1);
 
-	function requirementMet(requirement: string) {
+	function requirementMet(requirement: string): boolean {
+		if (requirement.startsWith('any:')) {
+			return requirement.slice('any:'.length).split('|').some(requirementMet);
+		}
 		if (requirement.startsWith('castle:')) {
 			return castleLevel >= Number(requirement.slice('castle:'.length));
 		}
@@ -71,7 +74,10 @@
 		return requirement.startsWith('manual:');
 	}
 
-	function requirementLabel(requirement: string) {
+	function requirementLabel(requirement: string): string {
+		if (requirement.startsWith('any:')) {
+			return requirement.slice('any:'.length).split('|').map(requirementLabel).join(' or ');
+		}
 		if (requirement.startsWith('castle:')) return `Castle Level ${requirement.slice('castle:'.length)}`;
 		if (requirement.startsWith('count:')) return `${requirement.slice('count:'.length)} recruits`;
 		if (requirement.startsWith('manual:')) return requirement.slice('manual:'.length);

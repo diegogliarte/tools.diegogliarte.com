@@ -4,7 +4,7 @@
 		"gameId": 1,
 		"name": "Riou",
 		"star": "Tenkai",
-		"location": "Kyaro",
+		"location": "Tenzan Pass",
 		"how": "Available from the start.",
 		"missable": false,
 		"missableNote": "",
@@ -15,7 +15,7 @@
 		"gameId": 48,
 		"name": "Mukumuku",
 		"star": "Chima",
-		"location": "Greenhill",
+		"location": "Kyaro",
 		"how": "Before meeting Nanami, examine the large tree beside Genkaku’s dojo three times. If missed, walk between Greenhill and Muse with an open party slot after liberating Greenhill.",
 		"missable": false,
 		"missableNote": "",
@@ -37,7 +37,7 @@
 		"gameId": 28,
 		"name": "Gengen",
 		"star": "Chitan",
-		"location": "Kyaro",
+		"location": "Mercenary Fortress",
 		"how": "Joins automatically after returning from Kyaro.",
 		"missable": false,
 		"missableNote": "",
@@ -60,7 +60,7 @@
 		"name": "Millie",
 		"star": "Chiku",
 		"location": "Ryube",
-		"how": "Speak to her in Ryube, then find Bonaparte in Ryube Forest.",
+		"how": "Speak to her in Ryube, then defeat Bonaparte in Ryube Forest.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -158,8 +158,8 @@
 		"gameId": 86,
 		"name": "Templeton",
 		"star": "Chimou",
-		"location": "Mercenary Fortress",
-		"how": "Speak to him at the Mercenary Fortress after receiving the first assignment from Jess.",
+		"location": "Toto",
+		"how": "Meet him at the Mercenary Fortress, then speak to him in Toto.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -389,7 +389,7 @@
 		"gameId": 105,
 		"name": "Adlai",
 		"star": "Chisou",
-		"location": "Story",
+		"location": "South Window",
 		"how": "Give him a Wooden Shield, a Wind Crystal, and a Sacrificial Jizo. Throw the Wind Crystal when prompted.",
 		"missable": false,
 		"missableNote": "",
@@ -400,8 +400,8 @@
 		"gameId": 6,
 		"name": "Clive",
 		"star": "Tensyo",
-		"location": "Muse",
-		"how": "After completing the Elza package sequence in Muse, speak to him in South Window.",
+		"location": "South Window",
+		"how": "Complete the Elza package sequence in Muse, use the headquarters boat, then speak to him in South Window.",
 		"missable": true,
 		"missableNote": "Complete the Elza package sequence during the first visit to Muse.",
 		"requirements": []
@@ -422,7 +422,7 @@
 		"gameId": 107,
 		"name": "Hans",
 		"star": "Chiyu",
-		"location": "Story",
+		"location": "Two River",
 		"how": "Allow him to open an armor shop. Letting him open it for free recruits him immediately.",
 		"missable": false,
 		"missableNote": "",
@@ -492,7 +492,7 @@
 		"how": "Use Run Away or Let Go 50 times, then defeat him in a race at Radat.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["manual:Run Away or Let Go 50 times"]
+		"requirements": ["castle:2", "manual:Run Away or Let Go 50 times"]
 	},
 	{
 		"id": "hai-yo",
@@ -503,7 +503,7 @@
 		"how": "Speak to him in the headquarters kitchen after defending Two River.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "shilo",
@@ -514,7 +514,7 @@
 		"how": "Win 5,000 Potch from him at the Lakewest inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "sid",
@@ -525,7 +525,7 @@
 		"how": "Speak to him in the Two River sewers with Chaco in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:chaco"]
+		"requirements": ["castle:2", "recruit:chaco"]
 	},
 	{
 		"id": "gabocha",
@@ -536,7 +536,7 @@
 		"how": "Speak to him in the Two River Kobold District with Gengen in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:gengen"]
+		"requirements": ["castle:2", "recruit:gengen"]
 	},
 	{
 		"id": "gadget",
@@ -547,7 +547,7 @@
 		"how": "Joins with Meg.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "meg",
@@ -558,7 +558,7 @@
 		"how": "Speak to her at the Greenhill–Muse border.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "wakaba",
@@ -569,7 +569,7 @@
 		"how": "Speak to her in Forest Village when Riou is level 30 or higher.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "tony",
@@ -580,7 +580,7 @@
 		"how": "Speak to him twice in the Forest Village elder’s house.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "hix",
@@ -591,7 +591,7 @@
 		"how": "Complete the Kobold Village quest started at the Lakewest inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "tengaar",
@@ -602,7 +602,7 @@
 		"how": "Joins with Hix.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "emilia",
@@ -613,7 +613,7 @@
 		"how": "Speak to her during the Greenhill mission and reveal the party’s identity.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "teresa-wisemail",
@@ -657,7 +657,7 @@
 		"how": "Speak to her at the Two River rune shop after the Greenhill mission.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "yuzu",
@@ -668,7 +668,7 @@
 		"how": "Speak to her in Kobold Village, then find the three sheep.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:hix", "recruit:tengaar"]
+		"requirements": ["castle:2", "recruit:hix", "recruit:tengaar"]
 	},
 	{
 		"id": "viki",
@@ -679,7 +679,7 @@
 		"how": "Allow her to join when encountered on the Forest Path to Matilda.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "mikumiku",
@@ -723,7 +723,7 @@
 		"how": "Complete the Rakutei Mountain quest started at the Highway Village inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "humphrey-mintz",
@@ -734,7 +734,7 @@
 		"how": "Complete the Rakutei Mountain quest started at the Highway Village inn.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:2"]
 	},
 	{
 		"id": "camus",
@@ -789,7 +789,7 @@
 		"how": "Speak to him on the Forest Path to Matilda with an animal in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "connell",
@@ -800,7 +800,7 @@
 		"how": "Speak to him in Forest Village with a Sound Set in the inventory.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "ayda",
@@ -811,7 +811,7 @@
 		"how": "Defeat the griffins in Forest Village, then use a Listening Crystal on Feather. She joins with Feather.",
 		"missable": true,
 		"missableNote": "Win the griffin battle and recruit Feather.",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:feather"]
 	},
 	{
 		"id": "feather",
@@ -819,10 +819,10 @@
 		"name": "Feather",
 		"star": "Tenman / Tentai",
 		"location": "Forest Village",
-		"how": "Defeat the griffins in Forest Village, then use a Listening Crystal on Feather.",
+		"how": "Defeat the griffins in Forest Village, then use a Listening Crystal on Feather. Only two Listening Crystal monsters can join.",
 		"missable": true,
 		"missableNote": "Win the griffin battle and use a Listening Crystal.",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:badeaux"]
 	},
 	{
 		"id": "sigfried",
@@ -830,10 +830,10 @@
 		"name": "Sigfried",
 		"star": "Tenman / Tentai",
 		"location": "Story",
-		"how": "Bring a pure maiden to the large tree on the Path of the Maidens, then use a Listening Crystal.",
+		"how": "Bring a pure maiden to the large tree on the Path of the Maidens, then use a Listening Crystal. Only two Listening Crystal monsters can join.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:badeaux"]
 	},
 	{
 		"id": "lebrante",
@@ -844,7 +844,7 @@
 		"how": "Bring a Celadon Urn to the Radat appraisal shop and speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "simone-verdricci",
@@ -855,15 +855,15 @@
 		"how": "Bring a Rose Brooch to the Radat sluice gate and speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "kasumi",
 		"gameId": 73,
 		"name": "Kasumi",
 		"star": "Chikyu (Kasumi), Tensyo (Valeria)",
-		"location": "Headquarters",
-		"how": "Choose Kasumi or Valeria at headquarters. Only one can join.",
+		"location": "Gregminster",
+		"how": "Choose Kasumi or Valeria in Gregminster. Only one can join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -873,8 +873,8 @@
 		"gameId": 12,
 		"name": "Valeria",
 		"star": "Chikyu (Kasumi), Tensyo (Valeria)",
-		"location": "Headquarters",
-		"how": "Choose Kasumi or Valeria at headquarters. Only one can join.",
+		"location": "Gregminster",
+		"how": "Choose Kasumi or Valeria in Gregminster. Only one can join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -899,7 +899,7 @@
 		"how": "Speak to her in Gregminster.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "gordon",
@@ -910,7 +910,7 @@
 		"how": "Earn 50,000 Potch in trade profit, then speak to him at the Gregminster trade shop.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "mondo",
@@ -921,7 +921,7 @@
 		"how": "Enter Rokkaku with Kasumi at Castle Level 3 or Valeria at Castle Level 4, then speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": ["castle:3", "any:recruit:kasumi|castle:4"]
 	},
 	{
 		"id": "sasuke",
@@ -932,7 +932,7 @@
 		"how": "Enter Rokkaku with Kasumi at Castle Level 3 or Valeria at Castle Level 4, then speak to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["castle:3"]
+		"requirements": ["castle:3", "any:recruit:kasumi|castle:4"]
 	},
 	{
 		"id": "bob",
@@ -943,18 +943,18 @@
 		"how": "Speak to him in the Two River Kobold District after recruiting 80 characters.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["count:80"]
+		"requirements": ["castle:3", "count:80"]
 	},
 	{
 		"id": "tomo",
 		"gameId": 17,
 		"name": "Tomo",
 		"star": "Chikyu / Tensyo",
-		"location": "Ryube",
-		"how": "Bring Tsai to his home in Ryube.",
+		"location": "Gregminster",
+		"how": "After returning from Gregminster, bring Tsai to his home in Ryube.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:tsai"]
+		"requirements": ["castle:3", "recruit:tsai"]
 	},
 	{
 		"id": "tir-mcdohl",
@@ -976,7 +976,7 @@
 		"how": "Speak to her at the South Window inn, follow her, then ask her to sing.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "killey",
@@ -984,10 +984,10 @@
 		"name": "Killey",
 		"star": "Tenbi",
 		"location": "South Window",
-		"how": "Mention Alex to him in South Window, speak to Alex at headquarters, then return and ask Killey to join.",
+		"how": "Mention Alex to him in South Window, speak to Alex at headquarters, then return and repeatedly ask Killey to join.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:alex"]
+		"requirements": ["castle:3", "recruit:alex"]
 	},
 	{
 		"id": "karen",
@@ -995,10 +995,10 @@
 		"name": "Karen",
 		"star": "Chiin",
 		"location": "Kuskus",
-		"how": "Complete her dance in Kuskus.",
+		"how": "After defeating Luca Blight, complete her dance in Kuskus.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "maximillian",
@@ -1006,10 +1006,10 @@
 		"name": "Maximillian",
 		"star": "Chii",
 		"location": "South Window",
-		"how": "Speak to him in South Window and accept his offer.",
+		"how": "After defeating Luca Blight, speak to him in South Window and accept his offer.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "hoi",
@@ -1020,7 +1020,7 @@
 		"how": "Speak to him at the Radat tavern after defeating Luca Blight.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "long-chan-chan",
@@ -1031,7 +1031,7 @@
 		"how": "Bring Wakaba to the Crom inn, follow him, then speak to him behind the item shop.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:wakaba"]
+		"requirements": ["castle:2", "recruit:wakaba"]
 	},
 	{
 		"id": "tenkou",
@@ -1042,7 +1042,7 @@
 		"how": "Speak to him in Crom with a Window Setting in the inventory.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "raura",
@@ -1053,7 +1053,7 @@
 		"how": "Speak to her in Tinto after recruiting Jeane.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["recruit:jeane"]
+		"requirements": ["castle:3", "recruit:jeane"]
 	},
 	{
 		"id": "gijimu",
@@ -1137,10 +1137,10 @@
 		"gameId": 93,
 		"name": "Jess",
 		"star": "Tenku",
-		"location": "Story",
+		"location": "Tinto",
 		"how": "Accept his apology after defeating Neclord.",
-		"missable": false,
-		"missableNote": "",
+		"missable": true,
+		"missableNote": "Refusing his apology permanently prevents recruitment.",
 		"requirements": []
 	},
 	{
@@ -1152,7 +1152,7 @@
 		"how": "Speak to him on the Drakemouth–Tigermouth Pass after defeating Neclord.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "gantetsu",
@@ -1163,7 +1163,7 @@
 		"how": "Speak to him in South Window with at least 400 combined party strength.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "abizboah",
@@ -1171,10 +1171,10 @@
 		"name": "Abizboah",
 		"star": "Tentai / Tenman",
 		"location": "Tinto",
-		"how": "Use a Listening Crystal at the pool in Tinto Mine.",
+		"how": "Use a Listening Crystal at the pool in Tinto Mine. Only two Listening Crystal monsters can join.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:badeaux"]
 	},
 	{
 		"id": "boris-wizen",
@@ -1196,7 +1196,7 @@
 		"how": "Speak to him at the Greenhill inn after recruiting Annallee.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:annallee"]
 	},
 	{
 		"id": "alberto",
@@ -1207,29 +1207,29 @@
 		"how": "Speak to him at the Tinto armor shop after recruiting Annallee and Pico.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3", "recruit:annallee", "recruit:pico"]
 	},
 	{
 		"id": "jude",
 		"gameId": 115,
 		"name": "Jude",
 		"star": "Chibun",
-		"location": "Forest Village",
+		"location": "Greenhill",
 		"how": "Speak to him at New Leaf Academy, obtain Clay in Forest Village, then return to him.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "tessai",
 		"gameId": 110,
 		"name": "Tessai",
 		"star": "Chiko",
-		"location": "Kuskus",
-		"how": "Speak to him at the Kuskus weapon shop with Viktor in the party.",
+		"location": "Greenhill",
+		"how": "After liberating Greenhill, speak to him at the Kuskus weapon shop with Viktor in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:3"]
 	},
 	{
 		"id": "vincent",
@@ -1240,18 +1240,18 @@
 		"how": "Speak to him at the Radat sluice gate with Simone in the party.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:4", "recruit:simone-verdricci"]
 	},
 	{
 		"id": "genshu",
 		"gameId": 47,
 		"name": "Genshu",
 		"star": "Chiei",
-		"location": "Kuskus",
+		"location": "Coronet",
 		"how": "Take the boat from Kuskus to Coronet with a party member whose weapon is level 14 or higher.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": ["manual:One party member with a Level 14 weapon"]
+		"requirements": ["castle:4", "manual:One party member with a Level 14 weapon"]
 	},
 	{
 		"id": "pesmerga",
@@ -1262,25 +1262,25 @@
 		"how": "Speak to him at the end of the Cave of the Wind.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:4"]
 	},
 	{
 		"id": "mazus",
 		"gameId": 61,
 		"name": "Mazus",
 		"star": "Chizen",
-		"location": "Greenhill",
+		"location": "Tinto Mine",
 		"how": "After liberating Greenhill, speak to him in Tinto Mine.",
 		"missable": false,
 		"missableNote": "",
-		"requirements": []
+		"requirements": ["castle:4"]
 	},
 	{
 		"id": "rulodia",
 		"gameId": 74,
 		"name": "Rulodia",
 		"star": "None",
-		"how": "Return to Abizboah’s pool with Abizboah in the party and use the remaining Listening Crystal.",
+		"how": "Return to Abizboah’s pool with Abizboah and use the remaining Listening Crystal. She does not fill a Star slot.",
 		"location": "Tinto Mine",
 		"missable": false,
 		"missableNote": "",

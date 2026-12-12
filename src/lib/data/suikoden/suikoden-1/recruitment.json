@@ -27,7 +27,7 @@
 		"name": "Gremio",
 		"star": "Tenei",
 		"location": "Gregminster",
-		"how": "Joins automatically at the start. Recruit all 107 other Stars to revive him later.",
+		"how": "Joins automatically at the start. Recruit all 107 other Stars and keep them alive to revive him later.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []
@@ -681,7 +681,7 @@
 		"name": "Milich Oppenheimer",
 		"star": "Tenkyu",
 		"location": "Scarleticia Castle",
-		"how": "After defeating him, say he is not responsible for Gremio’s death.",
+		"how": "After defeating him, forgive him and ask him to join.",
 		"missable": true,
 		"missableNote": "Choosing revenge permanently prevents recruitment.",
 		"requirements": ["manual:Forgive him after the battle"]
@@ -863,9 +863,9 @@
 		"requirements": []
 	},
 	{
-		"id": "glenshiel",
+		"id": "grenseal",
 		"gameId": 49,
-		"name": "Glenshiel",
+		"name": "Grenseal",
 		"star": "Chiki",
 		"location": "Castle",
 		"how": "Joins automatically after defeating General Teo in duel.",
@@ -879,7 +879,7 @@
 		"name": "Kirke",
 		"star": "Chihei",
 		"location": "Fort Lorimar",
-		"how": "On the second visit to Fort Lorimar, speak to him and accept his request to join.",
+		"how": "On the second visit to Fort Lorimar, speak to him twice and accept his request to join.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": ["castle:2"]
@@ -1036,7 +1036,7 @@
 		"how": "Speak to him in Kalekka, obtain Mathiu’s letter at headquarters, then deliver it to Leon.",
 		"missable": true,
 		"missableNote": "Complete his letter chain before the Shasarazade attack.",
-		"requirements": ["castle:4", "manual:Get Mathiu's letter and deliver it before Moravia"]
+		"requirements": ["castle:4", "manual:Get Mathiu's letter and deliver it before the Shasarazade attack"]
 	},
 	{
 		"id": "fuma",
@@ -1161,7 +1161,7 @@
 		"name": "Vincent",
 		"star": "Chichin",
 		"location": "Moravia Castle",
-		"how": "After rescuing Warren and Viktor, speak to him on the top floor of Moravia Castle.",
+		"how": "After rescuing Warren and Viktor, return to Moravia Castle and speak to him on the top floor.",
 		"missable": false,
 		"missableNote": "",
 		"requirements": []

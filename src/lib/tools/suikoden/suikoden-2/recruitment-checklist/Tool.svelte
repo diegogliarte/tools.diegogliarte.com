@@ -52,14 +52,27 @@
 	}
 
 	const recruitedCount = $derived(entries.filter((entry) => isRecruited(entry.id)).length);
-	const castleLevel = $derived(recruitedCount >= 101 ? 4 : recruitedCount >= 61 ? 3 : recruitedCount >= 31 ? 2 : 1);
+	const recruitedStarCount = $derived.by(() => {
+		let count = entries.filter((entry) => entry.star !== 'None' && isRecruited(entry.id)).length;
+		const checkedIn = (ids: string[]) => ids.filter(isRecruited).length;
+		count -= Math.max(0, checkedIn(['kasumi', 'valeria']) - 1);
+		count -= Math.max(0, checkedIn(['ridley-wizen', 'boris-wizen']) - 1);
+		count -= Math.max(0, checkedIn(['feather', 'sigfried', 'abizboah']) - 2);
+		return count;
+	});
+	const castleLevel = $derived(
+		recruitedStarCount >= 101 ? 4 : recruitedStarCount >= 61 ? 3 : recruitedStarCount >= 31 ? 2 : 1
+	);
 
-	function requirementMet(requirement: string) {
+	function requirementMet(requirement: string): boolean {
+		if (requirement.startsWith('any:')) {
+			return requirement.slice('any:'.length).split('|').some(requirementMet);
+		}
 		if (requirement.startsWith('castle:')) {
 			return castleLevel >= Number(requirement.slice('castle:'.length));
 		}
 		if (requirement.startsWith('count:')) {
-			return recruitedCount >= Number(requirement.slice('count:'.length));
+			return recruitedStarCount >= Number(requirement.slice('count:'.length));
 		}
 		if (requirement.startsWith('recruit:')) {
 			return isRecruited(requirement.slice('recruit:'.length));
@@ -71,9 +84,12 @@
 		return requirement.startsWith('manual:');
 	}
 
-	function requirementLabel(requirement: string) {
+	function requirementLabel(requirement: string): string {
+		if (requirement.startsWith('any:')) {
+			return requirement.slice('any:'.length).split('|').map(requirementLabel).join(' or ');
+		}
 		if (requirement.startsWith('castle:')) return `Castle Level ${requirement.slice('castle:'.length)}`;
-		if (requirement.startsWith('count:')) return `${requirement.slice('count:'.length)} recruits`;
+		if (requirement.startsWith('count:')) return `${requirement.slice('count:'.length)} Stars`;
 		if (requirement.startsWith('manual:')) return requirement.slice('manual:'.length);
 		if (requirement.startsWith('recruit:')) {
 			const id = requirement.slice('recruit:'.length);

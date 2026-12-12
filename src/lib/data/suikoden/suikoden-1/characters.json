@@ -2967,10 +2967,10 @@
 			}
 		},
 		{
-			"id": "grn",
+			"id": "grenseal",
 			"gameId": 49,
 			"faceId": 64,
-			"name": "Glenshiel",
+			"name": "Grenseal",
 			"nameStringId": 25,
 			"portrait": "/suikoden/suikoden-1/portraits/049.png",
 			"rune": {

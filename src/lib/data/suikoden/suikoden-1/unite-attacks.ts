@@ -85,7 +85,7 @@ export const suikoden1UniteAttacks: SuikodenUniteAttack[] = [
 		id: 'fancy-lad',
 		name: 'Fancy Lad Attack',
 		memberIds: [17, 48, 49],
-		members: 'Flik + Alen + Glenshiel',
+		members: 'Flik + Alen + Grenseal',
 		target: 'One enemy',
 		damage: '2×',
 		effect: '—'
