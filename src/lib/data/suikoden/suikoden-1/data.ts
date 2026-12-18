@@ -51,6 +51,7 @@ export type SuikodenCharacter = {
 	name: string;
 	nameStringId: number;
 	portrait: string;
+	equipment: { armor: 'none' | 'robe' | 'cloth' | 'light' | 'heavy'; shield: boolean };
 	rune: SuikodenRune | null;
 	weapon: SuikodenWeapon;
 	baseLevel: number;

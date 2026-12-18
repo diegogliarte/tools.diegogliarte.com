@@ -7,6 +7,8 @@
 			"gameId": 1,
 			"name": "Riou",
 			"portrait": "/suikoden/suikoden-2/portraits/001.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 18, 35, 42, 49, 58, 68, 79, 92, 127, 148, 170],
 			"ranks": {
 				"power": 6,
 				"skill": 7,
@@ -160,7 +162,17 @@
 				"right": 1,
 				"left": 25
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 13,
+					"name": "Bright Shield Orb",
+					"description": "One of the 27 True Runes"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 3,
@@ -177,6 +189,8 @@
 			"gameId": 49,
 			"name": "Abizboah",
 			"portrait": "/suikoden/suikoden-2/portraits/049.png",
+			"weaponRange": "M",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 7,
 				"skill": 2,
@@ -330,7 +344,17 @@
 				"right": 100,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 48,
+					"name": "Blue Drop Orb",
+					"description": "Kraken-only magic"
+				}
+			],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 4,
@@ -347,6 +371,8 @@
 			"gameId": 37,
 			"name": "Amada",
 			"portrait": "/suikoden/suikoden-2/portraits/037.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 5,
 				"skill": 3,
@@ -500,7 +526,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -517,6 +547,8 @@
 			"gameId": 39,
 			"name": "Anita",
 			"portrait": "/suikoden/suikoden-2/portraits/039.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 5,
 				"skill": 6,
@@ -670,7 +702,17 @@
 				"right": 1,
 				"left": 50
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 41,
+					"name": "Falcon Orb",
+					"description": "2x DMG, Hit -10%"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -687,6 +729,8 @@
 			"gameId": 43,
 			"name": "Ayda",
 			"portrait": "/suikoden/suikoden-2/portraits/043.png",
+			"weaponRange": "L",
+			"weaponAttack": [4, 6, 7, 10, 13, 25, 33, 40, 48, 57, 65, 73, 98, 116, 135, 147],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -840,7 +884,11 @@
 				"right": 1,
 				"left": 42
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 3,
@@ -857,6 +905,8 @@
 			"gameId": 51,
 			"name": "Badeaux",
 			"portrait": "/suikoden/suikoden-2/portraits/051.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -1010,7 +1060,17 @@
 				"right": 1,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 50,
+					"name": "Howling Orb",
+					"description": "Monster allies become Anger"
+				}
+			],
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -1027,6 +1087,8 @@
 			"gameId": 40,
 			"name": "Bob",
 			"portrait": "/suikoden/suikoden-2/portraits/040.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -1180,7 +1242,17 @@
 				"right": 42,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 54,
+					"name": "Rabid Fang Orb",
+					"description": "Power Up, one time only"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -1197,6 +1269,8 @@
 			"gameId": 21,
 			"name": "Bolgan",
 			"portrait": "/suikoden/suikoden-2/portraits/021.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 7,
 				"skill": 2,
@@ -1350,7 +1424,17 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 44,
+					"name": "Fire Breath Orb",
+					"description": "2x DMG, Lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -1367,6 +1451,8 @@
 			"gameId": 33,
 			"name": "Camus",
 			"portrait": "/suikoden/suikoden-2/portraits/033.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -1520,7 +1606,17 @@
 				"right": 1,
 				"left": 47
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 2,
+					"name": "Rage Orb",
+					"description": "Higher level version of the Fire Rune"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -1537,6 +1633,8 @@
 			"gameId": 54,
 			"name": "Chaco",
 			"portrait": "/suikoden/suikoden-2/portraits/054.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -1690,7 +1788,11 @@
 				"right": 45,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -1707,6 +1809,8 @@
 			"gameId": 79,
 			"name": "Chuchara",
 			"portrait": "/suikoden/suikoden-2/portraits/079.png",
+			"weaponRange": "S",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 12,
 				"skill": 5,
@@ -1860,7 +1964,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 4,
@@ -1877,6 +1985,8 @@
 			"gameId": 6,
 			"name": "Clive",
 			"portrait": "/suikoden/suikoden-2/portraits/006.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 8,
@@ -2030,7 +2140,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -2047,6 +2161,8 @@
 			"gameId": 19,
 			"name": "Eilie",
 			"portrait": "/suikoden/suikoden-2/portraits/019.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -2200,7 +2316,11 @@
 				"right": 1,
 				"left": 25
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -2217,6 +2337,8 @@
 			"gameId": 50,
 			"name": "Feather",
 			"portrait": "/suikoden/suikoden-2/portraits/050.png",
+			"weaponRange": "M",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -2370,7 +2492,17 @@
 				"right": 40,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 47,
+					"name": "Shining Wind Orb",
+					"description": "Griffin-only magic"
+				}
+			],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -2387,6 +2519,8 @@
 			"gameId": 2,
 			"name": "Flik",
 			"portrait": "/suikoden/suikoden-2/portraits/002.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 6,
 				"skill": 6,
@@ -2540,7 +2674,11 @@
 				"right": 1,
 				"left": 23
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 3,
@@ -2557,6 +2695,8 @@
 			"gameId": 35,
 			"name": "Freed Y",
 			"portrait": "/suikoden/suikoden-2/portraits/035.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -2710,7 +2850,11 @@
 				"right": 1,
 				"left": 40
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -2727,6 +2871,8 @@
 			"gameId": 9,
 			"name": "Futch",
 			"portrait": "/suikoden/suikoden-2/portraits/009.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -2880,7 +3026,11 @@
 				"right": 1,
 				"left": 30
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -2897,6 +3047,8 @@
 			"gameId": 29,
 			"name": "Gabotcha",
 			"portrait": "/suikoden/suikoden-2/portraits/029.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 3,
 				"skill": 6,
@@ -3050,7 +3202,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -3067,6 +3223,8 @@
 			"gameId": 42,
 			"name": "Gadget",
 			"portrait": "/suikoden/suikoden-2/portraits/042.png",
+			"weaponRange": "M",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -3220,7 +3378,11 @@
 				"right": 100,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -3237,6 +3399,8 @@
 			"gameId": 70,
 			"name": "Gantetsu",
 			"portrait": "/suikoden/suikoden-2/portraits/070.png",
+			"weaponRange": "S",
+			"weaponAttack": [3, 4, 5, 7, 9, 11, 26, 33, 42, 50, 58, 64, 80, 87, 94, 100],
 			"ranks": {
 				"power": 4,
 				"skill": 3,
@@ -3390,7 +3554,11 @@
 				"right": 1,
 				"left": 37
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 2,
@@ -3407,6 +3575,8 @@
 			"gameId": 28,
 			"name": "Gengen",
 			"portrait": "/suikoden/suikoden-2/portraits/028.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -3560,7 +3730,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -3577,6 +3751,8 @@
 			"gameId": 47,
 			"name": "Genshu",
 			"portrait": "/suikoden/suikoden-2/portraits/047.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -3730,7 +3906,17 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 43,
+					"name": "Swallow Orb",
+					"description": "Sudden death (30%), Lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -3747,6 +3933,8 @@
 			"gameId": 11,
 			"name": "Georg",
 			"portrait": "/suikoden/suikoden-2/portraits/011.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 8,
 				"skill": 7,
@@ -3900,7 +4088,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -3917,6 +4109,8 @@
 			"gameId": 58,
 			"name": "Gijimu",
 			"portrait": "/suikoden/suikoden-2/portraits/058.png",
+			"weaponRange": "M",
+			"weaponAttack": [8, 9, 10, 11, 13, 17, 23, 35, 43, 52, 60, 72, 85, 135, 156, 175],
 			"ranks": {
 				"power": 6,
 				"skill": 3,
@@ -4070,7 +4264,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -4087,6 +4285,8 @@
 			"gameId": 66,
 			"name": "Hai Yo",
 			"portrait": "/suikoden/suikoden-2/portraits/066.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 3,
 				"skill": 3,
@@ -4240,7 +4440,11 @@
 				"right": 1,
 				"left": 40
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -4257,6 +4461,8 @@
 			"gameId": 23,
 			"name": "Hanna",
 			"portrait": "/suikoden/suikoden-2/portraits/023.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -4410,7 +4616,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -4427,6 +4637,8 @@
 			"gameId": 34,
 			"name": "Hauser",
 			"portrait": "/suikoden/suikoden-2/portraits/034.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 7,
 				"skill": 4,
@@ -4580,7 +4792,11 @@
 				"right": 100,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -4597,6 +4813,8 @@
 			"gameId": 7,
 			"name": "Hix",
 			"portrait": "/suikoden/suikoden-2/portraits/007.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -4750,7 +4968,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -4767,6 +4989,8 @@
 			"gameId": 71,
 			"name": "Hoi",
 			"portrait": "/suikoden/suikoden-2/portraits/071.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 3,
 				"skill": 5,
@@ -4920,7 +5144,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -4937,6 +5165,8 @@
 			"gameId": 10,
 			"name": "Humphrey",
 			"portrait": "/suikoden/suikoden-2/portraits/010.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 7,
 				"skill": 4,
@@ -5090,7 +5320,11 @@
 				"right": 100,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -5107,6 +5341,8 @@
 			"gameId": 80,
 			"name": "Jowy",
 			"portrait": "/suikoden/suikoden-2/portraits/080.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 18, 35, 42, 49, 58, 68, 79, 92, 127, 148, 170],
 			"ranks": {
 				"power": 5,
 				"skill": 7,
@@ -5260,7 +5496,17 @@
 				"right": 1,
 				"left": 15
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 14,
+					"name": "Black Sword Orb",
+					"description": "One of the 27 True Runes"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -5277,6 +5523,8 @@
 			"gameId": 36,
 			"name": "Kahn",
 			"portrait": "/suikoden/suikoden-2/portraits/036.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -5430,7 +5678,11 @@
 				"right": 1,
 				"left": 28
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 3,
@@ -5447,6 +5699,8 @@
 			"gameId": 25,
 			"name": "Karen",
 			"portrait": "/suikoden/suikoden-2/portraits/025.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -5600,7 +5854,17 @@
 				"right": 1,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 53,
+					"name": "Twin Ring Orb",
+					"description": "2x DMG, may lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -5617,6 +5881,8 @@
 			"gameId": 73,
 			"name": "Kasumi",
 			"portrait": "/suikoden/suikoden-2/portraits/073.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -5770,7 +6036,17 @@
 				"right": 50,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 40,
+					"name": "Shrike Orb",
+					"description": "2x DMG, Hit -5%"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -5787,6 +6063,8 @@
 			"gameId": 44,
 			"name": "Killey",
 			"portrait": "/suikoden/suikoden-2/portraits/044.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -5940,7 +6218,11 @@
 				"right": 1,
 				"left": 30
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 1,
 				"water": 3,
@@ -5957,6 +6239,8 @@
 			"gameId": 30,
 			"name": "Kinnison",
 			"portrait": "/suikoden/suikoden-2/portraits/030.png",
+			"weaponRange": "L",
+			"weaponAttack": [4, 6, 7, 10, 13, 25, 33, 40, 48, 57, 65, 73, 98, 116, 135, 147],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -6110,7 +6394,11 @@
 				"right": 1,
 				"left": 35
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -6127,6 +6415,8 @@
 			"gameId": 59,
 			"name": "Koyu",
 			"portrait": "/suikoden/suikoden-2/portraits/059.png",
+			"weaponRange": "M",
+			"weaponAttack": [8, 9, 10, 11, 13, 17, 23, 35, 43, 52, 60, 72, 85, 135, 156, 175],
 			"ranks": {
 				"power": 3,
 				"skill": 4,
@@ -6280,7 +6570,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -6297,6 +6591,8 @@
 			"gameId": 69,
 			"name": "Long Chan-Chan",
 			"portrait": "/suikoden/suikoden-2/portraits/069.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 5,
 				"skill": 7,
@@ -6450,7 +6746,17 @@
 				"right": 1,
 				"left": 40
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 49,
+					"name": "White Tiger Orb",
+					"description": "Only for Fighters, 2x DMG, may lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 4,
@@ -6467,6 +6773,8 @@
 			"gameId": 60,
 			"name": "Lo Wen",
 			"portrait": "/suikoden/suikoden-2/portraits/060.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 5,
 				"skill": 4,
@@ -6620,7 +6928,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -6637,6 +6949,8 @@
 			"gameId": 14,
 			"name": "Lorelai",
 			"portrait": "/suikoden/suikoden-2/portraits/014.png",
+			"weaponRange": "L",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -6790,7 +7104,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 4,
@@ -6807,6 +7125,8 @@
 			"gameId": 53,
 			"name": "Luc",
 			"portrait": "/suikoden/suikoden-2/portraits/053.png",
+			"weaponRange": "S",
+			"weaponAttack": [3, 4, 5, 7, 9, 11, 26, 33, 42, 50, 58, 64, 80, 87, 94, 100],
 			"ranks": {
 				"power": 0,
 				"skill": 5,
@@ -6960,7 +7280,11 @@
 				"right": 1,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 1,
@@ -6977,6 +7301,8 @@
 			"gameId": 75,
 			"name": "Makumaku",
 			"portrait": "/suikoden/suikoden-2/portraits/075.png",
+			"weaponRange": "L",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 1,
 				"skill": 3,
@@ -7130,7 +7456,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 5,
@@ -7147,6 +7477,8 @@
 			"gameId": 61,
 			"name": "Mazus",
 			"portrait": "/suikoden/suikoden-2/portraits/061.png",
+			"weaponRange": "S",
+			"weaponAttack": [3, 4, 5, 7, 9, 11, 26, 33, 42, 50, 58, 64, 80, 87, 94, 100],
 			"ranks": {
 				"power": 3,
 				"skill": 4,
@@ -7300,7 +7632,22 @@
 				"right": 1,
 				"left": 1
 			},
-			"fixedRuneSlots": 2,
+			"fixedRunes": [
+				{
+					"id": 17,
+					"name": "Pale Gate Orb",
+					"description": "Summoning Magic, Forehead only"
+				},
+				{
+					"id": 10,
+					"name": "Thunder Orb",
+					"description": "Higher level version of the Lightning Rune"
+				}
+			],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 1,
 				"water": 2,
@@ -7317,6 +7664,8 @@
 			"gameId": 82,
 			"name": "Tir McDohl",
 			"portrait": "/suikoden/suikoden-2/portraits/082.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 6,
 				"skill": 7,
@@ -7470,7 +7819,17 @@
 				"right": 1,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 11,
+					"name": "Soul Eater",
+					"description": "One of the 27 True Runes, the Rune of Life and Death"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 2,
@@ -7487,6 +7846,8 @@
 			"gameId": 41,
 			"name": "Meg",
 			"portrait": "/suikoden/suikoden-2/portraits/041.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 3,
 				"skill": 5,
@@ -7640,7 +8001,17 @@
 				"right": 25,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 39,
+					"name": "Gadget Orb",
+					"description": "Windup Doll ATK, one time only"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 5,
 				"water": 3,
@@ -7657,6 +8028,8 @@
 			"gameId": 77,
 			"name": "Mekumeku",
 			"portrait": "/suikoden/suikoden-2/portraits/077.png",
+			"weaponRange": "L",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 3,
 				"skill": 3,
@@ -7810,7 +8183,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -7827,6 +8204,8 @@
 			"gameId": 32,
 			"name": "Miklotov",
 			"portrait": "/suikoden/suikoden-2/portraits/032.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 6,
 				"skill": 4,
@@ -7980,7 +8359,17 @@
 				"right": 1,
 				"left": 52
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 72,
+					"name": "Knight Orb",
+					"description": "Protect dying comrades"
+				}
+			],
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 0,
@@ -7997,6 +8386,8 @@
 			"gameId": 76,
 			"name": "Mikumiku",
 			"portrait": "/suikoden/suikoden-2/portraits/076.png",
+			"weaponRange": "L",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 2,
 				"skill": 3,
@@ -8150,7 +8541,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -8167,6 +8562,8 @@
 			"gameId": 24,
 			"name": "Milie",
 			"portrait": "/suikoden/suikoden-2/portraits/024.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 2,
 				"skill": 3,
@@ -8320,7 +8717,17 @@
 				"right": 12,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 45,
+					"name": "Groundhog Orb",
+					"description": "2x DMG, one time only"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 1,
 				"water": 5,
@@ -8337,6 +8744,8 @@
 			"gameId": 78,
 			"name": "MokuMoku",
 			"portrait": "/suikoden/suikoden-2/portraits/078.png",
+			"weaponRange": "L",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 4,
 				"skill": 1,
@@ -8490,7 +8899,11 @@
 				"right": 100,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -8507,6 +8920,8 @@
 			"gameId": 63,
 			"name": "Mondo",
 			"portrait": "/suikoden/suikoden-2/portraits/063.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -8660,7 +9075,17 @@
 				"right": 45,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 42,
+					"name": "Mayfly Orb",
+					"description": "DMG to 1 row, Lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -8677,6 +9102,8 @@
 			"gameId": 48,
 			"name": "Mukumuku",
 			"portrait": "/suikoden/suikoden-2/portraits/048.png",
+			"weaponRange": "L",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 3,
 				"skill": 3,
@@ -8830,7 +9257,11 @@
 				"right": 100,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 5,
 				"water": 0,
@@ -8847,6 +9278,8 @@
 			"gameId": 18,
 			"name": "Nanami",
 			"portrait": "/suikoden/suikoden-2/portraits/018.png",
+			"weaponRange": "M",
+			"weaponAttack": [7, 9, 11, 12, 17, 22, 37, 44, 51, 59, 69, 78, 91, 125, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -9000,7 +9433,11 @@
 				"right": 1,
 				"left": 16
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -9017,6 +9454,8 @@
 			"gameId": 55,
 			"name": "Nina",
 			"portrait": "/suikoden/suikoden-2/portraits/055.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 6, 8, 11, 14, 17, 33, 40, 47, 56, 66, 76, 89, 124, 145, 165],
 			"ranks": {
 				"power": 4,
 				"skill": 3,
@@ -9170,7 +9609,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 1,
 				"water": 3,
@@ -9187,6 +9630,8 @@
 			"gameId": 46,
 			"name": "Oulan",
 			"portrait": "/suikoden/suikoden-2/portraits/046.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 5,
 				"skill": 4,
@@ -9340,7 +9785,17 @@
 				"right": 33,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 52,
+					"name": "Angry Dragon Orb",
+					"description": "2x DMG, one time only, Unlimited during Anger"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -9357,6 +9812,8 @@
 			"gameId": 13,
 			"name": "Pesmerga",
 			"portrait": "/suikoden/suikoden-2/portraits/013.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 8,
 				"skill": 5,
@@ -9510,7 +9967,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "heavy",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -9527,6 +9988,8 @@
 			"gameId": 16,
 			"name": "Rikimaru",
 			"portrait": "/suikoden/suikoden-2/portraits/016.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 6,
 				"skill": 4,
@@ -9680,7 +10143,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -9697,6 +10164,8 @@
 			"gameId": 20,
 			"name": "Rina",
 			"portrait": "/suikoden/suikoden-2/portraits/020.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 3,
 				"skill": 4,
@@ -9850,7 +10319,11 @@
 				"right": 1,
 				"left": 22
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 2,
@@ -9867,6 +10340,8 @@
 			"gameId": 74,
 			"name": "Rulodia",
 			"portrait": "/suikoden/suikoden-2/portraits/074.png",
+			"weaponRange": "M",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 5,
 				"skill": 3,
@@ -10020,7 +10495,22 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 2,
+			"fixedRunes": [
+				{
+					"id": 48,
+					"name": "Blue Drop Orb",
+					"description": "Kraken-only magic"
+				},
+				{
+					"id": 4,
+					"name": "Flowing Orb",
+					"description": "Higher level version of the Water Rune"
+				}
+			],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 0,
 				"water": 0,
@@ -10037,6 +10527,8 @@
 			"gameId": 62,
 			"name": "Sasuke",
 			"portrait": "/suikoden/suikoden-2/portraits/062.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -10190,7 +10682,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -10207,6 +10703,8 @@
 			"gameId": 5,
 			"name": "Sheena",
 			"portrait": "/suikoden/suikoden-2/portraits/005.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 5,
 				"skill": 5,
@@ -10360,7 +10858,11 @@
 				"right": 1,
 				"left": 40
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -10377,6 +10879,8 @@
 			"gameId": 31,
 			"name": "Shilo",
 			"portrait": "/suikoden/suikoden-2/portraits/031.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 8,
@@ -10530,7 +11034,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -10547,6 +11055,8 @@
 			"gameId": 15,
 			"name": "Shin",
 			"portrait": "/suikoden/suikoden-2/portraits/015.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 9, 12, 15, 19, 31, 39, 46, 55, 64, 73, 97, 111, 129, 147, 160],
 			"ranks": {
 				"power": 5,
 				"skill": 7,
@@ -10700,7 +11210,17 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 51,
+					"name": "Spider Slay Orb",
+					"description": "3x DMG, one time only"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -10717,6 +11237,8 @@
 			"gameId": 26,
 			"name": "Shiro",
 			"portrait": "/suikoden/suikoden-2/portraits/026.png",
+			"weaponRange": "S",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -10870,7 +11392,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -10887,6 +11413,8 @@
 			"gameId": 56,
 			"name": "Sid",
 			"portrait": "/suikoden/suikoden-2/portraits/056.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -11040,7 +11568,11 @@
 				"right": 40,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -11057,6 +11589,8 @@
 			"gameId": 45,
 			"name": "Sierra",
 			"portrait": "/suikoden/suikoden-2/portraits/045.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 4,
 				"skill": 4,
@@ -11210,7 +11744,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -11227,6 +11765,8 @@
 			"gameId": 72,
 			"name": "Siegfried",
 			"portrait": "/suikoden/suikoden-2/portraits/072.png",
+			"weaponRange": "M",
+			"weaponAttack": null,
 			"ranks": {
 				"power": 6,
 				"skill": 4,
@@ -11380,7 +11920,17 @@
 				"right": 38,
 				"left": 1
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 18,
+					"name": "White Saint Orb",
+					"description": "Unicorn-only magic"
+				}
+			],
+			"equipment": {
+				"armor": "none",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 3,
@@ -11397,6 +11947,8 @@
 			"gameId": 65,
 			"name": "Simone",
 			"portrait": "/suikoden/suikoden-2/portraits/065.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -11550,7 +12102,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -11567,6 +12123,8 @@
 			"gameId": 67,
 			"name": "Stallion",
 			"portrait": "/suikoden/suikoden-2/portraits/067.png",
+			"weaponRange": "L",
+			"weaponAttack": [4, 6, 7, 10, 13, 25, 33, 40, 48, 57, 65, 73, 98, 116, 135, 147],
 			"ranks": {
 				"power": 4,
 				"skill": 5,
@@ -11720,7 +12278,17 @@
 				"right": 25,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 89,
+					"name": "Godspeed Orb",
+					"description": "Combat 4x Speed, World Map Speed Up, Flee 100%"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 4,
@@ -11737,6 +12305,8 @@
 			"gameId": 38,
 			"name": "Tai Ho",
 			"portrait": "/suikoden/suikoden-2/portraits/038.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 5,
 				"skill": 6,
@@ -11890,7 +12460,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 4,
@@ -11907,6 +12481,8 @@
 			"gameId": 8,
 			"name": "Tengaar",
 			"portrait": "/suikoden/suikoden-2/portraits/008.png",
+			"weaponRange": "L",
+			"weaponAttack": [3, 4, 5, 7, 9, 11, 26, 33, 42, 50, 58, 64, 80, 87, 94, 100],
 			"ranks": {
 				"power": 3,
 				"skill": 4,
@@ -12060,7 +12636,11 @@
 				"right": 1,
 				"left": 32
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -12077,6 +12657,8 @@
 			"gameId": 17,
 			"name": "Tomo",
 			"portrait": "/suikoden/suikoden-2/portraits/017.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 5,
 				"skill": 6,
@@ -12230,7 +12812,11 @@
 				"right": 1,
 				"left": 45
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 3,
@@ -12247,6 +12833,8 @@
 			"gameId": 52,
 			"name": "Tsai",
 			"portrait": "/suikoden/suikoden-2/portraits/052.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 4,
 				"skill": 7,
@@ -12400,7 +12988,11 @@
 				"right": 1,
 				"left": 20
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -12417,6 +13009,8 @@
 			"gameId": 22,
 			"name": "Tuta",
 			"portrait": "/suikoden/suikoden-2/portraits/022.png",
+			"weaponRange": "L",
+			"weaponAttack": [6, 9, 12, 20, 25, 31, 37, 43, 48, 70, 83, 95, 108, 119, 130, 140],
 			"ranks": {
 				"power": 2,
 				"skill": 3,
@@ -12570,7 +13164,17 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 81,
+					"name": "Medicine Orb",
+					"description": "Automatically gives medicine to injured allies"
+				}
+			],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 1,
@@ -12587,6 +13191,8 @@
 			"gameId": 12,
 			"name": "Valeria",
 			"portrait": "/suikoden/suikoden-2/portraits/012.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 6,
 				"skill": 6,
@@ -12740,7 +13346,17 @@
 				"right": 1,
 				"left": 45
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 41,
+					"name": "Falcon Orb",
+					"description": "2x DMG, Hit -10%"
+				}
+			],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 0,
@@ -12757,6 +13373,8 @@
 			"gameId": 4,
 			"name": "Viki",
 			"portrait": "/suikoden/suikoden-2/portraits/004.png",
+			"weaponRange": "S",
+			"weaponAttack": [3, 4, 5, 7, 9, 11, 26, 33, 42, 50, 58, 64, 80, 87, 94, 100],
 			"ranks": {
 				"power": 2,
 				"skill": 5,
@@ -12910,7 +13528,17 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 15,
+					"name": "Blinking Orb",
+					"description": "Teleport Attack!"
+				}
+			],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 5,
 				"water": 5,
@@ -12927,6 +13555,8 @@
 			"gameId": 3,
 			"name": "Viktor",
 			"portrait": "/suikoden/suikoden-2/portraits/003.png",
+			"weaponRange": "S",
+			"weaponAttack": [8, 11, 14, 17, 22, 34, 42, 50, 59, 69, 78, 102, 117, 136, 155, 170],
 			"ranks": {
 				"power": 10,
 				"skill": 4,
@@ -13080,7 +13710,11 @@
 				"right": 1,
 				"left": 30
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 3,
 				"water": 0,
@@ -13097,6 +13731,8 @@
 			"gameId": 64,
 			"name": "Vincent",
 			"portrait": "/suikoden/suikoden-2/portraits/064.png",
+			"weaponRange": "S",
+			"weaponAttack": [5, 7, 9, 12, 15, 27, 35, 42, 50, 59, 67, 90, 102, 120, 138, 150],
 			"ranks": {
 				"power": 4,
 				"skill": 6,
@@ -13250,7 +13886,11 @@
 				"right": 1,
 				"left": 100
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"affinities": {
 				"fire": 4,
 				"water": 0,
@@ -13267,6 +13907,8 @@
 			"gameId": 68,
 			"name": "Wakaba",
 			"portrait": "/suikoden/suikoden-2/portraits/068.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 5,
 				"skill": 6,
@@ -13420,7 +14062,17 @@
 				"right": 1,
 				"left": 45
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 49,
+					"name": "White Tiger Orb",
+					"description": "Only for Fighters, 2x DMG, may lose balance"
+				}
+			],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 4,
@@ -13437,6 +14089,8 @@
 			"gameId": 57,
 			"name": "Yoshino",
 			"portrait": "/suikoden/suikoden-2/portraits/057.png",
+			"weaponRange": "M",
+			"weaponAttack": [5, 8, 12, 24, 32, 37, 42, 48, 53, 80, 88, 98, 110, 120, 130, 140],
 			"ranks": {
 				"power": 3,
 				"skill": 4,
@@ -13590,7 +14244,11 @@
 				"right": 35,
 				"left": 1
 			},
-			"fixedRuneSlots": 0,
+			"fixedRunes": [],
+			"equipment": {
+				"armor": "vest",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 2,
 				"water": 1,
@@ -13607,6 +14265,8 @@
 			"gameId": 27,
 			"name": "Zamza",
 			"portrait": "/suikoden/suikoden-2/portraits/027.png",
+			"weaponRange": "S",
+			"weaponAttack": [7, 8, 9, 10, 39, 42, 45, 48, 51, 53, 110, 114, 118, 124, 130, 135],
 			"ranks": {
 				"power": 5,
 				"skill": 4,
@@ -13760,7 +14420,17 @@
 				"right": 1,
 				"left": 15
 			},
-			"fixedRuneSlots": 1,
+			"fixedRunes": [
+				{
+					"id": 46,
+					"name": "Fire Dragon Orb",
+					"description": "2x DMG, 1/2 DMG to self"
+				}
+			],
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"affinities": {
 				"fire": 1,
 				"water": 4,

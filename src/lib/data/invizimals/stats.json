@@ -1,0 +1,9218 @@
+{
+	"source": {
+		"game": "inviZimals",
+		"region": "Europe",
+		"discId": "UCES01241",
+		"discVersion": "2.00",
+		"archive": "PSP_GAME/USRDIR/data.mpak",
+		"archiveSha256": "4749dfce75f3135549865c02a11bf4a4ace0733f25ca02dc0448cbfb9dc78687",
+		"statsMember": "base_xml/stats",
+		"englishNamesMember": "lang_en/lang_en"
+	},
+	"rules": {
+		"statTemplate": {
+			"life": 100,
+			"stamina": 100,
+			"stamina_recovery": 5,
+			"attack": 1,
+			"armor": 0,
+			"morale": 1,
+			"stamina_decay": 10
+		},
+		"incrementPerDnaPoint": {
+			"life": 20,
+			"stamina": 20,
+			"stamina_recovery": 1.25,
+			"attack": 0.15,
+			"armor": 3,
+			"morale": 1,
+			"stamina_decay": 0
+		},
+		"upgradeCoefficients": {
+			"life": 0.4,
+			"stamina": 0.2,
+			"stamina_recovery": 0.4,
+			"attack": 0.24,
+			"armor": 6,
+			"morale": 0.1,
+			"stamina_decay": 0.1
+		},
+		"mutantBaseStaminaRecoveryBonus": 1.25,
+		"levelCap": 12,
+		"firstEvolutionLevel": 5,
+		"secondEvolutionLevel": 9,
+		"upgradeCapPerStat": 5,
+		"attackTypeModifiers": {
+			"charge": {
+				"rock": -0.5,
+				"jungle": 1,
+				"ocean": 1,
+				"ice": 1.25,
+				"fire": 1,
+				"desert": 1
+			},
+			"bite": {
+				"rock": 1,
+				"jungle": -0.5,
+				"ocean": 1,
+				"ice": 1,
+				"fire": 1,
+				"desert": 1.25
+			},
+			"sonic": {
+				"rock": 1.25,
+				"jungle": 1,
+				"ocean": -0.5,
+				"ice": 1,
+				"fire": 1,
+				"desert": 1
+			},
+			"slice": {
+				"rock": 1,
+				"jungle": 1,
+				"ocean": 1,
+				"ice": -0.5,
+				"fire": 1.25,
+				"desert": 1
+			},
+			"burn": {
+				"rock": 1,
+				"jungle": 1.25,
+				"ocean": 1,
+				"ice": 1,
+				"fire": -0.5,
+				"desert": 1
+			},
+			"poison": {
+				"rock": 1,
+				"jungle": 1,
+				"ocean": 1.25,
+				"ice": 1,
+				"fire": 1,
+				"desert": -0.5
+			},
+			"neutral": {
+				"rock": 1,
+				"jungle": 1,
+				"ocean": 1,
+				"ice": 1,
+				"fire": 1,
+				"desert": 1
+			}
+		},
+		"defenseMoves": {
+			"dodge": {
+				"staminaCost": 25,
+				"value": 0
+			},
+			"parry": {
+				"staminaCost": 10,
+				"value": 15
+			}
+		}
+	},
+	"forms": [
+		{
+			"id": "wasp1",
+			"name": "STINGWING PUP",
+			"species": "STINGWING",
+			"familyNameId": 43,
+			"internalPublicName": "Stingwing Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 1,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "wasp2",
+			"name": "STINGWING COLT",
+			"species": "STINGWING",
+			"familyNameId": 43,
+			"internalPublicName": "Stingwing Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 1,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "wasp3",
+			"name": "STINGWING MAX",
+			"species": "STINGWING",
+			"familyNameId": 43,
+			"internalPublicName": "Stingwing Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 1,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "mobula1",
+			"name": "MOBULA PUP",
+			"species": "MOBULA",
+			"familyNameId": 28,
+			"internalPublicName": "Mobula Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 2,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "mobula2",
+			"name": "MOBULA COLT",
+			"species": "MOBULA",
+			"familyNameId": 28,
+			"internalPublicName": "Mobula Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 2,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "mobula3",
+			"name": "MOBULA MAX",
+			"species": "MOBULA",
+			"familyNameId": 28,
+			"internalPublicName": "Mobula Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 2,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "porcupine1",
+			"name": "PORCUPAIN PUP",
+			"species": "PORCUPAIN",
+			"familyNameId": 31,
+			"internalPublicName": "Porcupain Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 3,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "porcupine2",
+			"name": "PORCUPAIN COLT",
+			"species": "PORCUPAIN",
+			"familyNameId": 31,
+			"internalPublicName": "Porcupain Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 3,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "porcupine3",
+			"name": "PORCUPAIN MAX",
+			"species": "PORCUPAIN",
+			"familyNameId": 31,
+			"internalPublicName": "Porcupain Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 3,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "toad1",
+			"name": "TOXITOAD PUP",
+			"species": "TOXITOAD",
+			"familyNameId": 40,
+			"internalPublicName": "ToxiToad Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 4,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 45
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "toad2",
+			"name": "TOXITOAD COLT",
+			"species": "TOXITOAD",
+			"familyNameId": 40,
+			"internalPublicName": "ToxiToad Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 4,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "toad3",
+			"name": "TOXITOAD MAX",
+			"species": "TOXITOAD",
+			"familyNameId": 40,
+			"internalPublicName": "ToxiToad Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 4,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "jetcrab1",
+			"name": "JETCRAB PUP",
+			"species": "JETCRAB",
+			"familyNameId": 22,
+			"internalPublicName": "Jetcrab Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 5,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "jetcrab2",
+			"name": "JETCRAB COLT",
+			"species": "JETCRAB",
+			"familyNameId": 22,
+			"internalPublicName": "Jetcrab Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 5,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "jetcrab3",
+			"name": "JETCRAB MAX",
+			"species": "JETCRAB",
+			"familyNameId": 22,
+			"internalPublicName": "Jetcrab Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 5,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "scorpion1",
+			"name": "FLAMECLAW PUP",
+			"species": "FLAMECLAW",
+			"familyNameId": 37,
+			"internalPublicName": "Flameclaw Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 6,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 3,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.45,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "scorpion2",
+			"name": "FLAMECLAW COLT",
+			"species": "FLAMECLAW",
+			"familyNameId": 37,
+			"internalPublicName": "Flameclaw Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 6,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 3,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.45,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "scorpion3",
+			"name": "FLAMECLAW MAX",
+			"species": "FLAMECLAW",
+			"familyNameId": 37,
+			"internalPublicName": "Flameclaw Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 6,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 3,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1.45,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "scarab1",
+			"name": "IRONBUG PUP",
+			"species": "IRONBUG",
+			"familyNameId": 36,
+			"internalPublicName": "Ironbug Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 7,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "scarab2",
+			"name": "IRONBUG COLT",
+			"species": "IRONBUG",
+			"familyNameId": 36,
+			"internalPublicName": "Ironbug Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 7,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "scarab3",
+			"name": "IRONBUG MAX",
+			"species": "IRONBUG",
+			"familyNameId": 36,
+			"internalPublicName": "Ironbug Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 7,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "panther1",
+			"name": "ZAPHYRA PUP",
+			"species": "ZAPHYRA",
+			"familyNameId": 30,
+			"internalPublicName": "Zaphyra Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 8,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "panther2",
+			"name": "ZAPHYRA COLT",
+			"species": "ZAPHYRA",
+			"familyNameId": 30,
+			"internalPublicName": "Zaphyra Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 8,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "panther3",
+			"name": "ZAPHYRA MAX",
+			"species": "ZAPHYRA",
+			"familyNameId": 30,
+			"internalPublicName": "Zaphyra Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 8,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "whale1",
+			"name": "SNAPPER PUP",
+			"species": "SNAPPER",
+			"familyNameId": 45,
+			"internalPublicName": "Snapper Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 9,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "whale2",
+			"name": "SNAPPER COLT",
+			"species": "SNAPPER",
+			"familyNameId": 45,
+			"internalPublicName": "Snapper Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 9,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "whale3",
+			"name": "SNAPPER MAX",
+			"species": "SNAPPER",
+			"familyNameId": 45,
+			"internalPublicName": "Snapper Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 9,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "gnu1",
+			"name": "HILLTOPPER PUP",
+			"species": "HILLTOPPER",
+			"familyNameId": 18,
+			"internalPublicName": "Hilltopper Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 10,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "gnu2",
+			"name": "HILLTOPPER COLT",
+			"species": "HILLTOPPER",
+			"familyNameId": 18,
+			"internalPublicName": "Hilltopper Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 10,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "gnu3",
+			"name": "HILLTOPPER MAX",
+			"species": "HILLTOPPER",
+			"familyNameId": 18,
+			"internalPublicName": "Hilltopper Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 10,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "icelion1",
+			"name": "ICELION PUP",
+			"species": "ICELION",
+			"familyNameId": 20,
+			"internalPublicName": "Icelion Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 11,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "icelion2",
+			"name": "ICELION COLT",
+			"species": "ICELION",
+			"familyNameId": 20,
+			"internalPublicName": "Icelion Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 11,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "icelion3",
+			"name": "ICELION MAX",
+			"species": "ICELION",
+			"familyNameId": 20,
+			"internalPublicName": "Icelion Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 11,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "mantis1",
+			"name": "CHOP CHOP PUP",
+			"species": "CHOP CHOP",
+			"familyNameId": 27,
+			"internalPublicName": "Chop Chop Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 12,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "mantis2",
+			"name": "CHOP CHOP COLT",
+			"species": "CHOP CHOP",
+			"familyNameId": 27,
+			"internalPublicName": "Chop Chop Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 12,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "mantis3",
+			"name": "CHOP CHOP MAX",
+			"species": "CHOP CHOP",
+			"familyNameId": 27,
+			"internalPublicName": "Chop Chop Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 12,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "eagle1",
+			"name": "SKYTALON PUP",
+			"species": "SKYTALON",
+			"familyNameId": 14,
+			"internalPublicName": "Skytalon Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 13,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "eagle2",
+			"name": "SKYTALON COLT",
+			"species": "SKYTALON",
+			"familyNameId": 14,
+			"internalPublicName": "Skytalon Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 13,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "eagle3",
+			"name": "SKYTALON MAX",
+			"species": "SKYTALON",
+			"familyNameId": 14,
+			"internalPublicName": "Skytalon Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 13,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "iguana1",
+			"name": "SCALINHA PUP",
+			"species": "SCALINHA",
+			"familyNameId": 21,
+			"internalPublicName": "Scalinha Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 14,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "iguana2",
+			"name": "SCALINHA COLT",
+			"species": "SCALINHA",
+			"familyNameId": 21,
+			"internalPublicName": "Scalinha Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 14,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "iguana3",
+			"name": "SCALINHA MAX",
+			"species": "SCALINHA",
+			"familyNameId": 21,
+			"internalPublicName": "Scalinha Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 14,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "dog1",
+			"name": "METALMUTT PUP",
+			"species": "METALMUTT",
+			"familyNameId": 7,
+			"internalPublicName": "MetalMutt Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 15,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "dog2",
+			"name": "METALMUTT COLT",
+			"species": "METALMUTT",
+			"familyNameId": 7,
+			"internalPublicName": "MetalMutt Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 15,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "dog3",
+			"name": "METALMUTT MAX",
+			"species": "METALMUTT",
+			"familyNameId": 7,
+			"internalPublicName": "MetalMutt Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 15,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 1,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1.15,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "rat1",
+			"name": "FURMIN PUP",
+			"species": "FURMIN",
+			"familyNameId": 33,
+			"internalPublicName": "Furmin Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 16,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "rat2",
+			"name": "FURMIN COLT",
+			"species": "FURMIN",
+			"familyNameId": 33,
+			"internalPublicName": "Furmin Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 16,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "rat3",
+			"name": "FURMIN MAX",
+			"species": "FURMIN",
+			"familyNameId": 33,
+			"internalPublicName": "Furmin Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 16,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "electrospider1",
+			"name": "BEATWIDOW PUP",
+			"species": "BEATWIDOW",
+			"familyNameId": 15,
+			"internalPublicName": "Beatwidow Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 17,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "electrospider2",
+			"name": "BEATWIDOW COLT",
+			"species": "BEATWIDOW",
+			"familyNameId": 15,
+			"internalPublicName": "Beatwidow Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 17,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "electrospider3",
+			"name": "BEATWIDOW MAX",
+			"species": "BEATWIDOW",
+			"familyNameId": 15,
+			"internalPublicName": "Beatwidow Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 17,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "poison",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "rattleraptor1",
+			"name": "RATTLERAPTOR PUP",
+			"species": "RATTLERAPTOR",
+			"familyNameId": 34,
+			"internalPublicName": "Rattleraptor Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 18,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "rattleraptor2",
+			"name": "RATTLERAPTOR COLT",
+			"species": "RATTLERAPTOR",
+			"familyNameId": 34,
+			"internalPublicName": "Rattleraptor Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 18,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "rattleraptor3",
+			"name": "RATTLERAPTOR MAX",
+			"species": "RATTLERAPTOR",
+			"familyNameId": 34,
+			"internalPublicName": "Rattleraptor Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 18,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "crow1",
+			"name": "BANDOLERO PUP",
+			"species": "BANDOLERO",
+			"familyNameId": 6,
+			"internalPublicName": "Bandolero Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 19,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "crow2",
+			"name": "BANDOLERO COLT",
+			"species": "BANDOLERO",
+			"familyNameId": 6,
+			"internalPublicName": "Bandolero Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 19,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "crow3",
+			"name": "BANDOLERO MAX",
+			"species": "BANDOLERO",
+			"familyNameId": 6,
+			"internalPublicName": "Bandolero Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 19,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "fish1",
+			"name": "SIREN PUP",
+			"species": "SIREN",
+			"familyNameId": 17,
+			"internalPublicName": "Siren Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 20,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "fish2",
+			"name": "SIREN COLT",
+			"species": "SIREN",
+			"familyNameId": 17,
+			"internalPublicName": "Siren Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 20,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "fish3",
+			"name": "SIREN MAX",
+			"species": "SIREN",
+			"familyNameId": 17,
+			"internalPublicName": "Siren Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 20,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "pterodactyle1",
+			"name": "SKYSAUR PUP",
+			"species": "SKYSAUR",
+			"familyNameId": 32,
+			"internalPublicName": "Skysaur Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 21,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "pterodactyle2",
+			"name": "SKYSAUR COLT",
+			"species": "SKYSAUR",
+			"familyNameId": 32,
+			"internalPublicName": "Skysaur Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 21,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "pterodactyle3",
+			"name": "SKYSAUR MAX",
+			"species": "SKYSAUR",
+			"familyNameId": 32,
+			"internalPublicName": "Skysaur Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 21,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "bear1",
+			"name": "BEARSERKER PUP",
+			"species": "BEARSERKER",
+			"familyNameId": 2,
+			"internalPublicName": "Bearserker Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 22,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "bear2",
+			"name": "BEARSERKER COLT",
+			"species": "BEARSERKER",
+			"familyNameId": 2,
+			"internalPublicName": "Bearserker Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 22,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "bear3",
+			"name": "BEARSERKER MAX",
+			"species": "BEARSERKER",
+			"familyNameId": 2,
+			"internalPublicName": "Bearserker Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 22,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 1,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "vipera1",
+			"name": "VIPERA PUP",
+			"species": "VIPERA",
+			"familyNameId": 42,
+			"internalPublicName": "Vipera Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 23,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "vipera2",
+			"name": "VIPERA COLT",
+			"species": "VIPERA",
+			"familyNameId": 42,
+			"internalPublicName": "Vipera Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 23,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "bite",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "vipera3",
+			"name": "VIPERA MAX",
+			"species": "VIPERA",
+			"familyNameId": 42,
+			"internalPublicName": "Vipera Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 23,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "boar1",
+			"name": "MOONHOWLER PUP",
+			"species": "MOONHOWLER",
+			"familyNameId": 3,
+			"internalPublicName": "Moonhowler Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 24,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "boar2",
+			"name": "MOONHOWLER COLT",
+			"species": "MOONHOWLER",
+			"familyNameId": 3,
+			"internalPublicName": "Moonhowler Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 24,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "boar3",
+			"name": "MOONHOWLER MAX",
+			"species": "MOONHOWLER",
+			"familyNameId": 3,
+			"internalPublicName": "Moonhowler Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 24,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 1,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "bull1",
+			"name": "BULLHORN PUP",
+			"species": "BULLHORN",
+			"familyNameId": 4,
+			"internalPublicName": "Bullhorn Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 25,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "bull2",
+			"name": "BULLHORN COLT",
+			"species": "BULLHORN",
+			"familyNameId": 4,
+			"internalPublicName": "Bullhorn Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 25,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "bull3",
+			"name": "BULLHORN MAX",
+			"species": "BULLHORN",
+			"familyNameId": 4,
+			"internalPublicName": "Bullhorn Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 25,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 1,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "cobra1",
+			"name": "SALMA PUP",
+			"species": "SALMA",
+			"familyNameId": 5,
+			"internalPublicName": "Salma Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 26,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 3,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.45,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "cobra2",
+			"name": "SALMA COLT",
+			"species": "SALMA",
+			"familyNameId": 5,
+			"internalPublicName": "Salma Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 26,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 3,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.45,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "cobra3",
+			"name": "SALMA MAX",
+			"species": "SALMA",
+			"familyNameId": 5,
+			"internalPublicName": "Salma Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 26,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 3,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 6.25,
+				"attack": 1.45,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 2.5,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack2"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "gorilla1",
+			"name": "BONGORILLA PUP",
+			"species": "BONGORILLA",
+			"familyNameId": 19,
+			"internalPublicName": "Bongorilla Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 27,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "gorilla2",
+			"name": "BONGORILLA COLT",
+			"species": "BONGORILLA",
+			"familyNameId": 19,
+			"internalPublicName": "Bongorilla Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 27,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "gorilla3",
+			"name": "BONGORILLA MAX",
+			"species": "BONGORILLA",
+			"familyNameId": 19,
+			"internalPublicName": "Bongorilla Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 27,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "charge",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "rhino1",
+			"name": "ROARHIDE PUP",
+			"species": "ROARHIDE",
+			"familyNameId": 35,
+			"internalPublicName": "Roarhide Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 28,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "rhino2",
+			"name": "ROARHIDE COLT",
+			"species": "ROARHIDE",
+			"familyNameId": 35,
+			"internalPublicName": "Roarhide Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 28,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "rhino3",
+			"name": "ROARHIDE MAX",
+			"species": "ROARHIDE",
+			"familyNameId": 35,
+			"internalPublicName": "Roarhide Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 28,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack3"
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "elephant1",
+			"name": "TUSKER PUP",
+			"species": "TUSKER",
+			"familyNameId": 16,
+			"internalPublicName": "Tusker Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 29,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "elephant2",
+			"name": "TUSKER COLT",
+			"species": "TUSKER",
+			"familyNameId": 16,
+			"internalPublicName": "Tusker Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 29,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "elephant3",
+			"name": "TUSKER MAX",
+			"species": "TUSKER",
+			"familyNameId": 16,
+			"internalPublicName": "Tusker Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 29,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 0,
+				"life": 2,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "wolf1",
+			"name": "TUNDERWULFE PUP",
+			"species": "TUNDERWULFE",
+			"familyNameId": 44,
+			"internalPublicName": "Tunderwulfe Pup",
+			"element": "ice",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 30,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "sonic",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "wolf2",
+			"name": "TUNDERWULFE COLT",
+			"species": "TUNDERWULFE",
+			"familyNameId": 44,
+			"internalPublicName": "Tunderwulfe Colt",
+			"element": "ice",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 30,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "wolf3",
+			"name": "TUNDERWULFE MAX",
+			"species": "TUNDERWULFE",
+			"familyNameId": 44,
+			"internalPublicName": "Tunderwulfe Max",
+			"element": "ice",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 30,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 8.75,
+			"mutantStaminaRecoveryGainPerPoint": 3.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "octopus1",
+			"name": "KRAKEN PUP",
+			"species": "KRAKEN",
+			"familyNameId": 29,
+			"internalPublicName": "Kraken Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 31,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "octopus2",
+			"name": "KRAKEN COLT",
+			"species": "KRAKEN",
+			"familyNameId": 29,
+			"internalPublicName": "Kraken Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 31,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "octopus3",
+			"name": "KRAKEN MAX",
+			"species": "KRAKEN",
+			"familyNameId": 29,
+			"internalPublicName": "Kraken Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 31,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "armadillo1",
+			"name": "FIRECRACKER PUP",
+			"species": "FIRECRACKER",
+			"familyNameId": 0,
+			"internalPublicName": "Firecracker Pup",
+			"element": "fire",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 32,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "armadillo2",
+			"name": "FIRECRACKER COLT",
+			"species": "FIRECRACKER",
+			"familyNameId": 0,
+			"internalPublicName": "Firecracker Colt",
+			"element": "fire",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 32,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "armadillo3",
+			"name": "FIRECRACKER MAX",
+			"species": "FIRECRACKER",
+			"familyNameId": 0,
+			"internalPublicName": "Firecracker Max",
+			"element": "fire",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 32,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "bat1",
+			"name": "BRATBAT PUP",
+			"species": "BRATBAT",
+			"familyNameId": 1,
+			"internalPublicName": "Vampyrium Pup",
+			"element": "desert",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 33,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "bat2",
+			"name": "BRATBAT COLT",
+			"species": "BRATBAT",
+			"familyNameId": 1,
+			"internalPublicName": "Vampyrium Colt",
+			"element": "desert",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 33,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "bat3",
+			"name": "BRATBAT MAX",
+			"species": "BRATBAT",
+			"familyNameId": 1,
+			"internalPublicName": "Vampyrium Max",
+			"element": "desert",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 33,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "lobster1",
+			"name": "PHALAMOS PUP",
+			"species": "PHALAMOS",
+			"familyNameId": 23,
+			"internalPublicName": "Phalamos Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 34,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "lobster2",
+			"name": "PHALAMOS COLT",
+			"species": "PHALAMOS",
+			"familyNameId": 23,
+			"internalPublicName": "Phalamos Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 34,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "lobster3",
+			"name": "PHALAMOS MAX",
+			"species": "PHALAMOS",
+			"familyNameId": 23,
+			"internalPublicName": "Phalamos Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 34,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 1,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.15,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.276,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "spermwhale1",
+			"name": "MOBY PUP",
+			"species": "MOBY",
+			"familyNameId": 38,
+			"internalPublicName": "Moby Pup",
+			"element": "ocean",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 35,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "spermwhale2",
+			"name": "MOBY COLT",
+			"species": "MOBY",
+			"familyNameId": 38,
+			"internalPublicName": "Moby Colt",
+			"element": "ocean",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 35,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "spermwhale3",
+			"name": "MOBY MAX",
+			"species": "MOBY",
+			"familyNameId": 38,
+			"internalPublicName": "Moby Max",
+			"element": "ocean",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 35,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 6.25,
+			"mutantStaminaRecoveryGainPerPoint": 2.5,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "tigershark1",
+			"name": "TIGERSHARK PUP",
+			"species": "TIGERSHARK",
+			"familyNameId": 39,
+			"internalPublicName": "Tigershark Pup",
+			"element": "jungle",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 36,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 50
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "tigershark2",
+			"name": "TIGERSHARK COLT",
+			"species": "TIGERSHARK",
+			"familyNameId": 39,
+			"internalPublicName": "Tigershark Colt",
+			"element": "jungle",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 36,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "tigershark3",
+			"name": "TIGERSHARK MAX",
+			"species": "TIGERSHARK",
+			"familyNameId": 39,
+			"internalPublicName": "Tigershark Max",
+			"element": "jungle",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 36,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 0,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 10,
+			"mutantStaminaRecoveryGainPerPoint": 4,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": "attack2"
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": "attack0"
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": "attack1"
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "turtle1",
+			"name": "BONESHELL PUP",
+			"species": "BONESHELL",
+			"familyNameId": 41,
+			"internalPublicName": "Boneshell Pup",
+			"element": "rock",
+			"form": "PUP",
+			"evolutionStage": 0,
+			"catalogColumn": 37,
+			"catalogRow": 1,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 45
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "turtle2",
+			"name": "BONESHELL COLT",
+			"species": "BONESHELL",
+			"familyNameId": 41,
+			"internalPublicName": "Boneshell Colt",
+			"element": "rock",
+			"form": "COLT",
+			"evolutionStage": 1,
+			"catalogColumn": 37,
+			"catalogRow": 2,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 60
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "turtle3",
+			"name": "BONESHELL MAX",
+			"species": "BONESHELL",
+			"familyNameId": 41,
+			"internalPublicName": "Boneshell Max",
+			"element": "rock",
+			"form": "MAX",
+			"evolutionStage": 2,
+			"catalogColumn": 37,
+			"catalogRow": 3,
+			"canBeMutant": true,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 6.25,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 2.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": 7.5,
+			"mutantStaminaRecoveryGainPerPoint": 3,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "icedragon3",
+			"name": "ICE DRAGON",
+			"species": "ICE DRAGON",
+			"familyNameId": 8,
+			"internalPublicName": "Ice Dragon",
+			"element": "ice",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 38,
+			"catalogRow": 1,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 5,
+				"attack": 2,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 15,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "sonic",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "slice",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "oceandragon3",
+			"name": "OCEAN DRAGON",
+			"species": "OCEAN DRAGON",
+			"familyNameId": 9,
+			"internalPublicName": "Ocean Dragon",
+			"element": "ocean",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 38,
+			"catalogRow": 2,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 1,
+				"attack": 0,
+				"life": 2,
+				"stamina": 2,
+				"stamina_recovery": 5
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 140,
+				"stamina_recovery": 11.25,
+				"attack": 1,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 28,
+				"stamina_recovery": 4.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "slice",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "sonic",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "jungledragon3",
+			"name": "JUNGLE DRAGON",
+			"species": "JUNGLE DRAGON",
+			"familyNameId": 10,
+			"internalPublicName": "Jungle Dragon",
+			"element": "jungle",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 38,
+			"catalogRow": 3,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 0,
+				"attack": 5,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 7.5,
+				"attack": 1.75,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 3,
+				"attack": 0.42,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "charge",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		},
+		{
+			"id": "firedragon3",
+			"name": "FIRE DRAGON",
+			"species": "FIRE DRAGON",
+			"familyNameId": 11,
+			"internalPublicName": "Fire Dragon",
+			"element": "fire",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 39,
+			"catalogRow": 1,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 2,
+				"attack": 5,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 1
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 6.25,
+				"attack": 1.75,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2.5,
+				"attack": 0.42,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "burn",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "rockdragon3",
+			"name": "ROCK DRAGON",
+			"species": "ROCK DRAGON",
+			"familyNameId": 12,
+			"internalPublicName": "Rock Dragon",
+			"element": "rock",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 39,
+			"catalogRow": 2,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 5,
+				"attack": 0,
+				"life": 2,
+				"stamina": 1,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 120,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 15,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 24,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "charge",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "desertdragon3",
+			"name": "DESERT DRAGON",
+			"species": "DESERT DRAGON",
+			"familyNameId": 13,
+			"internalPublicName": "Desert Dragon",
+			"element": "desert",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 39,
+			"catalogRow": 3,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 1,
+				"attack": 2,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 5
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 11.25,
+				"attack": 1.3,
+				"armor": 3,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 4.5,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Strokes Signature Attack",
+				"type": "bite",
+				"basePower": 80
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "sonic",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "nessie3",
+			"name": "NESSIE",
+			"species": "NESSIE",
+			"familyNameId": 24,
+			"internalPublicName": "Nessie",
+			"element": "ocean",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 40,
+			"catalogRow": 1,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 3,
+				"stamina": 0,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 160,
+				"stamina": 100,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 64,
+				"stamina": 20,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "poison",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "bite",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Desert"]
+		},
+		{
+			"id": "jackal3",
+			"name": "UBERJACKAL",
+			"species": "UBERJACKAL",
+			"familyNameId": 25,
+			"internalPublicName": "Uberjackal",
+			"element": "desert",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 40,
+			"catalogRow": 2,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 1,
+				"stamina": 2,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 120,
+				"stamina": 140,
+				"stamina_recovery": 7.5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 48,
+				"stamina": 28,
+				"stamina_recovery": 3,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "sonic",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ocean"]
+		},
+		{
+			"id": "carnosaur3",
+			"name": "SKELETAIL",
+			"species": "SKELETAIL",
+			"familyNameId": 26,
+			"internalPublicName": "Skeletail",
+			"element": "rock",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 40,
+			"catalogRow": 3,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 3,
+				"attack": 0,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 2
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 7.5,
+				"attack": 1,
+				"armor": 9,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 3,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Constellation",
+				"type": "burn",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "charge",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "burn",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Forest"]
+		},
+		{
+			"id": "flamigerodon3",
+			"name": "FLAMIGERODON",
+			"species": "FLAMIGERODON",
+			"familyNameId": 46,
+			"internalPublicName": "Flamigerodon",
+			"element": "fire",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 41,
+			"catalogRow": 1,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 0,
+				"attack": 2,
+				"life": 2,
+				"stamina": 3,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 160,
+				"stamina_recovery": 5,
+				"attack": 1.3,
+				"armor": 0,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 32,
+				"stamina_recovery": 2,
+				"attack": 0.312,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Keys Signature Attack",
+				"type": "charge",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "burn",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "burn",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "slice",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Ice"]
+		},
+		{
+			"id": "scissorbeak3",
+			"name": "SCISSORBEAK",
+			"species": "SCISSORBEAK",
+			"familyNameId": 47,
+			"internalPublicName": "Scissorbeak",
+			"element": "ice",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 41,
+			"catalogRow": 2,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 2,
+				"attack": 3,
+				"life": 0,
+				"stamina": 2,
+				"stamina_recovery": 0
+			},
+			"baseStats": {
+				"life": 100,
+				"stamina": 140,
+				"stamina_recovery": 5,
+				"attack": 1.45,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 40,
+				"stamina": 28,
+				"stamina_recovery": 2,
+				"attack": 0.348,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "bite",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "bite",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Chaos"]
+		},
+		{
+			"id": "monsterspider3",
+			"name": "VENOMWEB",
+			"species": "VENOMWEB",
+			"familyNameId": 48,
+			"internalPublicName": "Venomweb",
+			"element": "jungle",
+			"form": "STANDALONE",
+			"evolutionStage": 2,
+			"catalogColumn": 41,
+			"catalogRow": 3,
+			"canBeMutant": false,
+			"dna": {
+				"armor": 2,
+				"attack": 0,
+				"life": 2,
+				"stamina": 0,
+				"stamina_recovery": 3
+			},
+			"baseStats": {
+				"life": 140,
+				"stamina": 100,
+				"stamina_recovery": 8.75,
+				"attack": 1,
+				"armor": 6,
+				"morale": 1,
+				"stamina_decay": 10
+			},
+			"upgradeGainPerPoint": {
+				"life": 56,
+				"stamina": 20,
+				"stamina_recovery": 3.5,
+				"attack": 0.24,
+				"armor": 6
+			},
+			"mutantBaseStaminaRecovery": null,
+			"mutantStaminaRecoveryGainPerPoint": null,
+			"signature": {
+				"mechanic": "Spin Signature Attack",
+				"type": "slice",
+				"basePower": 70
+			},
+			"attacks": [
+				{
+					"id": 0,
+					"type": "poison",
+					"staminaCost": 50,
+					"basePower": 35,
+					"animationOverride": null
+				},
+				{
+					"id": 1,
+					"type": "slice",
+					"staminaCost": 30,
+					"basePower": 25,
+					"animationOverride": null
+				},
+				{
+					"id": 2,
+					"type": "charge",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				},
+				{
+					"id": 3,
+					"type": "poison",
+					"staminaCost": 15,
+					"basePower": 15,
+					"animationOverride": null
+				}
+			],
+			"blockedSkills": ["Pentagram of Rocks"]
+		}
+	]
+}

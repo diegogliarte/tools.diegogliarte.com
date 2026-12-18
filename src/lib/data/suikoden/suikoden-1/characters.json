@@ -2367,6 +2367,10 @@
 			"name": "Alen",
 			"nameStringId": 4,
 			"portrait": "/suikoden/suikoden-1/portraits/048.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": {
 				"id": 27,
 				"name": "Rage Rune",
@@ -2408,6 +2412,10 @@
 			"name": "Anji",
 			"nameStringId": 2,
 			"portrait": "/suikoden/suikoden-1/portraits/011.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2444,6 +2452,10 @@
 			"name": "Antonio",
 			"nameStringId": 3,
 			"portrait": "/suikoden/suikoden-1/portraits/101.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2480,6 +2492,10 @@
 			"name": "Blackman",
 			"nameStringId": 7,
 			"portrait": "/suikoden/suikoden-1/portraits/073.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2516,6 +2532,10 @@
 			"name": "Camille",
 			"nameStringId": 32,
 			"portrait": "/suikoden/suikoden-1/portraits/003.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2552,6 +2572,10 @@
 			"name": "Cleo",
 			"nameStringId": 10,
 			"portrait": "/suikoden/suikoden-1/portraits/001.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2588,6 +2612,10 @@
 			"name": "Clive",
 			"nameStringId": 38,
 			"portrait": "/suikoden/suikoden-1/portraits/053.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2624,6 +2652,10 @@
 			"name": "Crowley",
 			"nameStringId": 13,
 			"portrait": "/suikoden/suikoden-1/portraits/064.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": {
 				"id": 29,
 				"name": "Cyclone Rune",
@@ -2665,6 +2697,10 @@
 			"name": "Eikei",
 			"nameStringId": 15,
 			"portrait": "/suikoden/suikoden-1/portraits/066.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 14,
 				"name": "Double-Jab Rune",
@@ -2706,6 +2742,10 @@
 			"name": "Eileen",
 			"nameStringId": 1,
 			"portrait": "/suikoden/suikoden-1/portraits/000.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": {
 				"id": 6,
 				"name": "Earth Rune",
@@ -2747,6 +2787,10 @@
 			"name": "Flik",
 			"nameStringId": 17,
 			"portrait": "/suikoden/suikoden-1/portraits/017.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": {
 				"id": 5,
 				"name": "Lightning Rune",
@@ -2788,6 +2832,10 @@
 			"name": "Fu Su Lu",
 			"nameStringId": 20,
 			"portrait": "/suikoden/suikoden-1/portraits/065.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2824,6 +2872,10 @@
 			"name": "Fukien",
 			"nameStringId": 18,
 			"portrait": "/suikoden/suikoden-1/portraits/018.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 7,
 				"name": "Resurrection Rune",
@@ -2865,6 +2917,10 @@
 			"name": "Fuma",
 			"nameStringId": 16,
 			"portrait": "/suikoden/suikoden-1/portraits/055.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2901,6 +2957,10 @@
 			"name": "Futch",
 			"nameStringId": 19,
 			"portrait": "/suikoden/suikoden-1/portraits/019.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2937,6 +2997,10 @@
 			"name": "Gen",
 			"nameStringId": 21,
 			"portrait": "/suikoden/suikoden-1/portraits/020.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -2967,53 +3031,16 @@
 			}
 		},
 		{
-			"id": "grenseal",
-			"gameId": 49,
-			"faceId": 64,
-			"name": "Grenseal",
-			"nameStringId": 25,
-			"portrait": "/suikoden/suikoden-1/portraits/049.png",
-			"rune": {
-				"id": 31,
-				"name": "Thunder Rune",
-				"description": "Allows the bearer to use advanced Lightning magic.",
-				"removable": false
-			},
-			"baseLevel": 1,
-			"base": {
-				"hp": 21,
-				"power": 14,
-				"skill": 12,
-				"defense": 16,
-				"speed": 12,
-				"magic": 15,
-				"luck": 9
-			},
-			"growthTypes": {
-				"power": 5,
-				"skill": 4,
-				"defense": 5,
-				"speed": 5,
-				"magic": 6,
-				"luck": 3
-			},
-			"hpGrowthType": 5,
-			"rawGrowthTypes": [5, 4, 5, 5, 6, 3, 4],
-			"weapon": {
-				"id": 43,
-				"range": "S",
-				"names": ["Lightning Sword", "Thunderbolt Sword", "True Thunderbolt Sword"],
-				"nameLevels": [7, 13],
-				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
-			}
-		},
-		{
 			"id": "gon",
 			"gameId": 80,
 			"faceId": 61,
 			"name": "Gon",
 			"nameStringId": 22,
 			"portrait": "/suikoden/suikoden-1/portraits/080.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3050,6 +3077,10 @@
 			"name": "Gremio",
 			"nameStringId": 23,
 			"portrait": "/suikoden/suikoden-1/portraits/002.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3080,12 +3111,61 @@
 			}
 		},
 		{
+			"id": "grenseal",
+			"gameId": 49,
+			"faceId": 64,
+			"name": "Grenseal",
+			"nameStringId": 25,
+			"portrait": "/suikoden/suikoden-1/portraits/049.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
+			"rune": {
+				"id": 31,
+				"name": "Thunder Rune",
+				"description": "Allows the bearer to use advanced Lightning magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 21,
+				"power": 14,
+				"skill": 12,
+				"defense": 16,
+				"speed": 12,
+				"magic": 15,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 5,
+				"magic": 6,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 5, 6, 3, 4],
+			"weapon": {
+				"id": 43,
+				"range": "S",
+				"names": ["Lightning Sword", "Thunderbolt Sword", "True Thunderbolt Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
 			"id": "gri",
 			"gameId": 42,
 			"faceId": 63,
 			"name": "Griffith",
 			"nameStringId": 24,
 			"portrait": "/suikoden/suikoden-1/portraits/042.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3122,6 +3202,10 @@
 			"name": "Hellion",
 			"nameStringId": 27,
 			"portrait": "/suikoden/suikoden-1/portraits/059.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": {
 				"id": 30,
 				"name": "Mother Earth Rune",
@@ -3157,53 +3241,16 @@
 			}
 		},
 		{
-			"id": "tir-mcdohl",
-			"gameId": 8,
-			"faceId": 105,
-			"name": "Tir McDohl",
-			"nameStringId": 66,
-			"portrait": "/suikoden/suikoden-1/portraits/008.png",
-			"rune": {
-				"id": 1,
-				"name": "Soul Eater",
-				"description": "A True Rune whose powers awaken as the story progresses.",
-				"removable": false
-			},
-			"baseLevel": 1,
-			"base": {
-				"hp": 17,
-				"power": 13,
-				"skill": 22,
-				"defense": 18,
-				"speed": 15,
-				"magic": 12,
-				"luck": 15
-			},
-			"growthTypes": {
-				"power": 6,
-				"skill": 7,
-				"defense": 5,
-				"speed": 7,
-				"magic": 6,
-				"luck": 6
-			},
-			"hpGrowthType": 6,
-			"rawGrowthTypes": [6, 7, 5, 7, 6, 6, 5],
-			"weapon": {
-				"id": 1,
-				"range": "M",
-				"names": ["Wolf Fang Staff", "Dragon Fang Staff", "Heavenly Fang Staff"],
-				"nameLevels": [5, 12],
-				"attack": [5, 7, 9, 12, 20, 25, 32, 39, 47, 57, 68, 91, 103, 117, 136, 158]
-			}
-		},
-		{
 			"id": "hic",
 			"gameId": 63,
 			"faceId": 67,
 			"name": "Hix",
 			"nameStringId": 28,
 			"portrait": "/suikoden/suikoden-1/portraits/063.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3240,6 +3287,10 @@
 			"name": "Humphrey",
 			"nameStringId": 26,
 			"portrait": "/suikoden/suikoden-1/portraits/021.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3276,6 +3327,10 @@
 			"name": "Juppo",
 			"nameStringId": 29,
 			"portrait": "/suikoden/suikoden-1/portraits/039.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 12,
 				"name": "Gadget Rune",
@@ -3317,6 +3372,10 @@
 			"name": "Kage",
 			"nameStringId": 30,
 			"portrait": "/suikoden/suikoden-1/portraits/022.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3353,6 +3412,10 @@
 			"name": "Kai",
 			"nameStringId": 31,
 			"portrait": "/suikoden/suikoden-1/portraits/091.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 18,
 				"name": "Haziness Rune",
@@ -3394,6 +3457,10 @@
 			"name": "Kamandol",
 			"nameStringId": 8,
 			"portrait": "/suikoden/suikoden-1/portraits/067.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3430,6 +3497,10 @@
 			"name": "Kanak",
 			"nameStringId": 37,
 			"portrait": "/suikoden/suikoden-1/portraits/043.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3466,6 +3537,10 @@
 			"name": "Kasim",
 			"nameStringId": 14,
 			"portrait": "/suikoden/suikoden-1/portraits/016.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3502,6 +3577,10 @@
 			"name": "Kasumi",
 			"nameStringId": 33,
 			"portrait": "/suikoden/suikoden-1/portraits/023.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 9,
 				"name": "Shrike Rune",
@@ -3543,6 +3622,10 @@
 			"name": "Kessler",
 			"nameStringId": 34,
 			"portrait": "/suikoden/suikoden-1/portraits/040.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3579,6 +3662,10 @@
 			"name": "Kimberly",
 			"nameStringId": 35,
 			"portrait": "/suikoden/suikoden-1/portraits/045.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3615,6 +3702,10 @@
 			"name": "Kirke",
 			"nameStringId": 39,
 			"portrait": "/suikoden/suikoden-1/portraits/081.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3651,6 +3742,10 @@
 			"name": "Kirkis",
 			"nameStringId": 36,
 			"portrait": "/suikoden/suikoden-1/portraits/004.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3687,6 +3782,10 @@
 			"name": "Kreutz",
 			"nameStringId": 12,
 			"portrait": "/suikoden/suikoden-1/portraits/074.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3723,6 +3822,10 @@
 			"name": "Krin",
 			"nameStringId": 11,
 			"portrait": "/suikoden/suikoden-1/portraits/015.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3759,6 +3862,10 @@
 			"name": "Kuromimi",
 			"nameStringId": 9,
 			"portrait": "/suikoden/suikoden-1/portraits/014.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3795,6 +3902,10 @@
 			"name": "Kwanda",
 			"nameStringId": 40,
 			"portrait": "/suikoden/suikoden-1/portraits/025.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3831,6 +3942,10 @@
 			"name": "Leonardo",
 			"nameStringId": 41,
 			"portrait": "/suikoden/suikoden-1/portraits/041.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3867,6 +3982,10 @@
 			"name": "Lepant",
 			"nameStringId": 59,
 			"portrait": "/suikoden/suikoden-1/portraits/030.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3903,6 +4022,10 @@
 			"name": "Lester",
 			"nameStringId": 60,
 			"portrait": "/suikoden/suikoden-1/portraits/102.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3939,6 +4062,10 @@
 			"name": "Liukan",
 			"nameStringId": 62,
 			"portrait": "/suikoden/suikoden-1/portraits/007.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -3975,6 +4102,10 @@
 			"name": "Lorelai",
 			"nameStringId": 61,
 			"portrait": "/suikoden/suikoden-1/portraits/047.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4011,6 +4142,10 @@
 			"name": "Lotte",
 			"nameStringId": 42,
 			"portrait": "/suikoden/suikoden-1/portraits/056.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": {
 				"id": 6,
 				"name": "Earth Rune",
@@ -4052,6 +4187,10 @@
 			"name": "Luc",
 			"nameStringId": 44,
 			"portrait": "/suikoden/suikoden-1/portraits/026.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": {
 				"id": 4,
 				"name": "Wind Rune",
@@ -4093,6 +4232,10 @@
 			"name": "Maas",
 			"nameStringId": 45,
 			"portrait": "/suikoden/suikoden-1/portraits/070.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4129,6 +4272,10 @@
 			"name": "Mace",
 			"nameStringId": 47,
 			"portrait": "/suikoden/suikoden-1/portraits/071.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4165,6 +4312,10 @@
 			"name": "Meese",
 			"nameStringId": 49,
 			"portrait": "/suikoden/suikoden-1/portraits/069.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4201,6 +4352,10 @@
 			"name": "Meg",
 			"nameStringId": 46,
 			"portrait": "/suikoden/suikoden-1/portraits/076.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4237,6 +4392,10 @@
 			"name": "Milia",
 			"nameStringId": 52,
 			"portrait": "/suikoden/suikoden-1/portraits/029.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4273,6 +4432,10 @@
 			"name": "Milich",
 			"nameStringId": 48,
 			"portrait": "/suikoden/suikoden-1/portraits/028.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4309,6 +4472,10 @@
 			"name": "Mina",
 			"nameStringId": 54,
 			"portrait": "/suikoden/suikoden-1/portraits/061.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4345,6 +4512,10 @@
 			"name": "Moose",
 			"nameStringId": 53,
 			"portrait": "/suikoden/suikoden-1/portraits/072.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4381,6 +4552,10 @@
 			"name": "Morgan",
 			"nameStringId": 50,
 			"portrait": "/suikoden/suikoden-1/portraits/052.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 16,
 				"name": "Counter Rune",
@@ -4422,6 +4597,10 @@
 			"name": "Mose",
 			"nameStringId": 51,
 			"portrait": "/suikoden/suikoden-1/portraits/005.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4458,6 +4637,10 @@
 			"name": "Odessa",
 			"nameStringId": 55,
 			"portrait": "/suikoden/suikoden-1/portraits/109.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": {
 				"id": 4,
 				"name": "Wind Rune",
@@ -4499,6 +4682,10 @@
 			"name": "Pahn",
 			"nameStringId": 56,
 			"portrait": "/suikoden/suikoden-1/portraits/006.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 8,
 				"name": "Boar Rune",
@@ -4540,6 +4727,10 @@
 			"name": "Pesmerga",
 			"nameStringId": 57,
 			"portrait": "/suikoden/suikoden-1/portraits/107.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": true
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4576,6 +4767,10 @@
 			"name": "Quincy",
 			"nameStringId": 58,
 			"portrait": "/suikoden/suikoden-1/portraits/068.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4612,6 +4807,10 @@
 			"name": "Ronnie Bell",
 			"nameStringId": 6,
 			"portrait": "/suikoden/suikoden-1/portraits/013.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": {
 				"id": 11,
 				"name": "Blaze Rune",
@@ -4653,6 +4852,10 @@
 			"name": "Rubi",
 			"nameStringId": 43,
 			"portrait": "/suikoden/suikoden-1/portraits/051.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4689,6 +4892,10 @@
 			"name": "Sansuke",
 			"nameStringId": 63,
 			"portrait": "/suikoden/suikoden-1/portraits/095.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4725,6 +4932,10 @@
 			"name": "Sarah",
 			"nameStringId": 64,
 			"portrait": "/suikoden/suikoden-1/portraits/054.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4761,6 +4972,10 @@
 			"name": "Sergei",
 			"nameStringId": 65,
 			"portrait": "/suikoden/suikoden-1/portraits/092.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4797,6 +5012,10 @@
 			"name": "Sheena",
 			"nameStringId": 71,
 			"portrait": "/suikoden/suikoden-1/portraits/062.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": {
 				"id": 5,
 				"name": "Lightning Rune",
@@ -4838,6 +5057,10 @@
 			"name": "Sonya",
 			"nameStringId": 69,
 			"portrait": "/suikoden/suikoden-1/portraits/010.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": {
 				"id": 3,
 				"name": "Water Rune",
@@ -4879,6 +5102,10 @@
 			"name": "Stallion",
 			"nameStringId": 70,
 			"portrait": "/suikoden/suikoden-1/portraits/075.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": {
 				"id": 33,
 				"name": "True Holy Rune",
@@ -4920,6 +5147,10 @@
 			"name": "Sydonia",
 			"nameStringId": 67,
 			"portrait": "/suikoden/suikoden-1/portraits/031.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4956,6 +5187,10 @@
 			"name": "Sylvina",
 			"nameStringId": 68,
 			"portrait": "/suikoden/suikoden-1/portraits/009.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -4992,6 +5227,10 @@
 			"name": "Tai Ho",
 			"nameStringId": 72,
 			"portrait": "/suikoden/suikoden-1/portraits/032.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5028,6 +5267,10 @@
 			"name": "Ted",
 			"nameStringId": 73,
 			"portrait": "/suikoden/suikoden-1/portraits/108.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": {
 				"id": 32,
 				"name": "Soul Eater",
@@ -5069,6 +5312,10 @@
 			"name": "Tengaar",
 			"nameStringId": 74,
 			"portrait": "/suikoden/suikoden-1/portraits/033.png",
+			"equipment": {
+				"armor": "robe",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5099,12 +5346,61 @@
 			}
 		},
 		{
+			"id": "tir-mcdohl",
+			"gameId": 8,
+			"faceId": 105,
+			"name": "Tir McDohl",
+			"nameStringId": 66,
+			"portrait": "/suikoden/suikoden-1/portraits/008.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
+			"rune": {
+				"id": 1,
+				"name": "Soul Eater",
+				"description": "A True Rune whose powers awaken as the story progresses.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 17,
+				"power": 13,
+				"skill": 22,
+				"defense": 18,
+				"speed": 15,
+				"magic": 12,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 7,
+				"defense": 5,
+				"speed": 7,
+				"magic": 6,
+				"luck": 6
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 7, 5, 7, 6, 6, 5],
+			"weapon": {
+				"id": 1,
+				"range": "M",
+				"names": ["Wolf Fang Staff", "Dragon Fang Staff", "Heavenly Fang Staff"],
+				"nameLevels": [5, 12],
+				"attack": [5, 7, 9, 12, 20, 25, 32, 39, 47, 57, 68, 91, 103, 117, 136, 158]
+			}
+		},
+		{
 			"id": "vre",
 			"gameId": 36,
 			"faceId": 115,
 			"name": "Valeria",
 			"nameStringId": 76,
 			"portrait": "/suikoden/suikoden-1/portraits/036.png",
+			"equipment": {
+				"armor": "light",
+				"shield": true
+			},
 			"rune": {
 				"id": 10,
 				"name": "Falcon Rune",
@@ -5146,6 +5442,10 @@
 			"name": "Varkas",
 			"nameStringId": 5,
 			"portrait": "/suikoden/suikoden-1/portraits/012.png",
+			"equipment": {
+				"armor": "heavy",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5182,6 +5482,10 @@
 			"name": "Viktor",
 			"nameStringId": 75,
 			"portrait": "/suikoden/suikoden-1/portraits/035.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5218,6 +5522,10 @@
 			"name": "Warren",
 			"nameStringId": 77,
 			"portrait": "/suikoden/suikoden-1/portraits/037.png",
+			"equipment": {
+				"armor": "light",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {
@@ -5254,6 +5562,10 @@
 			"name": "Yam Koo",
 			"nameStringId": 78,
 			"portrait": "/suikoden/suikoden-1/portraits/038.png",
+			"equipment": {
+				"armor": "cloth",
+				"shield": false
+			},
 			"rune": null,
 			"baseLevel": 1,
 			"base": {

@@ -44,7 +44,9 @@
 </svelte:head>
 
 <h1 class="mt-4 text-center text-large">{tool.title}</h1>
-<h2 class="text-center">{tool.description}</h2>
+{#if !tool.hideDescription}
+	<h2 class="text-center">{tool.description}</h2>
+{/if}
 
 <div
 	class="mt-12 flex flex-col gap-8

@@ -3,10 +3,14 @@
 	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
 	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
 	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import Button from '#lib/components/ui/button.svelte';
 	import CharacterCell from './components/character-cell.svelte';
 	import RuneCell from './components/rune-cell.svelte';
+	import TierRankings from '../../components/tier-rankings.svelte';
 	import SpellChargesCell from '../../components/spell-charges-cell.svelte';
 	import { suikoden1SpellCharges } from '../../spell-charges';
+	import { computeRoleRankings, type RankingCandidate } from '../../rankings';
+	import recruitmentData from '#lib/data/suikoden/suikoden-1/recruitment.json';
 	import {
 		loadSuikoden1Stats,
 		statKeys,
@@ -30,6 +34,9 @@
 	let level = $state(60);
 	let weaponLevel = $state(16);
 	let showMinMax = $state(false);
+	let displayMode = $state<'stats' | 'tiers'>('stats');
+	const recruitedGameIds = new Set(recruitmentData.map((entry) => entry.gameId));
+	const armorRanks = { none: 0, robe: 0.55, cloth: 0.65, light: 0.8, heavy: 1 };
 
 	onMount(async () => {
 		data = await loadSuikoden1Stats();
@@ -64,7 +71,8 @@
 		if (!showMinMax) return String((value.min + value.max) / 2);
 		return value.min === value.max ? String(value.min) : `${value.min}–${value.max}`;
 	}
-	const numericValue = (value: StatRange) => (showMinMax ? value.max : (value.min + value.max) / 2);
+	const average = (value: StatRange) => (value.min + value.max) / 2;
+	const numericValue = (value: StatRange) => (showMinMax ? value.max : average(value));
 
 	type CharacterRow = SuikodenCharacter & {
 		weaponRange: 'S' | 'M' | 'L';
@@ -93,6 +101,35 @@
 			};
 		});
 	});
+	const tierCandidates = $derived.by<RankingCandidate[]>(() =>
+		rows
+			.filter((character) => recruitedGameIds.has(character.gameId))
+			.map((character) => {
+				const spells = suikoden1SpellCharges(average(character.magic));
+				return {
+					id: character.id,
+					name: character.name,
+					portrait: character.portrait,
+					game: 1,
+					attack: average(character.power) + character.weaponAttack,
+					hp: average(character.hp),
+					defense: average(character.defense),
+					magicDefense: null,
+					speed: average(character.speed),
+					skill: average(character.skill),
+					magic: average(character.magic),
+					luck: average(character.luck),
+					range: character.weaponRange,
+					spellValue: spells[0] + spells[1] * 2 + spells[2] * 4 + spells[3] * 8,
+					openRuneSlots: character.rune && !character.rune.removable ? 0 : 1,
+					fixedRunes: character.rune && !character.rune.removable ? [character.rune.name] : [],
+					bestAffinity: 0,
+					armorRank: armorRanks[character.equipment.armor],
+					shield: character.equipment.shield
+				};
+			})
+	);
+	const rankings = $derived(computeRoleRankings(tierCandidates));
 
 	const statColumns = statKeys.map((stat): Column<CharacterRow> => ({
 		key: stat,
@@ -150,6 +187,11 @@
 	];
 </script>
 
+<div class="mb-4 flex gap-2">
+	<Button active={displayMode === 'stats'} onClick={() => (displayMode = 'stats')}>Stats</Button>
+	<Button active={displayMode === 'tiers'} onClick={() => (displayMode = 'tiers')}>Tiers</Button>
+</div>
+
 <div class="mb-4 flex flex-wrap items-end gap-3">
 	<div class="w-36">
 		<NumberInput label="Level" bind:value={level} min={1} max={99} />
@@ -157,11 +199,17 @@
 	<div class="w-36">
 		<NumberInput label="Weapon level" bind:value={weaponLevel} min={1} max={16} />
 	</div>
-	<CheckboxInput label="Show min/max" bind:checked={showMinMax} />
+	{#if displayMode === 'stats'}
+		<CheckboxInput label="Show min/max" bind:checked={showMinMax} />
+	{/if}
 </div>
 
 {#if data}
-	<DataTable {columns} {rows} rowKey={(row) => row.id} />
+	{#if displayMode === 'stats'}
+		<DataTable {columns} {rows} rowKey={(row) => row.id} />
+	{:else}
+		<TierRankings {rankings} />
+	{/if}
 {:else}
 	<p class="text-center opacity-60">Loading character stats…</p>
 {/if}
