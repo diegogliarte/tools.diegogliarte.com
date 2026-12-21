@@ -16208,7 +16208,7 @@
 			"locations": [
 				{
 					"dungeon": "Joyous Tower",
-					"floors": "1F-4F"
+					"floors": "11F-15F"
 				}
 			],
 			"note": "Starter or partner choice"
@@ -21012,7 +21012,7 @@
 				},
 				{
 					"dungeon": "Joyous Tower",
-					"floors": "80F-7F"
+					"floors": "80F-87F"
 				}
 			],
 			"note": null
@@ -23091,7 +23091,7 @@
 				},
 				{
 					"dungeon": "Joyous Tower",
-					"floors": "42F-45F"
+					"floors": "60F-64F"
 				}
 			],
 			"note": "Although Shelgon is present in Wish Cave and Joyous Tower, you are not likely to be able to recruit it, as these are level reset dungeons."
